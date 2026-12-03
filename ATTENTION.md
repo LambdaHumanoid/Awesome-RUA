@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Research notes](PAPERS.md)
 
-This snapshot supports selection for Foundations & Related Work. It is a selective reading list, not an exhaustive citation ranking or a claim that every included paper is currently trending.
+Citation and community-attention sources for Foundations & Related Work.
 
 ## How to interpret the numbers
 
@@ -11,7 +11,7 @@ This snapshot supports selection for Foundations & Related Work. It is a selecti
 - **X:** the original post's view count read from the browser accessibility state on 2026-12-03, Asia/Shanghai. This is post-level reach, not unique readers, paper citations, or a sum over a thread. Only the two posts actually inspected have counts.
 - **Missing:** `—` means not verified in this pass. It never means zero. Recent papers can be included for a verified community signal or a clear methodological connection even before citations accumulate.
 
-Selection first requires a clear RUA connection. Historical anchors use citation evidence; recent additions use available HF or original-post attention together with primary-source relevance. We do not impose one cross-year popularity threshold or combine these incomparable metrics into a ranking.
+Selection first requires a clear RUA connection. Historical anchors use citation evidence; recent additions use available HF or original-post attention together with primary-source relevance.
 
 ## Source-linked snapshot
 
@@ -26,17 +26,10 @@ Selection first requires a clear RUA connection. Historical anchors use citation
 | [ENPIRE: Agentic Robot Policy Self-Improvement in the Real World](https://arxiv.org/abs/2606.19980) | — | [14](https://huggingface.co/papers/2606.19980) | — |
 | [Playful Agentic Robot Learning (RATs)](https://arxiv.org/abs/2606.19419) | — | [48](https://huggingface.co/papers/2606.19419) | — |
 | [RHO: Your Coding Agent is Secretly a Roboticist](https://arxiv.org/abs/2606.16458) | — | [—](https://huggingface.co/papers/2606.16458) | — |
-| [RoboBrain 2.0 Technical Report](https://arxiv.org/abs/2507.02029) | — | [36](https://huggingface.co/papers/2507.02029) | — |
-| [π0.5](https://arxiv.org/abs/2504.16054) | [2,625](https://openalex.org/W4414674749) | [5](https://huggingface.co/papers/2504.16054) | — |
-| [Gemini Robotics](https://arxiv.org/abs/2503.20020) | [778](https://openalex.org/W4409015946) | [31](https://huggingface.co/papers/2503.20020) | — |
-| [Magma](https://arxiv.org/abs/2502.13130) | [274](https://openalex.org/W4413147337) | [58](https://huggingface.co/papers/2502.13130) | — |
 | [ReKep](https://arxiv.org/abs/2409.01652) | [578](https://openalex.org/W4402955063) | [—](https://huggingface.co/papers/2409.01652) | — |
-| [OpenVLA](https://arxiv.org/abs/2406.09246) | [5,406](https://openalex.org/W4399695759) | [46](https://huggingface.co/papers/2406.09246) | — |
 | [Eureka](https://arxiv.org/abs/2310.12931) | [1,111](https://openalex.org/W4387839203) | [26](https://huggingface.co/papers/2310.12931) | — |
-| [RT-2](https://arxiv.org/abs/2307.15818) | [4,149](https://openalex.org/W4385473486) | [34](https://huggingface.co/papers/2307.15818) | — |
 | [VoxPoser](https://arxiv.org/abs/2307.05973) | [1,439](https://openalex.org/W4384264726) | [4](https://huggingface.co/papers/2307.05973) | — |
 | [Voyager](https://arxiv.org/abs/2305.16291) | [4,424](https://openalex.org/W4378505261) | [13](https://huggingface.co/papers/2305.16291) | — |
-| [PaLM-E](https://arxiv.org/abs/2303.03378) | [4,461](https://openalex.org/W4323572061) | [—](https://huggingface.co/papers/2303.03378) | — |
 | [Code as Policies](https://arxiv.org/abs/2209.07753) | [2,733](https://openalex.org/W4383097638) | [1](https://huggingface.co/papers/2209.07753) | — |
 | [Inner Monologue](https://arxiv.org/abs/2207.05608) | [1,983](https://openalex.org/W4285428875) | [—](https://huggingface.co/papers/2207.05608) | — |
 | [SayCan: Do As I Can, Not As I Say](https://arxiv.org/abs/2204.01691) | [4,155](https://openalex.org/W4224912544) | [1](https://huggingface.co/papers/2204.01691) | — |
@@ -50,7 +43,7 @@ For X, Cléo's original announcement was posted on 2026-12-02 and PEAR's on 2026
 ## Version and metric checks
 
 - HexaShell: the directly opened HF paper page displayed **54**, while an HF search listing displayed 61. We retain the directly observed paper-page value. HF still shows an older title and abstract; method descriptions use [arXiv v3](https://arxiv.org/abs/2610.23479v3), revised 2026-11-03.
-- RATs: the directly opened HF paper page displayed **48**, matching the weekly listing. A different indexed listing showed 50. We retain 48 as the observed snapshot, not an asserted globally synchronized live count.
+- RATs: the directly opened HF paper page displayed **48**, matching the weekly listing. A different indexed listing showed 50. The recorded snapshot uses 48.
 - ASPIRE: the opened HF paper page displayed **23**; an indexed snippet showed 27. We retain the opened page value.
 - ENPIRE: the author's [project](https://enpire-research.github.io/) labels its showcased 99% result **pass@8**. It is not ordinary single-attempt success; no such performance ranking is used here.
 - Gym-Anything and RHO are included for methodological continuity; this pass does not establish high numeric attention for them. Cléo is a [project report](https://cleo.blog/), not a verified arXiv paper.

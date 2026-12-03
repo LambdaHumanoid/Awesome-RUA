@@ -129,72 +129,6 @@
       "hf_source": "https://huggingface.co/papers/2606.16458"
     },
     {
-      "name": "RoboBrain 2.0 Technical Report",
-      "id": "2507.02029",
-      "date": "2025-07-02",
-      "year": 2025,
-      "role": "Embodied-reasoning substrate",
-      "description": "Combines spatial perception, trajectory prediction, and planning capabilities for robot-agent systems.",
-      "hf_upvotes": 36,
-      "citation": null,
-      "primary_source": "https://arxiv.org/abs/2507.02029",
-      "hf_source": "https://huggingface.co/papers/2507.02029"
-    },
-    {
-      "name": "π0.5",
-      "id": "2504.16054",
-      "year": 2025,
-      "role": "VLA comparison and student policy",
-      "description": "Uses heterogeneous co-training for open-world manipulation; also a policy substrate in robot-dev work.",
-      "hf_upvotes": 5,
-      "citation": {
-        "id": "https://openalex.org/W4414674749",
-        "title": "$π_{0.5}$: a Vision-Language-Action Model with Open-World Generalization",
-        "count": 2625,
-        "doi": "https://doi.org/10.48550/arxiv.2504.16054",
-        "year": 2025,
-        "api_source": "https://api.openalex.org/works/W4414674749"
-      },
-      "primary_source": "https://arxiv.org/abs/2504.16054",
-      "hf_source": "https://huggingface.co/papers/2504.16054"
-    },
-    {
-      "name": "Gemini Robotics",
-      "id": "2503.20020",
-      "year": 2025,
-      "role": "Embodied reasoning + VLA",
-      "description": "Pairs embodied-reasoning capabilities with a robot action model; relevant to agent/controller decomposition.",
-      "hf_upvotes": 31,
-      "citation": {
-        "id": "https://openalex.org/W4409015946",
-        "title": "Gemini Robotics: Bringing AI into the Physical World",
-        "count": 778,
-        "doi": "https://doi.org/10.48550/arxiv.2503.20020",
-        "year": 2025,
-        "api_source": "https://api.openalex.org/works/W4409015946"
-      },
-      "primary_source": "https://arxiv.org/abs/2503.20020",
-      "hf_source": "https://huggingface.co/papers/2503.20020"
-    },
-    {
-      "name": "Magma",
-      "id": "2502.13130",
-      "year": 2025,
-      "role": "Digital/physical agent model",
-      "description": "Joint spatial-temporal grounding for UI navigation and robotic manipulation.",
-      "hf_upvotes": 58,
-      "citation": {
-        "id": "https://openalex.org/W4413147337",
-        "title": "Magma: A Foundation Model for Multimodal AI Agents",
-        "count": 274,
-        "doi": "https://doi.org/10.1109/cvpr52734.2025.01325",
-        "year": 2025,
-        "api_source": "https://api.openalex.org/works/W4413147337"
-      },
-      "primary_source": "https://arxiv.org/abs/2502.13130",
-      "hf_source": "https://huggingface.co/papers/2502.13130"
-    },
-    {
       "name": "ReKep",
       "id": "2409.01652",
       "year": 2024,
@@ -213,24 +147,6 @@
       "hf_source": "https://huggingface.co/papers/2409.01652"
     },
     {
-      "name": "OpenVLA",
-      "id": "2406.09246",
-      "year": 2024,
-      "role": "VLA comparison",
-      "description": "Open generalist action policy and adaptation baseline; useful when comparing agentic control with learned visuomotor execution.",
-      "hf_upvotes": 46,
-      "citation": {
-        "id": "https://openalex.org/W4399695759",
-        "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
-        "count": 5406,
-        "doi": "https://doi.org/10.48550/arxiv.2406.09246",
-        "year": 2025,
-        "api_source": "https://api.openalex.org/works/W4399695759"
-      },
-      "primary_source": "https://arxiv.org/abs/2406.09246",
-      "hf_source": "https://huggingface.co/papers/2406.09246"
-    },
-    {
       "name": "Eureka",
       "id": "2310.12931",
       "year": 2023,
@@ -247,24 +163,6 @@
       },
       "primary_source": "https://arxiv.org/abs/2310.12931",
       "hf_source": "https://huggingface.co/papers/2310.12931"
-    },
-    {
-      "name": "RT-2",
-      "id": "2307.15818",
-      "year": 2023,
-      "role": "VLA comparison",
-      "description": "Co-trains robot action tokens and web vision-language tasks; a direct-action comparison for tool-using agents.",
-      "hf_upvotes": 34,
-      "citation": {
-        "id": "https://openalex.org/W4385473486",
-        "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
-        "count": 4149,
-        "doi": "https://doi.org/10.48550/arxiv.2307.15818",
-        "year": 2023,
-        "api_source": "https://api.openalex.org/works/W4385473486"
-      },
-      "primary_source": "https://arxiv.org/abs/2307.15818",
-      "hf_source": "https://huggingface.co/papers/2307.15818"
     },
     {
       "name": "VoxPoser",
@@ -301,24 +199,6 @@
       },
       "primary_source": "https://arxiv.org/abs/2305.16291",
       "hf_source": "https://huggingface.co/papers/2305.16291"
-    },
-    {
-      "name": "PaLM-E",
-      "id": "2303.03378",
-      "year": 2023,
-      "role": "Multimodal reasoning",
-      "description": "Integrates sensor observations into a language model for embodied reasoning and planning.",
-      "hf_upvotes": null,
-      "citation": {
-        "id": "https://openalex.org/W4323572061",
-        "title": "PaLM-E: An Embodied Multimodal Language Model",
-        "count": 4461,
-        "doi": "https://doi.org/10.48550/arxiv.2303.03378",
-        "year": 2023,
-        "api_source": "https://api.openalex.org/works/W4323572061"
-      },
-      "primary_source": "https://arxiv.org/abs/2303.03378",
-      "hf_source": "https://huggingface.co/papers/2303.03378"
     },
     {
       "name": "Code as Policies",

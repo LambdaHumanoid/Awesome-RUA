@@ -6,7 +6,7 @@ Suggest a paper, project, post, or correction through [an issue](https://github.
 
 ## Scope
 
-Include work in which a general language or vision-language agent uses a robot through an observation–decision–execution–feedback loop. Both simulation and real hardware are welcome, as are frozen models, supervised adaptation, distillation, and RL. Foundations and robot-policy development belong in their labeled sections. A generic VLA, navigation, or robotics paper needs a concrete connection to robot-use agents.
+Include work in which a general language or vision-language agent uses a robot through an observation–decision–execution–feedback loop. Both simulation and real hardware are welcome, as are frozen models, supervised adaptation, distillation, and RL. Foundations & Related Work covers robot tool use, executable control, feedback planning, reusable agent skills, and agent-driven robot-policy development. Exclude general VLA policies and broad embodied models included only as comparison baselines or model substrates.
 
 ## Add a paper or report
 
@@ -47,3 +47,5 @@ Periodic additions can be made through ordinary commits or pull requests. No sch
 ## Attention evidence for related work
 
 Use relevance to RUA as the inclusion gate, then record available academic and community attention. Cite the exact OpenAlex record and count, HF paper page and displayed upvotes, or original X announcement and views. Always include the retrieval date. Keep these metrics separate; do not sum citations across duplicate versions or combine social views with citations into a ranking. Missing values are unknown, not zero. Preserve discrepancies between paper pages and cached listings in ATTENTION.md, and update the structured snapshot with the same values. Recent reports may be included before citations accumulate when their source and relevance are clear.
+
+Keep catalog prose direct: describe each work’s method and contribution. Put training stages in the entry; omit defensive taxonomy explanations and generic classification disclaimers.
