@@ -1,0 +1,36 @@
+name: Suggest a resource or correction
+description: Add a RUA paper, project, X post, or evidence-based correction.
+title: "[Resource] "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Resource title
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source URL
+      description: Versioned paper, official project/repository, or original X post.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Resource type
+      options:
+        - Paper
+        - Project report or demonstration
+        - Software, model, or dataset
+        - X post or discussion
+        - Correction
+    validations:
+      required: true
+  - type: textarea
+    id: relevance
+    attributes:
+      label: Relevance and evidence
+      description: Explain the robot-use connection, training/interface, simulation or real setting, and the source section supporting your suggestion.
+    validations:
+      required: true
