@@ -11,19 +11,23 @@ Include work in which a general language or vision-language agent uses a robot t
 ## Add a paper or report
 
 1. Search the existing index by arXiv ID and title. Merge versions of one work into one entry.
-2. Add the paper to the relevant table, newest first by initial public release. Link a versioned paper and available official resources.
+2. Add a direct-link title to the appropriate README method section, newest first by initial arXiv submission when known; place undated reports after dated papers. Choose one primary home among Inference-time Agents, Distillation & Imitation, and Reinforcement Learning; mark overlapping stages with short tags. Put benchmarks in Benchmarks & Evaluation. Keep versioned evidence and detailed notes in PAPERS.md.
 3. Write a short note describing the model, training signal, action interface, and evaluated environment. Check the methods section before assigning a training label.
 4. Identify the evidence: paper, project report, software, or demonstration. Record the version read and actual publication status.
 5. Include quantitative results only with their task scope and protocol. Attribute results to the authors. Avoid cross-paper rankings without matched protocols.
 
 ```markdown
-| YYYY-MM-DD | [Work](#work) | Model; adaptation | Interface; evaluation | [Paper vN](url) · [Code](url) |
+- **[Full paper title](https://arxiv.org/abs/YYMM.NNNNN)** (YYYY-MM-DD). One-sentence method summary. `Also: RL` [Code](url)
 
-### Work
+### Short name
 
-**Full title.** Authors. Mechanism and scope. Evidence and material limitations.
+**[Full title](primary-source-url)** · Date or Project report.
+
+Authors. Model, training signal, interface, evaluation scope, and limitations.
 Sources: [versioned methods](url), [official project](url).
 ```
+
+Link paper titles to the paper itself and report titles to the original article. Do not route a paper click through a local note anchor. Distillation means weight transfer here; external playbooks with frozen weights belong under inference-time methods.
 
 For abstract-only screening, label the entry as a candidate or adjacent work. Do not present unexamined mechanisms as reviewed. Do not infer a public code/model release from a “coming soon” button, or infer “first” from the earliest item in this list.
 
@@ -35,7 +39,7 @@ Use a canonical original-post URL, author, date, a one-sentence paraphrase, and 
 
 - Open new source links and check that they support the entry.
 - Verify relative links and section anchors; preview Markdown tables.
-- Keep project reports separate from formal papers and simulation separate from real-robot evidence.
+- Label project reports explicitly within their method category, and distinguish simulation from real-robot evidence.
 - Update the reviewed date only for material actually checked.
 
 Periodic additions can be made through ordinary commits or pull requests. No scheduled collection or background posting is configured by this repository.

@@ -8,8 +8,8 @@ Selected first-hand announcements and substantive discussions, read on X on **20
 
 | Date | Author / post | Why read it | Supporting source |
 | --- | --- | --- | --- |
-| 2026-11-14 | [Rui Yan — Physical Agent](https://x.com/RuiJerryYan/status/2121531033489133895) | Introduces a 4B agent with physical tool calls, released weights, and demonstration-based in-context adaptation. | [Project](https://physical-agent-project.github.io/) · [Entry](PAPERS.md#physical-agent) |
-| 2026-11-14 | [Jiaming Tang — PEAR / Robot-Use RL](https://x.com/jmtang42/status/2121303649976455502) | Author thread on demonstration-free simulation RL, real-robot transfer, and released training infrastructure. The full original post and visible author replies were read. | [Project](https://mit-han-lab.github.io/pear-blog/) · [Entry](PAPERS.md#pear) |
+| 2026-11-14 | [Rui Yan — Physical Agent](https://x.com/RuiJerryYan/status/2121531033489133895) | Introduces a 4B agent with physical tool calls, released weights, and demonstration-based in-context adaptation. | [Project](https://physical-agent-project.github.io/) |
+| 2026-11-14 | [Jiaming Tang — PEAR / Robot-Use RL](https://x.com/jmtang42/status/2121303649976455502) | Author thread on demonstration-free simulation RL, real-robot transfer, and released training infrastructure. The full original post and visible author replies were read. | [Project](https://mit-han-lab.github.io/pear-blog/) · [Paper](https://arxiv.org/abs/2611.18562) |
 
 ## Research directions and boundaries
 

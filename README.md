@@ -1,65 +1,120 @@
 # Awesome RUA
 
-A curated collection of **Robot-Use Agents**: general-purpose language and vision-language agents that operate robots through tools, executable code, or native action interfaces.
+A curated collection of **Robot-Use Agents**: language and vision-language agents that observe, reason, execute robot actions through tools or code, and use feedback to continue.
 
-[**Papers**](PAPERS.md) · [**X posts & discussions**](POSTS.md) · [**Contribute**](CONTRIBUTING.md) · [**LambdaHumanoid**](https://github.com/LambdaHumanoid)
+[Research notes](PAPERS.md) · [X posts & discussions](POSTS.md) · [Contribute](CONTRIBUTING.md)
+
+In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html), an agent uses a robot as a tool, much as a computer-use agent uses a computer. This list covers simulation and real robots, with earlier planning and code-as-policy work as foundations.
 
 ## Contents
 
-- [What is a Robot-Use Agent?](#what-is-a-robot-use-agent)
-- [Start here](#start-here)
-- [Research map](#research-map)
-- [Implementations & harnesses](#implementations--harnesses)
-- [Models & data](#models--data)
-- [Evaluation resources](#evaluation-resources)
-- [Articles & demonstrations](#articles--demonstrations)
+- [Inference-time Agents](#inference-time-agents)
+- [Distillation & Imitation](#distillation--imitation)
+- [Reinforcement Learning](#reinforcement-learning)
+- [Benchmarks & Evaluation](#benchmarks--evaluation)
+- [Foundations & Related Work](#foundations--related-work)
+- [Resources](#resources)
 - [Contributing](#contributing)
-- [Credits](#credits)
 
-## What is a Robot-Use Agent?
+## Organization
 
-In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html), an agent can use a robot as a tool, much as a computer-use agent uses a computer.
+Three broad method families keep the list easy to browse. Each work has one primary home; short labels preserve overlapping training stages. Benchmarks and foundations are supporting reading, not additional learning paradigms. Paper titles open the paper directly; report titles open the original article.
 
-This collection focuses on agents that observe a physical or simulated environment, decide what to do, execute through a robot interface, and use feedback to continue. It covers both frozen frontier models and post-trained open models. The interface can expose robot skills, geometric primitives, executable Python, ROS 2, or numerical end-effector commands.
-
-Earlier language-based planning and code-as-policy systems are included as foundations. Conventional VLA policies are comparison points rather than the main catalog. Agents that develop a separate robot policy are marked as adjacent work: building a policy and acting as the policy are different roles.
-
-## Start here
-
-- **Definition:** [Robot-Use Agents](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html).
-- **Frozen agents:** [OpenRUA](PAPERS.md#openrua) and [Agent as Policy](PAPERS.md#agent-as-policy).
-- **Distillation:** [Guava](PAPERS.md#guava) and [Ishan Nagpal's 4B study](PAPERS.md#ishan-nagpals-distillation-study).
-- **SFT with native tool calls:** [Physical Agent](PAPERS.md#physical-agent).
-- **SFT followed by RL:** [ZAP](PAPERS.md#zap), [CaPtain](PAPERS.md#captain), and [EmbodyAgent](PAPERS.md#embodyagent).
-- **RL without demonstrations:** [PEAR / Robot-Use RL](PAPERS.md#pear).
-- **Generated training environments:** [RoMA](PAPERS.md#roma).
-- **Controlled study of interfaces and cost:** [Astranomy](PAPERS.md#astranomy).
-
-## Research map
-
-| Direction | Main question | Examples |
+| Method family | Organizing principle | Examples |
 | --- | --- | --- |
-| Inference-time robot use | What can a frozen general agent do through a robot interface? | OpenRUA, Agent as Policy, Astranomy |
-| Interface design | What decisions belong to the model, perception tools, and controller? | CaP-X, Show-Harness, Guava |
-| Distillation and SFT | Can an open model learn the interaction protocol and useful behavior? | Guava, Physical Agent, Nagpal's study |
-| Robot-use RL | Can interaction improve the language/vision-language policy itself? | CaP-RL, ZAP, PEAR, CaPtain, EmbodyAgent |
-| Environment scaling | Can generated worlds supply diverse training tasks and rewards? | RoMA |
-| Policy and harness development | Can agents improve programs or train a separate fast policy? | RHO; robot-dev discussions |
+| Inference-time Agents | Improve robot use through interfaces, reasoning, context, memory, or executable skills while keeping agent weights fixed. | OpenRUA, Agent as Policy, uni-robot-agent, JustRUA |
+| Distillation & Imitation | Transfer teacher behavior, reasoning, or demonstrations into agent weights. | Physical Agent, EmbodyAgent, Guava |
+| Reinforcement Learning | Improve the agent using rewards from its own interactions, with or without an SFT initialization. | PEAR, ZAP, CaPtain, RoMA |
 
-The [paper index](PAPERS.md) records model, training signal, action interface, evaluation setting, and source version. Success rates belong to their original protocols; this collection is not a cross-paper leaderboard.
+This is a browsing taxonomy, not a claim that the methods are mutually exclusive. EmbodyAgent and Guava combine distillation with RL; CaPtain appears under RL and also uses teacher SFT. Physical Agent belongs in the broad distillation/imitation family: its demonstrated actions are converted into tool calls and augmented with teacher reasoning. Interface granularity, generated environments, and simulation-to-real transfer are described per entry.
 
-## Implementations & harnesses
+## Inference-time Agents
+
+Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
+
+- **[JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009)** (2026-11-11). Studies history, action duration, experience reuse, and scene geometry with a frozen model. [Project](https://zefanw.github.io/JustRUA/)
+
+- **[Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/abs/2611.01560)** (2026-11-01). Unified tools and execution feedback enable out-of-the-box open-model robot use. [Code](https://github.com/Open-RUA/uni-robot-agent)
+
+- **[Astranomy: An Empirical Study of GPT-6 Astra as a Native Robot Policy](https://research.nvidia.com/labs/srl/projects/astranomy/)** (Report · 2026-10-14). Compares direct, agentic, and orchestrated robot policies.
+
+- **[EmbodiedEvo: Self-Evolving Coding Agent For Physical Intelligence](https://arxiv.org/abs/2610.18867)** (2026-10-13). Accumulates executable skills and lessons while keeping model weights fixed. [Project](https://lab.einsia.ai/embodiedevo/) · [Code](https://github.com/Einsia/EmbodiedEvo)
+
+- **[OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies](https://arxiv.org/abs/2610.02459)** (2026-10-01). Frozen coding agents use a native ROS 2 workspace. [Code](https://github.com/terminalworld/OpenRUA)
+
+- **[Recursive Harness Distillation across Agents for Robot Manipulation](https://arxiv.org/abs/2609.33378)** (2026-09-27). Transfers and refines external playbooks around a frozen VLA; no weight updates.
+
+- **[Agent as Policy for Robotic Manipulation](https://arxiv.org/abs/2609.12541)** (2026-09-11). Frozen agents write and execute control programs with real-robot feedback. [Code](https://github.com/agent-as-policy-2026/agent-as-policy)
+
+- **[Just a VLM Agent Can Play Robots](https://arxiv.org/abs/2609.10522)** (2026-09-09). Semantic action interfaces support frozen agents and supervised adaptation. `Also: imitation`
+
+## Distillation & Imitation
+
+Teacher trajectories, reasoning supervision, and demonstration learning. A later RL stage is marked explicitly. Project reports are labeled alongside papers.
+
+- **[Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.30997)** (2026-11-23). Frozen specialist teachers supervise the generalist on its own rollouts.
+
+- **[EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL](https://arxiv.org/abs/2611.26196)** (2026-11-19). Teacher trajectories → multimodal SFT → outcome RL. `Also: RL`
+
+- **[Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation](https://arxiv.org/abs/2609.29389)** (2026-09-24). Perception-augmented harness and frontier-trajectory SFT. `Also: inference-time`
+
+- **[Guava: Distilling Frontier VLMs into a Compact Agent through a Robotic Manipulation Harness](https://arxiv.org/abs/2606.18363)** (2026-06-16). Shared teacher/student harness, trajectory distillation, and GRPO. `Also: RL` [Code](https://github.com/hdacnw/guava-release)
+
+- **[Physical Agent: Learning Manipulation in the Native Distribution Retains Reasoning and In-Context Learning](https://physical-agent-project.github.io/)** (Project report). Demonstration-based physical tool-call SFT with teacher-added reasoning.
+
+- **[Distilling GPT-6 Astra into Qwen3.5-4B for Agentic Robotics](https://www.ishannagpal.com/robot)** (Project report). Successful teacher episodes supervise a compact robot-use agent.
+## Reinforcement Learning
+
+Reward-driven updates to the agent itself. Teacher-SFT → RL and self-success-SFT → RL are retained within this broad family. Distillation-first hybrids are listed above with an `Also: RL` label.
+
+- **[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)** (2026-11-30). Successful-trajectory SFT and RL in generated simulation environments. [Project](https://vlm-as-policy.github.io/RoMA/)
+
+- **[Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562)** (2026-11-13). PEAR / Robot-Use RL: reinforcement learning without demonstration SFT. [Project](https://mit-han-lab.github.io/pear-blog/) · [Code](https://github.com/mit-han-lab/pear)
+
+- **[CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic](https://arxiv.org/abs/2610.40799)** (2026-10-29). Teacher SFT followed by multi-turn RL with simulator-based credit assignment. `Also: distillation` [Code](https://github.com/waltstephen/CaPtain)
+
+- **[Pretraining Knows What, Simulation Teaches How: Compositional Generalization for Agentic Robotics](https://arxiv.org/abs/2610.35817)** (2026-10-26). ZAP: self-success SFT followed by GRPO; no frontier teacher. [Project](https://zero-real.github.io/)
+
+- **[CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://arxiv.org/abs/2603.22435)** (2026-03-23). CaP-RL improves executable robot programs with GRPO. `Also: benchmark`
+
+## Benchmarks & Evaluation
+
+Task suites and controlled evaluation resources. JustRUA and Astranomy, listed above, also provide controlled studies.
+
+- **[RUIBench: What Makes a Good Robot-Use Interface?](https://arxiv.org/abs/2611.31115)** (2026-11-23). 30 tasks and 13 interfaces isolate action abstraction, feedback, and completion judgment.
+
+- **[RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409)** (2026-10-07). 84 simulation tasks span manipulation, mobile manipulation, locomotion, driving, and flight. [Project](https://robotworldai.github.io/)
+
+## Foundations & Related Work
+
+| Year | Work | Connection to RUA | Primary source |
+| --- | --- | --- | --- |
+| 2023 | [VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models](https://voxposer.github.io/) | Generated code composes grounded value maps; a motion planner supplies closed-loop trajectories. | [Project and paper](https://voxposer.github.io/) |
+| 2022 | [Code as Policies: Language Model Programs for Embodied Control](https://code-as-policies.github.io/) | Language models generate programs composing perception and control APIs, including feedback loops. | [Project and paper](https://code-as-policies.github.io/) |
+| 2022 | [Inner Monologue: Embodied Reasoning through Planning with Language Models](https://innermonologue.github.io/) | Replans from language feedback about scenes, success, and human input. | [Project and paper](https://innermonologue.github.io/) |
+| 2022 | [Do As I Can, Not As I Say: Grounding Language in Robotic Affordances (SayCan)](https://say-can.github.io/) | Combines language-level usefulness with learned skill affordances; foundational skill-selection approach. | [Project and paper](https://say-can.github.io/) |
+
+Years here refer to initial public work, not necessarily conference publication. Foundation descriptions are based on the linked author project explanations; these are not exhaustive paper reviews.
+
+### Adjacent work
+
+- **[RHO: Your Coding Agent is Secretly a Roboticist](https://arxiv.org/abs/2606.16458v1)** (2026-06-15) — Searches and improves multi-file policy repositories using execution/reward feedback. Important for the distinction between an agent developing a policy and an agent remaining in the control loop. **Reading status:** abstract screened; detailed methods not reviewed in this catalog pass.
+- **Cléo / robot-dev agents** — [Author announcement](https://x.com/junyi42/status/2127845681163599947) describes generating simulation, data, and a separate reactive policy. Retained as a discussion lead in [POSTS.md](POSTS.md), not as a method-reviewed paper.
+
+## Resources
+
+### Implementations & harnesses
 
 - [PEAR](https://github.com/mit-han-lab/pear) — Robot-use RL training infrastructure and simulation/real-robot workflows.
 - [Guava](https://github.com/hdacnw/guava-release) — Manipulation harness, simulation trajectory collection, recovery branches, and SFT/GRPO tools.
 - [CaPtain](https://github.com/waltstephen/CaPtain) — Harness and post-training implementation accompanying the CaPtain paper.
 - [OpenRUA](https://github.com/terminalworld/OpenRUA) — Workspace and native ROS 2 access for coding agents.
 - [Agent as Policy](https://github.com/agent-as-policy-2026/agent-as-policy) — Runtime robot interface for general-purpose coding agents.
-- [uni-robot-agent](https://github.com/Open-RUA/uni-robot-agent) — Unified robot-use harness; used in Nagpal's distillation study. This is a separate project from terminalworld/OpenRUA.
+- [uni-robot-agent](https://github.com/Open-RUA/uni-robot-agent) — Unified robot-use harness with its own open-model study; also used in Nagpal's distillation study. This is a separate project from terminalworld/OpenRUA.
 - [Astranomy implementation](https://github.com/NVlabs/RoboLab/tree/main/policies/ai_native) — Native AI policy configurations in RoboLab.
 - [Inspect Robots](https://github.com/robocurve/inspect-robots) — Evaluation framework used by Robocurve's real-arm reports.
 
-## Models & data
+### Models & data
 
 - [PEAR model collection](https://huggingface.co/collections/mit-han-lab/pear) — Released checkpoints associated with Robot-Use RL.
 - [Physical-Agent-Ninelong-4B](https://huggingface.co/GatechLIDAR/Physical-Agent-Ninelong-4B) — Qwen3.5-4B adapted to native physical tool calls.
@@ -69,7 +124,8 @@ The [paper index](PAPERS.md) records model, training signal, action interface, e
 
 Resource links describe released or author-linked artifacts, not independent reproduction of their results.
 
-## Evaluation resources
+### Additional evaluation resources
+
 
 - [CaP-X / CaP-Bench](https://arxiv.org/html/2603.22435v1) — Evaluates executable policies across API abstraction and interaction settings.
 - [LIBERO and perturbation evaluations](https://mit-han-lab.github.io/pear-blog/) — PEAR documents original tasks, instruction changes, robustness, and transfer separately.
@@ -78,7 +134,7 @@ Resource links describe released or author-linked artifacts, not independent rep
 
 For comparisons, record the task subset, initial-state split, observation privileges, action primitives, model/version, inference budget, and whether success is judged by a simulator or a human.
 
-## Articles & demonstrations
+### Articles & demonstrations
 
 - [Robot-Use Agents — Phillip Isola](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html) — Conceptual framing, September 2026.
 - [Claude plays robotics — Anthropic](https://www.anthropic.com/research/claude-plays-robotics) — Studies how control abstraction changes capability across robot bodies; includes simulation and a real quadruped.
@@ -93,8 +149,6 @@ See [POSTS.md](POSTS.md) for author announcements and substantive discussion on 
 
 Open a [resource suggestion](https://github.com/LambdaHumanoid/Awesome-RUA/issues/new/choose) or a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and entry formats.
 
-Reviewed through **2026-12-03**. Entries distinguish papers, project reports, software, and social posts. The catalog is selective, and linked projects can change after review.
+Reviewed through **2026-12-03**. Dates refer to first arXiv submission when available. Project reports are labeled explicitly. Results and resource availability belong to their original protocols and source versions; see [research notes](PAPERS.md) for details.
 
-## Credits
-
-Maintained by [LambdaHumanoid](https://github.com/LambdaHumanoid). Layout follows [Awesome-UMI](https://github.com/LambdaHumanoid/Awesome-UMI). All linked papers, software, models, and media belong to their respective authors and retain their original licenses.
+Maintained by [LambdaHumanoid](https://github.com/LambdaHumanoid). List layout inspired by [awesome-humanoid-robot-learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning) and [Awesome-UMI](https://github.com/LambdaHumanoid/Awesome-UMI). Linked work belongs to its respective authors.
