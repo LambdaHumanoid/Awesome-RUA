@@ -6,6 +6,10 @@ A curated collection of **Robot-Use Agents**: language and vision-language agent
 
 In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html), an agent uses a robot as a tool, much as a computer-use agent uses a computer. This list covers simulation and real robots, with earlier planning and code-as-policy work as foundations.
 
+![A typical robot-use loop: an LLM/VLM agent issues actions, tool calls, or programs through a robot interface; execution on a real or simulated robot returns images, state, and feedback to the agent.](figures/rua-pipeline.svg)
+
+**A typical RUA runtime loop.** The agent uses observations and execution feedback to choose its next request; the runtime and robot controller execute it. This loop covers frozen and post-trained agents. [Diagram sources and interface variants](figures/README.md).
+
 ## Contents
 
 - [Inference-time Agents](#inference-time-agents)
