@@ -1,0 +1,378 @@
+{
+  "retrieved_on": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "citation_provider": "OpenAlex",
+  "hf_measure": "displayed paper-page upvotes",
+  "x_measure": "original-post views",
+  "missing_values": "not verified; not zero",
+  "entries": [
+    {
+      "name": "Cléo: From Robot-Use To Robot-Dev Agents",
+      "id": null,
+      "year": 2026,
+      "role": "Project report; robot development",
+      "description": "Builds simulation, generates teacher data, trains a separate reactive policy, and iterates using rollout failures. The frontier agent runs during development; the deployed student controls the robot.",
+      "hf_upvotes": null,
+      "citation": null,
+      "url": "https://cleo.blog/",
+      "x": {
+        "url": "https://x.com/junyi42/status/2127845681163599947",
+        "views": 84267,
+        "author": "Junyi Zhang",
+        "post_date_local": "2026-12-02"
+      },
+      "date": "2026-12-02",
+      "primary_source": "https://cleo.blog/"
+    },
+    {
+      "name": "RoMA",
+      "id": "2611.41797",
+      "year": 2026,
+      "role": "RUA environment scaling",
+      "description": "Generated simulation environments supply training tasks for a robot-use policy.",
+      "hf_upvotes": 9,
+      "citation": null,
+      "date": "2026-11-30",
+      "primary_source": "https://arxiv.org/abs/2611.41797",
+      "hf_source": "https://huggingface.co/papers/2611.41797"
+    },
+    {
+      "name": "PEAR / Robot-Use RL",
+      "id": "2611.18562",
+      "year": 2026,
+      "role": "RUA post-training",
+      "description": "Reward-based training updates the agent itself; see the RL section for method details.",
+      "hf_upvotes": null,
+      "citation": null,
+      "x": {
+        "url": "https://x.com/jmtang42/status/2121303649976455502",
+        "views": 121321,
+        "author": "Jiaming Tang",
+        "post_date_local": "2026-11-14"
+      },
+      "date": "2026-11-13",
+      "primary_source": "https://arxiv.org/abs/2611.18562",
+      "hf_source": "https://huggingface.co/papers/2611.18562"
+    },
+    {
+      "name": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
+      "id": "2610.40565",
+      "date": "2026-10-29",
+      "year": 2026,
+      "role": "Environment and data construction",
+      "description": "Coding agents build and audit simulation environments for agent evaluation and policy learning. Its RoboWorld differs from the 84-task RobotWorld benchmark.",
+      "hf_upvotes": null,
+      "citation": null,
+      "primary_source": "https://arxiv.org/abs/2610.40565",
+      "hf_source": "https://huggingface.co/papers/2610.40565"
+    },
+    {
+      "name": "HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World",
+      "id": "2610.23479",
+      "date": "2026-10-16",
+      "year": 2026,
+      "role": "Robot-use harness",
+      "description": "Reviewed v3 uses a shared Python interface and 14 generic tools across simulation and real robots.",
+      "hf_upvotes": 54,
+      "citation": null,
+      "url": "https://arxiv.org/abs/2610.23479v3",
+      "metric_note": "HF direct browser paper page showed 54; a search listing showed 61. Use the direct page snapshot. HF retains an older paper title/abstract; methods follow arXiv v3.",
+      "primary_source": "https://arxiv.org/abs/2610.23479v3",
+      "hf_source": "https://huggingface.co/papers/2610.23479"
+    },
+    {
+      "name": "ASPIRE: Agentic /Skills Discovery for Robotics",
+      "id": "2607.00272",
+      "date": "2026-06-30",
+      "year": 2026,
+      "role": "Reusable robot skills",
+      "description": "Repairs executable robot programs from feedback and retains validated skills in an external library.",
+      "hf_upvotes": 23,
+      "citation": null,
+      "primary_source": "https://arxiv.org/abs/2607.00272",
+      "hf_source": "https://huggingface.co/papers/2607.00272"
+    },
+    {
+      "name": "ENPIRE: Agentic Robot Policy Self-Improvement in the Real World",
+      "id": "2606.19980",
+      "date": "2026-06-18",
+      "year": 2026,
+      "role": "Robot development",
+      "description": "Agents manage physical evaluation and policy-improvement loops, including resets, verification, and training changes.",
+      "hf_upvotes": 14,
+      "citation": null,
+      "primary_source": "https://arxiv.org/abs/2606.19980",
+      "hf_source": "https://huggingface.co/papers/2606.19980"
+    },
+    {
+      "name": "Playful Agentic Robot Learning (RATs)",
+      "id": "2606.19419",
+      "date": "2026-06-17",
+      "year": 2026,
+      "role": "Exploration and skill memory",
+      "description": "Invents play tasks, revises code through feedback, and accumulates skills for downstream tasks without gradient updates.",
+      "hf_upvotes": 48,
+      "citation": null,
+      "primary_source": "https://arxiv.org/abs/2606.19419",
+      "hf_source": "https://huggingface.co/papers/2606.19419"
+    },
+    {
+      "name": "RHO: Your Coding Agent is Secretly a Roboticist",
+      "id": "2606.16458",
+      "date": "2026-06-15",
+      "year": 2026,
+      "role": "Robot development",
+      "description": "Improves multi-file policy repositories using execution and reward feedback. Abstract-screened; detailed methods not reviewed here.",
+      "hf_upvotes": null,
+      "citation": null,
+      "primary_source": "https://arxiv.org/abs/2606.16458",
+      "hf_source": "https://huggingface.co/papers/2606.16458"
+    },
+    {
+      "name": "RoboBrain 2.0 Technical Report",
+      "id": "2507.02029",
+      "date": "2025-07-02",
+      "year": 2025,
+      "role": "Embodied-reasoning substrate",
+      "description": "Combines spatial perception, trajectory prediction, and planning capabilities for robot-agent systems.",
+      "hf_upvotes": 36,
+      "citation": null,
+      "primary_source": "https://arxiv.org/abs/2507.02029",
+      "hf_source": "https://huggingface.co/papers/2507.02029"
+    },
+    {
+      "name": "π0.5",
+      "id": "2504.16054",
+      "year": 2025,
+      "role": "VLA comparison and student policy",
+      "description": "Uses heterogeneous co-training for open-world manipulation; also a policy substrate in robot-dev work.",
+      "hf_upvotes": 5,
+      "citation": {
+        "id": "https://openalex.org/W4414674749",
+        "title": "$π_{0.5}$: a Vision-Language-Action Model with Open-World Generalization",
+        "count": 2625,
+        "doi": "https://doi.org/10.48550/arxiv.2504.16054",
+        "year": 2025,
+        "api_source": "https://api.openalex.org/works/W4414674749"
+      },
+      "primary_source": "https://arxiv.org/abs/2504.16054",
+      "hf_source": "https://huggingface.co/papers/2504.16054"
+    },
+    {
+      "name": "Gemini Robotics",
+      "id": "2503.20020",
+      "year": 2025,
+      "role": "Embodied reasoning + VLA",
+      "description": "Pairs embodied-reasoning capabilities with a robot action model; relevant to agent/controller decomposition.",
+      "hf_upvotes": 31,
+      "citation": {
+        "id": "https://openalex.org/W4409015946",
+        "title": "Gemini Robotics: Bringing AI into the Physical World",
+        "count": 778,
+        "doi": "https://doi.org/10.48550/arxiv.2503.20020",
+        "year": 2025,
+        "api_source": "https://api.openalex.org/works/W4409015946"
+      },
+      "primary_source": "https://arxiv.org/abs/2503.20020",
+      "hf_source": "https://huggingface.co/papers/2503.20020"
+    },
+    {
+      "name": "Magma",
+      "id": "2502.13130",
+      "year": 2025,
+      "role": "Digital/physical agent model",
+      "description": "Joint spatial-temporal grounding for UI navigation and robotic manipulation.",
+      "hf_upvotes": 58,
+      "citation": {
+        "id": "https://openalex.org/W4413147337",
+        "title": "Magma: A Foundation Model for Multimodal AI Agents",
+        "count": 274,
+        "doi": "https://doi.org/10.1109/cvpr52734.2025.01325",
+        "year": 2025,
+        "api_source": "https://api.openalex.org/works/W4413147337"
+      },
+      "primary_source": "https://arxiv.org/abs/2502.13130",
+      "hf_source": "https://huggingface.co/papers/2502.13130"
+    },
+    {
+      "name": "ReKep",
+      "id": "2409.01652",
+      "year": 2024,
+      "role": "Constraint-based control",
+      "description": "Turns language and visual keypoints into executable geometric constraints solved in a perception-action loop.",
+      "hf_upvotes": null,
+      "citation": {
+        "id": "https://openalex.org/W4402955063",
+        "title": "ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation",
+        "count": 578,
+        "doi": "https://doi.org/10.48550/arxiv.2409.01652",
+        "year": 2025,
+        "api_source": "https://api.openalex.org/works/W4402955063"
+      },
+      "primary_source": "https://arxiv.org/abs/2409.01652",
+      "hf_source": "https://huggingface.co/papers/2409.01652"
+    },
+    {
+      "name": "OpenVLA",
+      "id": "2406.09246",
+      "year": 2024,
+      "role": "VLA comparison",
+      "description": "Open generalist action policy and adaptation baseline; useful when comparing agentic control with learned visuomotor execution.",
+      "hf_upvotes": 46,
+      "citation": {
+        "id": "https://openalex.org/W4399695759",
+        "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+        "count": 5406,
+        "doi": "https://doi.org/10.48550/arxiv.2406.09246",
+        "year": 2025,
+        "api_source": "https://api.openalex.org/works/W4399695759"
+      },
+      "primary_source": "https://arxiv.org/abs/2406.09246",
+      "hf_source": "https://huggingface.co/papers/2406.09246"
+    },
+    {
+      "name": "Eureka",
+      "id": "2310.12931",
+      "year": 2023,
+      "role": "Robot development",
+      "description": "Generates and improves reward code used to train a separate RL controller.",
+      "hf_upvotes": 26,
+      "citation": {
+        "id": "https://openalex.org/W4387839203",
+        "title": "Eureka: Human-Level Reward Design via Coding Large Language Models",
+        "count": 1111,
+        "doi": "https://doi.org/10.48550/arxiv.2310.12931",
+        "year": 2024,
+        "api_source": "https://api.openalex.org/works/W4387839203"
+      },
+      "primary_source": "https://arxiv.org/abs/2310.12931",
+      "hf_source": "https://huggingface.co/papers/2310.12931"
+    },
+    {
+      "name": "RT-2",
+      "id": "2307.15818",
+      "year": 2023,
+      "role": "VLA comparison",
+      "description": "Co-trains robot action tokens and web vision-language tasks; a direct-action comparison for tool-using agents.",
+      "hf_upvotes": 34,
+      "citation": {
+        "id": "https://openalex.org/W4385473486",
+        "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+        "count": 4149,
+        "doi": "https://doi.org/10.48550/arxiv.2307.15818",
+        "year": 2023,
+        "api_source": "https://api.openalex.org/works/W4385473486"
+      },
+      "primary_source": "https://arxiv.org/abs/2307.15818",
+      "hf_source": "https://huggingface.co/papers/2307.15818"
+    },
+    {
+      "name": "VoxPoser",
+      "id": "2307.05973",
+      "year": 2023,
+      "role": "Geometric grounding",
+      "description": "Composes 3D value maps with language-model code and uses a motion planner for execution.",
+      "hf_upvotes": 4,
+      "citation": {
+        "id": "https://openalex.org/W4384264726",
+        "title": "VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models",
+        "count": 1439,
+        "doi": "https://doi.org/10.48550/arxiv.2307.05973",
+        "year": 2023,
+        "api_source": "https://api.openalex.org/works/W4384264726"
+      },
+      "primary_source": "https://arxiv.org/abs/2307.05973",
+      "hf_source": "https://huggingface.co/papers/2307.05973"
+    },
+    {
+      "name": "Voyager",
+      "id": "2305.16291",
+      "year": 2023,
+      "role": "Skill memory; Minecraft",
+      "description": "Accumulates executable skills through feedback without updating the LLM; a virtual-world precursor to robot skill libraries.",
+      "hf_upvotes": 13,
+      "citation": {
+        "id": "https://openalex.org/W4378505261",
+        "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+        "count": 4424,
+        "doi": "https://doi.org/10.48550/arxiv.2305.16291",
+        "year": 2024,
+        "api_source": "https://api.openalex.org/works/W4378505261"
+      },
+      "primary_source": "https://arxiv.org/abs/2305.16291",
+      "hf_source": "https://huggingface.co/papers/2305.16291"
+    },
+    {
+      "name": "PaLM-E",
+      "id": "2303.03378",
+      "year": 2023,
+      "role": "Multimodal reasoning",
+      "description": "Integrates sensor observations into a language model for embodied reasoning and planning.",
+      "hf_upvotes": null,
+      "citation": {
+        "id": "https://openalex.org/W4323572061",
+        "title": "PaLM-E: An Embodied Multimodal Language Model",
+        "count": 4461,
+        "doi": "https://doi.org/10.48550/arxiv.2303.03378",
+        "year": 2023,
+        "api_source": "https://api.openalex.org/works/W4323572061"
+      },
+      "primary_source": "https://arxiv.org/abs/2303.03378",
+      "hf_source": "https://huggingface.co/papers/2303.03378"
+    },
+    {
+      "name": "Code as Policies",
+      "id": "2209.07753",
+      "year": 2022,
+      "role": "Executable control",
+      "description": "Generates programs composing perception and control APIs, including feedback loops.",
+      "hf_upvotes": 1,
+      "citation": {
+        "id": "https://openalex.org/W4383097638",
+        "title": "Code as Policies: Language Model Programs for Embodied Control",
+        "count": 2733,
+        "doi": "https://doi.org/10.1109/icra48891.2023.10160591",
+        "year": 2023,
+        "api_source": "https://api.openalex.org/works/W4383097638"
+      },
+      "primary_source": "https://arxiv.org/abs/2209.07753",
+      "hf_source": "https://huggingface.co/papers/2209.07753"
+    },
+    {
+      "name": "Inner Monologue",
+      "id": "2207.05608",
+      "year": 2022,
+      "role": "Feedback planning",
+      "description": "Feeds scene descriptions and success feedback back into language planning.",
+      "hf_upvotes": null,
+      "citation": {
+        "id": "https://openalex.org/W4285428875",
+        "title": "Inner Monologue: Embodied Reasoning through Planning with Language Models",
+        "count": 1983,
+        "doi": "https://doi.org/10.48550/arxiv.2207.05608",
+        "year": 2023,
+        "api_source": "https://api.openalex.org/works/W4285428875"
+      },
+      "primary_source": "https://arxiv.org/abs/2207.05608",
+      "hf_source": "https://huggingface.co/papers/2207.05608"
+    },
+    {
+      "name": "SayCan: Do As I Can, Not As I Say",
+      "id": "2204.01691",
+      "year": 2022,
+      "role": "Skill planning",
+      "description": "Grounds language-level skill selection in learned affordances.",
+      "hf_upvotes": 1,
+      "citation": {
+        "id": "https://openalex.org/W4224912544",
+        "title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+        "count": 4155,
+        "doi": "https://doi.org/10.48550/arxiv.2204.01691",
+        "year": 2022,
+        "api_source": "https://api.openalex.org/works/W4224912544"
+      },
+      "primary_source": "https://arxiv.org/abs/2204.01691",
+      "hf_source": "https://huggingface.co/papers/2204.01691"
+    }
+  ]
+}

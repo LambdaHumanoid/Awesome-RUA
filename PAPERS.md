@@ -145,21 +145,55 @@ Yanzhe Chen et al. RUIKit varies action abstraction and interaction form while s
 
 Zhiqin Yang et al. A common interaction protocol connects agents to heterogeneous robot environments, preserving task-specific observations, action semantics, controller assistance, and budgets. Agents alternate analysis and execution; evaluator-only state stays outside their tools. The benchmark measures task outcomes and resource use across 84 tasks. Results depend on each task’s interface contract, and the live project leaderboard can differ from the paper snapshot. Source: [v1, §§3–5](https://arxiv.org/html/2610.10409v1).
 
-## Foundations
+## Foundations & Related Work
 
-| Year | Work | Connection to RUA | Primary source |
+A reading path from grounded language planning to executable skills, robot foundation models, and current robot-use / robot-dev systems. Entries are selected for their connection to RUA and observed academic or community attention. The three method categories above remain unchanged; the time periods below provide historical context.
+
+**Attention snapshot: 2026-12-03.** **C** = citations in the linked OpenAlex record; **HF** = upvotes displayed on the Hugging Face paper page; **X** = views on one linked original announcement. These are separate signals, not a combined score. Older papers have had longer to accumulate citations. [Metric sources and coverage](ATTENTION.md).
+
+### 2026: recent robot-use and robot-dev work
+
+| First release | Work | Connection to RUA | Observed attention |
 | --- | --- | --- | --- |
-| 2023 | [VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models](https://voxposer.github.io/) | Generated code composes grounded value maps; a motion planner supplies closed-loop trajectories. | [Project and paper](https://voxposer.github.io/) |
-| 2022 | [Code as Policies: Language Model Programs for Embodied Control](https://code-as-policies.github.io/) | Language models generate programs composing perception and control APIs, including feedback loops. | [Project and paper](https://code-as-policies.github.io/) |
-| 2022 | [Inner Monologue: Embodied Reasoning through Planning with Language Models](https://innermonologue.github.io/) | Replans from language feedback about scenes, success, and human input. | [Project and paper](https://innermonologue.github.io/) |
-| 2022 | [Do As I Can, Not As I Say: Grounding Language in Robotic Affordances (SayCan)](https://say-can.github.io/) | Combines language-level usefulness with learned skill affordances; foundational skill-selection approach. | [Project and paper](https://say-can.github.io/) |
+| 2026-12-02 | [Cléo: From Robot-Use To Robot-Dev Agents](https://cleo.blog/) | **Project report; robot development.** Builds simulation, generates teacher data, trains a separate reactive policy, and iterates using rollout failures. The frontier agent runs during development; the deployed student controls the robot. | [X: 84,267](https://x.com/junyi42/status/2127845681163599947) |
+| 2026-11-30 | [RoMA](https://arxiv.org/abs/2611.41797) | **RUA environment scaling.** Generated simulation environments supply training tasks for a robot-use policy. | [HF: 9](https://huggingface.co/papers/2611.41797) |
+| 2026-11-13 | [PEAR / Robot-Use RL](https://arxiv.org/abs/2611.18562) | **RUA post-training.** Reward-based training updates the agent itself; see the RL section for method details. | [X: 121,321](https://x.com/jmtang42/status/2121303649976455502) |
+| 2026-10-29 | [Gym-Anything for Robotics: Scaling physical simulations with digital agents](https://arxiv.org/abs/2610.40565) | **Environment and data construction.** Coding agents build and audit simulation environments for agent evaluation and policy learning. Its RoboWorld differs from the 84-task RobotWorld benchmark. | Not verified |
+| 2026-10-16 | [HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479v3) | **Robot-use harness.** Reviewed v3 uses a shared Python interface and 14 generic tools across simulation and real robots. | [HF: 54](https://huggingface.co/papers/2610.23479) |
+| 2026-06-30 | [ASPIRE: Agentic /Skills Discovery for Robotics](https://arxiv.org/abs/2607.00272) | **Reusable robot skills.** Repairs executable robot programs from feedback and retains validated skills in an external library. | [HF: 23](https://huggingface.co/papers/2607.00272) |
+| 2026-06-18 | [ENPIRE: Agentic Robot Policy Self-Improvement in the Real World](https://arxiv.org/abs/2606.19980) | **Robot development.** Agents manage physical evaluation and policy-improvement loops, including resets, verification, and training changes. | [HF: 14](https://huggingface.co/papers/2606.19980) |
+| 2026-06-17 | [Playful Agentic Robot Learning (RATs)](https://arxiv.org/abs/2606.19419) | **Exploration and skill memory.** Invents play tasks, revises code through feedback, and accumulates skills for downstream tasks without gradient updates. | [HF: 48](https://huggingface.co/papers/2606.19419) |
+| 2026-06-15 | [RHO: Your Coding Agent is Secretly a Roboticist](https://arxiv.org/abs/2606.16458) | **Robot development.** Improves multi-file policy repositories using execution and reward feedback. Abstract-screened; detailed methods not reviewed here. | Not verified |
 
-Years here refer to initial public work, not necessarily conference publication. Foundation descriptions are based on the linked author project explanations; these are not exhaustive paper reviews.
+### 2025: embodied reasoning and generalist policies
 
-### Adjacent work
+| First release | Work | Connection to RUA | Observed attention |
+| --- | --- | --- | --- |
+| 2025-07-02 | [RoboBrain 2.0 Technical Report](https://arxiv.org/abs/2507.02029) | **Embodied-reasoning substrate.** Combines spatial perception, trajectory prediction, and planning capabilities for robot-agent systems. | [HF: 36](https://huggingface.co/papers/2507.02029) |
+| 2025 | [π0.5](https://arxiv.org/abs/2504.16054) | **VLA comparison and student policy.** Uses heterogeneous co-training for open-world manipulation; also a policy substrate in robot-dev work. | [C: 2,625](https://openalex.org/W4414674749) · [HF: 5](https://huggingface.co/papers/2504.16054) |
+| 2025 | [Gemini Robotics](https://arxiv.org/abs/2503.20020) | **Embodied reasoning + VLA.** Pairs embodied-reasoning capabilities with a robot action model; relevant to agent/controller decomposition. | [C: 778](https://openalex.org/W4409015946) · [HF: 31](https://huggingface.co/papers/2503.20020) |
+| 2025 | [Magma](https://arxiv.org/abs/2502.13130) | **Digital/physical agent model.** Joint spatial-temporal grounding for UI navigation and robotic manipulation. | [C: 274](https://openalex.org/W4413147337) · [HF: 58](https://huggingface.co/papers/2502.13130) |
 
-- **[RHO: Your Coding Agent is Secretly a Roboticist](https://arxiv.org/abs/2606.16458v1)** (2026-06-15) — Searches and improves multi-file policy repositories using execution/reward feedback. Important for the distinction between an agent developing a policy and an agent remaining in the control loop. **Reading status:** abstract screened; detailed methods not reviewed in this catalog pass.
-- **Cléo / robot-dev agents** — [Author announcement](https://x.com/junyi42/status/2127845681163599947) describes generating simulation, data, and a separate reactive policy. Retained as a discussion lead in [POSTS.md](POSTS.md), not as a method-reviewed paper.
+### 2022–2024: foundations
+
+| First release | Work | Connection to RUA | Observed attention |
+| --- | --- | --- | --- |
+| 2024 | [ReKep](https://arxiv.org/abs/2409.01652) | **Constraint-based control.** Turns language and visual keypoints into executable geometric constraints solved in a perception-action loop. | [C: 578](https://openalex.org/W4402955063) |
+| 2024 | [OpenVLA](https://arxiv.org/abs/2406.09246) | **VLA comparison.** Open generalist action policy and adaptation baseline; useful when comparing agentic control with learned visuomotor execution. | [C: 5,406](https://openalex.org/W4399695759) · [HF: 46](https://huggingface.co/papers/2406.09246) |
+| 2023 | [Eureka](https://arxiv.org/abs/2310.12931) | **Robot development.** Generates and improves reward code used to train a separate RL controller. | [C: 1,111](https://openalex.org/W4387839203) · [HF: 26](https://huggingface.co/papers/2310.12931) |
+| 2023 | [RT-2](https://arxiv.org/abs/2307.15818) | **VLA comparison.** Co-trains robot action tokens and web vision-language tasks; a direct-action comparison for tool-using agents. | [C: 4,149](https://openalex.org/W4385473486) · [HF: 34](https://huggingface.co/papers/2307.15818) |
+| 2023 | [VoxPoser](https://arxiv.org/abs/2307.05973) | **Geometric grounding.** Composes 3D value maps with language-model code and uses a motion planner for execution. | [C: 1,439](https://openalex.org/W4384264726) · [HF: 4](https://huggingface.co/papers/2307.05973) |
+| 2023 | [Voyager](https://arxiv.org/abs/2305.16291) | **Skill memory; Minecraft.** Accumulates executable skills through feedback without updating the LLM; a virtual-world precursor to robot skill libraries. | [C: 4,424](https://openalex.org/W4378505261) · [HF: 13](https://huggingface.co/papers/2305.16291) |
+| 2023 | [PaLM-E](https://arxiv.org/abs/2303.03378) | **Multimodal reasoning.** Integrates sensor observations into a language model for embodied reasoning and planning. | [C: 4,461](https://openalex.org/W4323572061) |
+| 2022 | [Code as Policies](https://arxiv.org/abs/2209.07753) | **Executable control.** Generates programs composing perception and control APIs, including feedback loops. | [C: 2,733](https://openalex.org/W4383097638) · [HF: 1](https://huggingface.co/papers/2209.07753) |
+| 2022 | [Inner Monologue](https://arxiv.org/abs/2207.05608) | **Feedback planning.** Feeds scene descriptions and success feedback back into language planning. | [C: 1,983](https://openalex.org/W4285428875) |
+| 2022 | [SayCan: Do As I Can, Not As I Say](https://arxiv.org/abs/2204.01691) | **Skill planning.** Grounds language-level skill selection in learned affordances. | [C: 4,155](https://openalex.org/W4224912544) · [HF: 1](https://huggingface.co/papers/2204.01691) |
+
+The VLA entries are comparison points and possible execution/student policies. Voyager is a Minecraft agent. Robot-dev entries train or improve a separate controller. Including them here does not classify every work as a direct robot-use policy. Dates use initial public release, which can precede the conference year in OpenAlex.
+
+### Reading scope for this expansion
+
+The new historical/comparison entries were screened against author abstracts and primary project descriptions; they are not full method reproductions. Their connections to RUA are editorial classifications. Cléo's project article was read through the method and limitations sections: it reports simulation/data/policy refinement, real-robot demonstrations, and remaining difficulties with deformable objects and complex zero-shot tasks. It is a project report. Attention counts measure visibility rather than experimental validity.
 
 ## Reading the evidence
 

@@ -43,3 +43,7 @@ Use a canonical original-post URL, author, date, a one-sentence paraphrase, and 
 - Update the reviewed date only for material actually checked.
 
 Periodic additions can be made through ordinary commits or pull requests. No scheduled collection or background posting is configured by this repository.
+
+## Attention evidence for related work
+
+Use relevance to RUA as the inclusion gate, then record available academic and community attention. Cite the exact OpenAlex record and count, HF paper page and displayed upvotes, or original X announcement and views. Always include the retrieval date. Keep these metrics separate; do not sum citations across duplicate versions or combine social views with citations into a ranking. Missing values are unknown, not zero. Preserve discrepancies between paper pages and cached listings in ATTENTION.md, and update the structured snapshot with the same values. Recent reports may be included before citations accumulate when their source and relevance are clear.
