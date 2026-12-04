@@ -1,0 +1,54 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-02T08:00:00+08:00",
+    "end_exclusive": "2026-12-04T08:00:00+08:00"
+  },
+  "observed_between": ["2026-12-04T10:00:00+08:00", "2026-12-04T10:12:00+08:00"],
+  "source": "Direct X browser DOM; cumulative post-level metrics, not engagement earned within the publication window.",
+  "coverage": "Selective robot-use and project-name searches, followed by first-hand posts and primary sources; not exhaustive. Full selected post text read, not all replies or videos.",
+  "posts": [
+    {
+      "work": "Cleo",
+      "author": "Angjoo Kanazawa",
+      "url": "https://x.com/akanazawa/status/2128175618969960571",
+      "published_at": "2026-12-02T17:13:01Z",
+      "type": "author follow-up; adjacent robot-dev work already indexed",
+      "likes": 45, "reposts": 7, "views": 3405,
+      "primary_source": "https://cleo.blog/"
+    },
+    {
+      "work": "AGP-Accelerate",
+      "author": "Mengzhao Jia",
+      "url": "https://x.com/JillJia6/status/2128259390763642980",
+      "published_at": "2026-12-02T22:45:54Z",
+      "type": "author announcement; follow-up project report",
+      "likes": 21, "reposts": 6, "views": 1158,
+      "primary_source": "https://jill0001.github.io/blog/accelerating-robot-use-agents/",
+      "underlying_arxiv_id": "2609.12541"
+    },
+    {
+      "work": "Neso",
+      "author": "Siteng Huang",
+      "url": "https://x.com/KyonHuang/status/2128419603319865522",
+      "published_at": "2026-12-03T09:22:32Z",
+      "type": "author announcement",
+      "likes": 3, "reposts": 2, "views": 84,
+      "primary_source": "https://arxiv.org/html/2612.02557v1",
+      "arxiv_id": "2612.02557"
+    },
+    {
+      "work": "Neso",
+      "author": "DailyPapers",
+      "url": "https://x.com/HuggingPapers/status/2128463783102197889",
+      "published_at": "2026-12-03T12:18:05Z",
+      "type": "third-party summary; excluded from first-hand ranking",
+      "likes": 20, "reposts": 4, "views": 1593,
+      "primary_source": "https://arxiv.org/html/2612.02557v1"
+    }
+  ],
+  "window_exclusions": [
+    {"work": "CaPtain v2 announcement", "url": "https://x.com/YijiaFanCSAI/status/2127833452338925746", "displayed_timestamp": "2026-12-01T18:33:22Z", "note": "Edited post; displayed timestamp already precedes the window."},
+    {"work": "Cleo initial announcement", "url": "https://x.com/junyi42/status/2127845681163599947", "published_at": "2026-12-01T19:21:58Z", "note": "Timestamp read in the embedded original quoted by Angjoo Kanazawa."}
+  ]
+}

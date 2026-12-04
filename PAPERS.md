@@ -52,6 +52,8 @@ Seungyeon Kim et al.; first submitted **2026-09-27**, v1. A stronger agent conde
 
 Mengzhao Jia et al. Frozen general-purpose coding agents interpret observations, write programs, command motion, and revise behavior from real outcomes. A client/server interface returns camera images, robot state, and execution errors. The controller handles inverse kinematics and motor execution; the agent governs task execution. Real YAM tasks include assembly, throwing, and bimanual towel folding. Saved procedures and action batching address repeated-task efficiency. Notes use [v4, §3–4](https://arxiv.org/html/2609.12541v4), revised November 18, rather than assuming the initial release has identical protocols.
 
+**AGP-Accelerate — follow-up project report, reviewed 2026-12-04.** Mengzhao Jia and Meng Jiang (University of Notre Dame), Yang Lin (UC San Diego), and Xixin Zhang (UC San Diego / San Diego State University). The interface batches condition-checked action sequences, supplies aligned depth and reachable-pose guidance, reuses measured points until disturbed, and exposes compact `measure` / `run` tools. The authors report 2.2–4.9× lower mean completion times across five physical tasks using the same GPT-6 Astra settings, **among completed trials**. Optional scene reconstruction and cuRobo planning add whole-arm obstacle checks. This is an inference-time interface update to AGP, not a new model-training paper. Source: [author report, §§2–4](https://jill0001.github.io/blog/accelerating-robot-use-agents/), [announcement, 2026-12-03 Asia/Shanghai](https://x.com/JillJia6/status/2128259390763642980).
+
 ### Show-Harness
 
 **[Just a VLM Agent Can Play Robots](https://arxiv.org/abs/2609.10522)** · 2026-09-09.
@@ -101,6 +103,14 @@ Junxiao Xu, Rui Yan, and Ye Zhao. Qwen3.5-4B is trained on roughly 1,000 demonst
 Uses uni-robot-agent in LIBERO, retaining 793 successful teacher episodes and 20,236 decisions for three-epoch full fine-tuning. On 40 unseen initial layouts, the report gives 0/40 for the base model, 9/40 for the student, and 31/40 for the teacher. The student solves no Spatial or Long scenes in that test. Separate visual probes find improvement in pointing but not grasp-state recognition. Multimodal-understanding SFT and RL are proposed next steps, not completed results. **Evidence:** simulation project report, not a verified formal paper or real-robot result. Source: [report and replayable runs](https://www.ishannagpal.com/robot).
 
 ## Reinforcement Learning
+
+### Neso
+
+**[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)** · Technical report, first submitted 2026-12-01; v1 reviewed 2026-12-04.
+
+MolinX Team. Core contributors include Kehan Li, Kun Xiang, Zesen Cheng, Pengchong Qiao, Minghao Zhu, Bohan Hou, and Xin Li; contributor Siteng Huang posted the announcement. Qwen3.8-27B receives on-policy simulation RL with physical-progress credit, prerequisite-linked task curricula, and staged context annealing. Approximately 18K successful rollouts supervise Qwen3.5-4B before further RL. A Codex-based harness exposes camera/state observations and end-effector/gripper commands through MCP. The authors report 70.6% and 71.6% on LIBERO-Spatial for 27B and 4B. **Transfer evidence for 27B:** 60.0% on RoboDojo General Pick-up in dual-arm simulation; 12/40 successes across four physical OpenARM tasks. The reported approximately 1,000 H100-equivalent GPU-hours are a compute conversion from H20 training, not a measured H100 run.
+
+Sources: [v1 methods, evaluation, and contributor list](https://arxiv.org/html/2612.02557v1), [official implementation](https://github.com/molinx-ai/Neso), [project](https://molinx.com/research/neso/index.html), [Siteng Huang's affiliation](https://kyonhuang.top/). Releases: [4B weights](https://huggingface.co/molinx-ai/Neso-4B), [27B weights](https://huggingface.co/molinx-ai/Neso-27B), [Neso-18K trajectories](https://huggingface.co/datasets/molinx-ai/Neso-18K).
 
 ### RoMA
 

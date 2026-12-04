@@ -44,7 +44,7 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 - **[Recursive Harness Distillation across Agents for Robot Manipulation](https://arxiv.org/abs/2609.33378)** (2026-09-27). Transfers and refines external playbooks around a frozen VLA; no weight updates.
 
-- **[Agent as Policy for Robotic Manipulation](https://arxiv.org/abs/2609.12541)** (2026-09-11). Frozen agents write and execute control programs with real-robot feedback. [Code](https://github.com/agent-as-policy-2026/agent-as-policy)
+- **[Agent as Policy for Robotic Manipulation](https://arxiv.org/abs/2609.12541)** (2026-09-11). Frozen agents write and execute control programs with real-robot feedback. [Code](https://github.com/agent-as-policy-2026/agent-as-policy) · [AGP-Accelerate report](https://jill0001.github.io/blog/accelerating-robot-use-agents/) — batched execution, reusable measurement tools, and scene-state reuse reduce model waiting time.
 
 - **[Just a VLM Agent Can Play Robots](https://arxiv.org/abs/2609.10522)** (2026-09-09). Semantic action interfaces support frozen agents and supervised adaptation. `Also: imitation`
 
@@ -67,6 +67,8 @@ Learning from teacher trajectories, reasoning supervision, and demonstrations.
 ## Reinforcement Learning
 
 Reward-driven updates to the agent from robot interaction.
+
+- **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)** (2026-12-01). Progress-guided simulation RL with a tree curriculum trains a 27B robot-use agent; successful rollouts initialize a 4B student before further RL. `Also: distillation` [Project](https://molinx.com/research/neso/index.html) · [Code](https://github.com/molinx-ai/Neso)
 
 - **[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)** (2026-11-30). Successful-trajectory SFT and RL in generated simulation environments. [Project](https://vlm-as-policy.github.io/RoMA/)
 

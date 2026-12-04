@@ -2,7 +2,21 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions, read on X on **2026-12-03**. Dates below follow the browser's Asia/Shanghai display; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-04**.
+
+## Latest verified additions — 2026-12-04
+
+Post window: **2026-12-02 08:00 ≤ publication time < 2026-12-04 08:00 (Asia/Shanghai)**. Ordered by verified likes on the selected first-hand posts. Counts were observed during **2026-12-04 10:00–10:12**, after the scheduled cutoff; they are cumulative counts, not engagement earned within the window. Full text of each selected post was read; this does not imply a full-thread or video review.
+
+| Published (Asia/Shanghai) | Work / original post | Institutions and people | Contribution and primary sources | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-03 01:13 | [Cléo — Angjoo Kanazawa](https://x.com/akanazawa/status/2128175618969960571) | UC Berkeley, Carnegie Mellon University, Magenta Labs / Impossible Inc.; Junyi Zhang, Wenli Xiao, Zihan Wang, Jiaxin Ge, Angjoo Kanazawa, Haiwen Feng and collaborators | **Follow-up discussion of an existing entry; adjacent robot-dev direction.** Builds simulation, generates teacher data with code/RL, trains a reactive student, and iterates with real feedback. The official claim is zero **task-specific** human demonstrations. [Project and author affiliations](https://cleo.blog/) | 45 / 7 / 3,405 |
+| 2026-12-03 06:45 | [AGP-Accelerate — Mengzhao Jia](https://x.com/JillJia6/status/2128259390763642980) | University of Notre Dame, UC San Diego, San Diego State University; Mengzhao Jia, Yang Lin, Xixin Zhang, Meng Jiang | **New follow-up report.** Batched actions, compact tools, and retained scene measurements reduce waiting between agent turns. Authors report 2.2–4.9× speedups on five physical tasks, among completed trials. [Report](https://jill0001.github.io/blog/accelerating-robot-use-agents/) · [Underlying paper](https://arxiv.org/abs/2609.12541) · [Code](https://github.com/agent-as-policy-2026/agent-as-policy) | 21 / 6 / 1,158 |
+| 2026-12-03 17:22 | [Neso — Siteng Huang](https://x.com/KyonHuang/status/2128419603319865522) | MolinX; Kehan Li, Kun Xiang, Zesen Cheng and collaborators; original-post author Siteng Huang | **New repository entry; paper submitted December 1, announcement in this window.** Simulation RL trains 27B; successful-trajectory distillation plus RL trains 4B. Simulation and physical OpenARM evaluation. [Project](https://molinx.com/research/neso/index.html) · [Paper](https://arxiv.org/abs/2612.02557) · [Code](https://github.com/molinx-ai/Neso) · [4B model](https://huggingface.co/molinx-ai/Neso-4B) | 3 / 2 / 84 |
+
+Neso also appeared in a [DailyPapers summary](https://x.com/HuggingPapers/status/2128463783102197889) on December 3 at 20:18: **20 likes, 4 reposts, 1,593 views** in the same collection interval. This is a separate third-party post, not the author's engagement count.
+
+Coverage: direct X search for robot-use terms and Neso, followed by original-post timestamps and official sources. Search ranking is selective, not exhaustive. The [CaPtain v2 announcement](https://x.com/YijiaFanCSAI/status/2127833452338925746) (December 2, 02:33) and [Cléo's initial announcement](https://x.com/junyi42/status/2127845681163599947) (December 2, 03:21) precede this window; neither is counted as a new announcement here. See the [structured snapshot](data/attention-2026-12-04.json).
 
 ## Research announcements
 

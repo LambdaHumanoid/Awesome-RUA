@@ -1,8 +1,23 @@
-# Attention evidence — 2026-12-03
+# Attention evidence
 
 [Home](README.md) · [Research notes](PAPERS.md)
 
-Citation and community-attention sources for Foundations & Related Work.
+Citation and community-attention sources, with dated snapshots.
+
+## X snapshot — 2026-12-04
+
+The [latest verified posts](POSTS.md#latest-verified-additions--2026-12-04) cover publication times from December 2 at 08:00 to December 4 at 08:00, Asia/Shanghai. Cumulative engagement was read directly on X during **December 4, 10:00–10:12**; it is not a historical 08:00 snapshot or a measure of engagement earned in the window.
+
+| Work / selected post | Likes | Reposts | Views |
+| --- | ---: | ---: | ---: |
+| [Cléo — Angjoo Kanazawa](https://x.com/akanazawa/status/2128175618969960571) | 45 | 7 | 3,405 |
+| [AGP-Accelerate — Mengzhao Jia](https://x.com/JillJia6/status/2128259390763642980) | 21 | 6 | 1,158 |
+| [Neso — Siteng Huang](https://x.com/KyonHuang/status/2128419603319865522) | 3 | 2 | 84 |
+| [Neso — DailyPapers, third-party summary](https://x.com/HuggingPapers/status/2128463783102197889) | 20 | 4 | 1,593 |
+
+First-hand posts are ordered by verified likes; the third-party summary remains separate. These are selected posts, not the maximum engagement for each project. [Structured snapshot](data/attention-2026-12-04.json). The earlier citation/HF/X snapshot below is preserved with its original date.
+
+## Historical snapshot — 2026-12-03
 
 ## How to interpret the numbers
 
