@@ -2,9 +2,95 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Reviewed: 2026-12-03.** The homepage is the direct-link reading list. These notes retain source versions, method details, and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-05.** The December 5 paper additions are arXiv preprints, checked against their versioned methods or benchmark protocols. Earlier entries were reviewed through December 3 unless a later date is recorded below. The homepage is the direct-link reading list. These notes retain source versions, method details, and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
+
+### ADLIB
+
+**[ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833)** · 2026-12-03.
+
+Wontaek Kim et al. A language agent chooses from a prepared motion library. A non-generative vision-language decision model scores finite motion-edit options, updates the running motion, and requests language reasoning when no feasible confident option remains. Existing whole-body controllers execute the edits without task-specific model training. Evaluation includes 15 simulated loco-manipulation tasks and demonstrations on a real Sprout humanoid; motion preparation and controller capabilities remain part of the system. Sources: [v1, §III and evaluation](https://arxiv.org/html/2612.05833v1).
+
+### ManipISA
+
+**[Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents](https://arxiv.org/abs/2612.05002)** · 2026-12-03.
+
+Lei Ye et al. A persistent Python session lets the planner construct geometric targets from images, calibration, and proprioception; the runtime solves motions and verifies arrival. The study evaluates DeepSeek and GPT-6 Astra planners on RoboDojo and additional simulation settings. RGB-only and depth-enabled configurations have different observation contracts. Reported API cost per success excludes some deployment costs and should not be treated as total robot operating cost. Sources: [v1, methods and evaluation](https://arxiv.org/html/2612.05002v1); [Code](https://github.com/Harbara-Ai/ManipISA).
+
+### StageCraft
+
+**[Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation](https://arxiv.org/abs/2612.04330)** · 2026-12-02.
+
+Yang Yi et al. GPT-6 Astra runs an observe–reconstruct–rehearse–transfer loop with a task-relevant OpenUSD/PhysX scene, reusable assets, and external skill memory. Source observations and trajectory tokens carry provenance checks. The main evaluation uses one layout and seed for each of 46 entries spanning 34 RoboDojo task families, with depth estimated from RGB. The reported evidence is simulation; sandbox rehearsal consumes a substantial part of the total control budget. Sources: [v1, methods and evaluation](https://arxiv.org/html/2612.04330v1); [Code](https://github.com/yy-yi/StageCraft).
+
+### TouchMem
+
+**[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109)** · 2026-12-01.
+
+Jizhong Li et al. A frozen VLM in the CaP-X loop generates Python using current observations and tactile memory. Representation converts tactile readings into physical features; compression retains contact-event records and reusable skills; retrieval checks relevant memories against live feedback. Experiments cover the eight-task simulated TouchMem-Bench and two real tasks. The skill-memory operation described as distillation produces external artifacts, not updated agent weights. Sources: [v1, methods and evaluation](https://arxiv.org/html/2612.01109v1).
+
+### CaAP
+
+**[CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation](https://arxiv.org/abs/2611.40563)** · 2026-11-30.
+
+Pianran Huang et al. Generated programs choose observation windows and can yield while preserving scene and program state. LoreCraft accumulates declarative lessons and executable tools across trials. The study separates cold-start agent execution from adaptation and validation-based program selection: the selected adapted program executes without model calls. LIBERO-PRO evaluations and a real bimanual mobile manipulator support the method; adaptation rollouts and selection budgets are part of its protocol. Sources: [v1, §4 and evaluation](https://arxiv.org/html/2611.40563v1).
+
+### LEAP
+
+**[LEAP: Lean as Policy for Verifiable Robot Control](https://arxiv.org/abs/2611.36564)** · 2026-11-26.
+
+Weichen Fan et al. LEAP-Harness turns observations into uncertain physical beliefs, asks an agent to formulate an action family in Lean, and solves and checks a candidate before execution. Goal, physics, and embodiment constraints share one specification. Exact interval checks and optional Lean-kernel checks cover the written specification, not arbitrary physical safety. The evaluated harness uses prompted models on RoboDojo, RoboCasa365, and LIBERO-PRO; the general formulation also permits other specification authors. Sources: [v1, methods and evaluation](https://arxiv.org/html/2611.36564v1).
+
+### STAGE
+
+**[Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](https://arxiv.org/abs/2611.35981)** · 2026-11-26.
+
+Yuchen Sun et al. The planner defines a stage by its instruction and completion condition, then chooses whether to continue, advance, or recover. VLA and code executors can alternate without ending the stage; VLA context persists within a stage and resets on a transition. Models remain frozen during the study and no cross-episode memory is used. Evaluation uses pretrained policy checkpoints on RoboCasa365 and LIBERO-PRO, with a shared physical-action observation interval. Sources: [v2, §3 and evaluation](https://arxiv.org/html/2611.35981v2).
+
+### X-Harness
+
+**[Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778)** · 2026-11-25.
+
+Yuxiang Lai et al. The study evaluates over 470,000 rollouts across eight simulation benchmarks, six VLMs, and 15 VLA/WAM checkpoints. A VLM writes or revises code using perception tools, motion primitives, and VLA calls; pre-test evolution changes code, not model weights. Offline, semi-online, and online variants have different runtime model-call budgets. The X-Harness recipe combines the findings, with supplementary physical validation. Code-evolution trials and selection gates belong to the method budget. Sources: [v1, §3 study design and controlled studies](https://arxiv.org/html/2611.34778v1); [Code](https://github.com/google-research/x-as-policies).
+
+### RegHarness
+
+**[RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills](https://arxiv.org/abs/2611.33739)** · 2026-11-25.
+
+Shengming Liu et al. RATs planner, coder, and verifier roles are augmented with a task-level auditor and a fixed commit controller. Each step test resets the simulator and replays committed code, so this is not an uninterrupted real-robot rollout protocol. Between runs, a coding agent proposes and tests skill and rule revisions; these remain disabled until explicitly enabled by the authors. The study changes external code and control rules rather than optimizing agent weights. Sources: [v1, methods and evaluation](https://arxiv.org/html/2611.33739v1).
+
+### ACAP
+
+**[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)** · 2026-11-23.
+
+Zexin He et al. A hyper-agent assigns work to arm, gripper, torso, or chassis agents and can take control back for coupled actions. Persistent contexts, buffered messages, event-based waits, and exclusive group ownership support concurrent reasoning and execution. Evaluation is on real robots, including parallel, sequentially dependent, collaborative, and mobile manipulation tasks. Time comparisons use specified task-balanced and capped-rollout protocols; the work changes runtime coordination rather than model weights. Sources: [v1, framework and real-world evaluation](https://arxiv.org/html/2611.31205v1).
+
+### Embo-Harness
+
+**[Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness](https://arxiv.org/abs/2611.31201)** · 2026-11-23.
+
+Xiao-Ming Wu et al. The study starts with GPT-6 Astra and progressively varies action format, chunking, reasoning effort, observations, short action sequences, and policy tools. Design choices are explored on a 20-task RoboLab subset before broader evaluation. The resulting harness reaches the reported 83.3% success on RoboLab-120 and 15/20 successes across four physical tasks. Sequential recipe selection is not a full factorial study, and the physical failures still expose fine-grained perception limits. Sources: [v1, harness experiments and real-world evaluation](https://arxiv.org/html/2611.31201v1); [Project](https://dravenalg.github.io/projects/Embo-Harness/).
+
+### RoboHarness-Zero
+
+**[Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero](https://arxiv.org/abs/2611.30550)** · 2026-11-23.
+
+Yihao Shen et al. The supervising VLM reads images, robot state, and execution history, while a frozen VLA performs continuous control. Fixed supervision rules use instruction revision first and short code over generic primitives as a fallback. Policy profiling supplies skill settings without redesigning the rules. The paper reports evaluation on 200 RoboCasa365 scenes and smaller cross-policy subsets; ten evaluation scenes share initial simulator states with development episodes, a limitation when interpreting transfer. Sources: [v1, §3 and evaluation protocol](https://arxiv.org/html/2611.30550v1).
+
+### Contact Harness
+
+**[Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation](https://arxiv.org/abs/2611.29377)** · 2026-11-22.
+
+Shilin Shan et al. Textual task skills guide contact-state assessment and displacement commands. An impedance controller regulates force between slower VLM decisions and returns accepted targets and measured poses. The study requires neither model fine-tuning nor task demonstrations, but includes task-specific prompt skills and controller settings. Evidence covers Rokae and Franka robots, connector insertion and other contact-rich tasks, plus six simulation tasks. The frozen agent and real-time compliant controller contribute different parts of the behavior. Sources: [v1, §3 and evaluation](https://arxiv.org/pdf/2611.29377v1).
+
+### ORA
+
+**[ORA: Open Robot-Use Agents](https://fastrua.ai/blog/2026-11-code-mode/)** · Project report · v0.1 released 2026-11-18; preview released 2026-10-15.
+
+Yuanbo Yang et al. An open harness lets frozen language models operate robots through camera observations, perception and motion tools, and execution feedback. Code mode carries a Python program per turn instead of one tool call; the core zero-shot study uses no agent-weight training or task memory. Evaluation covers LIBERO-Pro, RoboTwin 2.0, RoboLab, and RoboDojo in simulation. The authors' 39.9% RoboDojo result counts successes after the benchmark step limit; the same README reports **10.6% within the limit**. Its RoboLab figures likewise distinguish 79.2% overall from 67.0% within the limit, on 100 of 120 tasks. These protocols should remain separate from capped leaderboard comparisons. The README also describes a separate PEAR post-training experiment; it is not the training procedure for the frozen-agent result. ORA is distinct from roboterax/Fast-RUA.
+
+Sources: [v0.1 release](https://github.com/fast-rua/ORA/releases/tag/v0.1.0), [versioned README and protocol](https://github.com/fast-rua/ORA/blob/v0.1.0/README.md), [author report](https://fastrua.ai/blog/2026-11-code-mode/). Suggested in [issue #1](https://github.com/LambdaHumanoid/Awesome-RUA/issues/1).
 
 ### JustRUA
 
@@ -62,6 +148,12 @@ Yanzhe Chen et al. A compact semantic action space is mapped to robot actions by
 
 ## Distillation & Imitation
 
+### On-Policy Distillation for Compact VLM Planners
+
+**[On-Policy Distillation for Compact VLM Planners in Physical Harnesses](https://arxiv.org/abs/2612.03077)** · 2026-12-02.
+
+Junhong Li et al. Successful teacher trajectories initialize the student with SFT. Fresh student rollouts then supply observation histories and response prefixes for teacher next-token targets, followed by student parameter updates. Perception, analytic motion, memory, and frozen VLA tools are shared. Evaluations cover LIBERO-PRO and a 700-case LIBERO-Plus subset; reported throughput is shared-request replay and excludes environment execution. The reviewed paper says code will be released, so no public implementation is asserted. Sources: [v1, §3 and evaluation](https://arxiv.org/html/2612.03077v1).
+
 ### Robo-MOPD
 
 **[Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.30997)** · 2026-11-23.
@@ -104,6 +196,18 @@ Uses uni-robot-agent in LIBERO, retaining 793 successful teacher episodes and 20
 
 ## Reinforcement Learning
 
+### Fast-RUA
+
+**[Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021)** · 2026-12-03.
+
+Yanjiang Guo et al. Qwen3.8-27B operates through a persistent Python harness with perception and motion tools. Concise expert demonstrations from four simulators and visual question-answering examples supply SFT, followed by online outcome RL in LIBERO. The paper evaluates held-out RoboLab transfer and real Franka tasks. Its sub-second tool-call claim concerns model response latency, not complete task duration. This is the roboterax project by Yanjiang Guo and collaborators, separate from fast-rua/ORA. Sources: [v1, §3 and evaluation](https://arxiv.org/html/2612.06021v1); [Project](https://roboterax.github.io/Fast-RUA) · [Code](https://github.com/roboterax/Fast-RUA).
+
+### InSync
+
+**[InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://arxiv.org/abs/2612.04415)** · 2026-12-01.
+
+Junwei Yu et al. InSync trains the System 2 VLM while keeping the System 1 executor fixed. A training-only world-state verifier detects inconsistencies before and after execution; outcome and turn-level signals shape the policy-gradient objective. Experiments include EB-ALFRED, RoboLab-120, and transfer to EB-Habitat and different VLA/WAM executors. Privileged verifier state is not an inference input. The first arXiv submission is December 1 despite the later-looking identifier. Sources: [v1, §2 and evaluation](https://arxiv.org/html/2612.04415v1).
+
 ### Neso
 
 **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)** · Technical report, first submitted 2026-12-01; v1 reviewed 2026-12-04.
@@ -117,6 +221,12 @@ Sources: [v1 methods, evaluation, and contributor list](https://arxiv.org/html/2
 **[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)** · 2026-11-30.
 
 Siyuan Hu et al. The project describes coding-agent synthesis of 5,000 SAPIEN environments with executable success checks, followed by successful-trajectory SFT and GRPO. The policy combines images, camera calibration, robot state, and primitive actions. The same checks filter SFT trajectories and provide RL rewards. Evaluation includes transfer to LIBERO-Pro, RoboLab-120, and real hardware. Method notes are grounded in the [project's training section](https://vlm-as-policy.github.io/RoMA/); the arXiv record supplies paper metadata. Code/model release was not verified for this entry.
+
+### RoboHarness-RL
+
+**[RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://arxiv.org/abs/2611.32016)** · 2026-11-24.
+
+Liyang Li et al. LiteHarness builds on ORA perception and motion tools and retains compact summaries, failure records, and recent interactions. Successful teacher demonstrations initialize the VLM; subsequent multi-turn RL uses task outcomes. Only the VLM policy is optimized, while perception models and motion planners remain fixed. The Qwen3.5-9B study covers RoboTwin 2.0, randomized scenes, and LIBERO-PRO. Its reported evidence is simulation, not a demonstrated physical deployment. Sources: [v1, §3 and evaluation](https://arxiv.org/html/2611.32016v1); [Project](https://aim-uofa.github.io/RoboHarness-RL/).
 
 ### PEAR
 
@@ -144,6 +254,42 @@ Max Fu et al. Includes CaP-Gym, CaP-Bench, CaP-Agent0, and CaP-RL. The framework
 
 ## Benchmarks & Evaluation
 
+### Code-as-Policy Deployment Audit
+
+**[What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930)** · 2026-12-02.
+
+Sajjad Pakdamansavoji. Twenty-one open-weight models are evaluated on four CaP-Gym Robosuite tasks. The study distinguishes executable-but-wrong programs from runtime errors and compares privileged, sensor, and retry interfaces. Changing API level also changes the available services and example context, so those results are not a pure perception ablation. The failure taxonomy and verified repairs are described as planned releases in the paper. Sources: [v1, §3 experimental setup and analysis](https://arxiv.org/html/2612.02930v1).
+
+### RoboEscape
+
+**[RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents](https://arxiv.org/abs/2612.02012)** · 2026-12-01.
+
+Kaining Ying et al. Symbolic mechanism atoms define task dependencies and reference plans, and physical execution in Isaac Sim validates generated levels. A mobile manipulator explores rooms, handles clues, operates mechanisms, and exits. The study reports 560 scored attempts: all 11 models run on 20 single-room levels, while four models run on the full 100-level suite. Those model and level subsets must remain separate in comparisons. Sources: [v1, §3 and evaluation](https://arxiv.org/html/2612.02012v1); [Project](https://FudanCVL.github.io/robotics/roboescape/) · [Code](https://github.com/FudanCVL/roboescape).
+
+### RoboMite
+
+**[RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](https://arxiv.org/abs/2611.37041)** · 2026-11-27.
+
+Shilin Ma et al. Seventeen task suites create dependencies between successive instructions in a shared scene. The data pipeline supplies 1,700 demonstrations with annotated atomic segments, and the evaluation varies agent harnesses, foundation models, and manipulation tools. Structured memory and privileged object poses are separate experimental factors. Results from the pose-privileged code executor should not be treated as sensor-only robot capability. Sources: [v1, §3 task design and evaluation](https://arxiv.org/html/2611.37041v1).
+
+### LEAF
+
+**[LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?](https://arxiv.org/abs/2611.36670)** · 2026-11-26.
+
+Yuxiang Xie et al. Forty tasks contain controlled causes that require interaction to diagnose. A shared MCP interface supports different agent and robot harnesses, while evaluator-only information records failure and recovery events. The simulation protocol includes memory-free controls to distinguish retained experience from resampling gains. LEAF-Lite is a prompt-only harness derived from the study. Scores should retain the task instances, retry budget, and recovery category rather than collapsing all outcomes into one success rate. Sources: [v1, §3 benchmark and evaluation](https://arxiv.org/html/2611.36670v1); [Project](https://peter-cuhk.github.io/LEAF/).
+
+### RoboDojo-Mirror
+
+**[Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies](https://arxiv.org/abs/2611.33010)** · 2026-11-24.
+
+Xuanchen Liu et al. The benchmark holds tasks, checkpoints, and interfaces fixed while comparing mirror-free, single-mirror, dual-mirror, and mirrored-tabletop conditions. Geometrically matched non-reflective panels help distinguish reflection failures from obstacle collisions. Simulation includes GPT-6 Astra alongside learned policies; the reported real-robot experiments concern π₀.₅ and FastWAM, not a demonstrated real-robot RUA result. Sources: [v1, §3 protocol and evaluation](https://arxiv.org/html/2611.33010v1).
+
+### ICLWorld
+
+**[ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds](https://arxiv.org/abs/2611.32649)** · 2026-11-24.
+
+Qingle Liu et al. Tasks combine a goal, an arbitrary rule, an interactive environment, and a final-state verifier. UIverse exposes both digital and physical environments through a common interface. The benchmark includes 30 environments, 160 tasks, and rule variants with resampling and transfer conditions. Demonstration comprehension, rule-question accuracy, and closed-loop task completion are distinct measurements; the robot-use evaluation is not interchangeable with the computer-use score. Sources: [v1, §3 benchmark and protocol](https://arxiv.org/html/2611.32649v1); [Project](https://iclworld.github.io) · [Code](https://github.com/ICLWorld/ICLWorld).
+
 ### RUIBench
 
 **[RUIBench: What Makes a Good Robot-Use Interface?](https://arxiv.org/abs/2611.31115)** · 2026-11-23.
@@ -166,8 +312,16 @@ Language planning, executable robot control, reusable skills, and robot-dev agen
 
 | First release | Work | Connection to RUA | Observed attention |
 | --- | --- | --- | --- |
+| 2026-12-03 | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) | **Robot development.** Coding agents revise demonstration generators, data, and training recipes using student-policy failures. | Not verified |
+| 2026-12-03 | [Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](https://arxiv.org/abs/2612.05648) | **Harness diagnostics.** Evidence-checked trajectory reports identify failures for subsequent harness improvement. | Not verified |
 | 2026-12-02 | [Cléo: From Robot-Use To Robot-Dev Agents](https://cleo.blog/) | **Project report; robot development.** Builds simulation, generates teacher data, trains a separate reactive policy, and iterates using rollout failures. The frontier agent runs during development; the deployed student controls the robot. | [X: 84,267](https://x.com/junyi42/status/2127845681163599947) |
+| 2026-12-01 | [RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957) | **Robot-dev benchmark.** Coding agents reconstruct simulation assets that must load, remain stable, and support robot interaction. | Not verified |
 | 2026-11-30 | [RoMA](https://arxiv.org/abs/2611.41797) | **RUA environment scaling.** Generated simulation environments supply training tasks for a robot-use policy. | [HF: 9](https://huggingface.co/papers/2611.41797) |
+| 2026-11-30 | [Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](https://arxiv.org/abs/2611.41846) | **Harness development.** A coding agent trains stage-specific skills and localizers for a frozen VLM to use at deployment. | Not verified |
+| 2026-11-28 | [Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision](https://arxiv.org/abs/2611.38632) | **Tactile program synthesis.** A human demonstration and contact priors guide locally executable supervision without runtime model calls. | Not verified |
+| 2026-11-27 | [Structuring Robotic Harnesses Through Adversarial and Collaborative Play](https://arxiv.org/abs/2611.37676) | **Code-policy refinement.** Adversarial scene variations and collaborative tasks improve frozen programs before deployment. | Not verified |
+| 2026-11-27 | [Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents](https://arxiv.org/abs/2611.36808) | **Executable world models.** Agents develop code worlds and certified subgoal checks; the resulting programs execute without language-model calls. | Not verified |
+| 2026-11-24 | [PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents](https://arxiv.org/abs/2611.33144) | **Dexterous program synthesis.** Coding agents explore and refine bimanual programs in simulation for model-free deployment. | Not verified |
 | 2026-11-13 | [PEAR / Robot-Use RL](https://arxiv.org/abs/2611.18562) | **RUA post-training.** Reward-based training updates the agent itself; see the RL section for method details. | [X: 121,321](https://x.com/jmtang42/status/2121303649976455502) |
 | 2026-10-29 | [Gym-Anything for Robotics: Scaling physical simulations with digital agents](https://arxiv.org/abs/2610.40565) | **Environment and data construction.** Coding agents build and audit simulation environments for agent evaluation and policy learning. Its RoboWorld differs from the 84-task RobotWorld benchmark. | Not verified |
 | 2026-10-16 | [HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479v3) | **Robot-use harness.** Reviewed v3 uses a shared Python interface and 14 generic tools across simulation and real robots. | [HF: 54](https://huggingface.co/papers/2610.23479) |
@@ -175,6 +329,56 @@ Language planning, executable robot control, reusable skills, and robot-dev agen
 | 2026-06-18 | [ENPIRE: Agentic Robot Policy Self-Improvement in the Real World](https://arxiv.org/abs/2606.19980) | **Robot development.** Agents manage physical evaluation and policy-improvement loops, including resets, verification, and training changes. | [HF: 14](https://huggingface.co/papers/2606.19980) |
 | 2026-06-17 | [Playful Agentic Robot Learning (RATs)](https://arxiv.org/abs/2606.19419) | **Exploration and skill memory.** Invents play tasks, revises code through feedback, and accumulates skills for downstream tasks without gradient updates. | [HF: 48](https://huggingface.co/papers/2606.19419) |
 | 2026-06-15 | [RHO: Your Coding Agent is Secretly a Roboticist](https://arxiv.org/abs/2606.16458) | **Robot development.** Improves multi-file policy repositories using execution and reward feedback. Abstract-screened; detailed methods not reviewed here. | Not verified |
+
+### Notes on recent additions
+
+#### Agentic Data Curation
+
+**[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)** · 2026-12-03.
+
+Xinyue Zhu et al. A coding agent writes privileged teacher code, generates demonstrations, trains a separate student, and revises the pipeline after evaluation. The agent uses a sandbox with explicit compute and evaluation budgets. The study spans 25 tasks on nine benchmarks and several student architectures, including vision-language-action models. Its reported 98.0% average concerns eleven single tasks, not all 25; some simulated policies also receive zero-shot physical transfer tests. Source: [v1, §3 and evaluation](https://arxiv.org/html/2612.06252v1).
+
+#### Evidence-Grounded Trajectory Diagnosis
+
+**[Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](https://arxiv.org/abs/2612.05648)** · 2026-12-03.
+
+Sida He et al. A four-stage workflow preserves physical events, separates observations from causal claims, and verifies the final report against fixed execution evidence. Evaluation covers 193 failed RoboCasa365 trajectories from 44 tasks, with diagnosis development and validation separated from formal collection. Coverage is judged using AI review and reference events. The measured output is a diagnostic report; the study does not establish an end-to-end gain from autonomously updating the robot policy. Source: [v1, workflow and experimental protocol](https://arxiv.org/html/2612.05648v1).
+
+#### RoboSimReady
+
+**[RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957)** · 2026-12-01.
+
+Bingxuan Li et al. Three tracks cover scene, object, and demonstration Real2Sim across MuJoCo and Isaac Sim. Agents receive real observation packages and create native simulator assets under fixed wall-clock budgets. Deterministic physical checks and robot interaction tests assess readiness, separately from visual reconstruction fidelity. This evaluates environment-building agents, not runtime robot-control performance. Source: [v1, task definitions, sandbox, and evaluation](https://arxiv.org/html/2612.00957v1).
+
+#### Harness²
+
+**[Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](https://arxiv.org/abs/2611.41846)** · 2026-11-30.
+
+Zekai Li et al. An outer coding-agent harness builds an inner VLM harness in simulation. It decides which stages need learned VLA skills, visual localizers, or scripts, runs their training pipelines, and repairs failed stages. The deployed inner VLM remains frozen but calls the learned tools and checks new observations. Eight fine-grained RoboDojo tasks and two physical insertion tasks provide evidence. Tool training and agent-weight training are different here. Source: [v2, §3 and evaluation](https://arxiv.org/html/2611.41846v2).
+
+#### Code as Tactile Supervisor
+
+**[Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision](https://arxiv.org/abs/2611.38632)** · 2026-11-28.
+
+Zhuoran Li et al. CaTS adapts one human RGB-D demonstration into a stage plan, then synthesizes contact supervisors using physics-grounded tactile patterns. The compiled program evaluates live tactile feedback, bounded adjustments, and stage transitions locally. Six physical and twenty simulated tasks support the evaluation. Demonstration-conditioned program construction does not by itself imply SFT of the agent; the foundation model is absent from the execution loop. Source: [v1, §3 and evaluation](https://arxiv.org/html/2611.38632v1).
+
+#### RALLY
+
+**[Structuring Robotic Harnesses Through Adversarial and Collaborative Play](https://arxiv.org/abs/2611.37676)** · 2026-11-27.
+
+Hanjun Yoo et al. Alice reads an existing harness agent Bob’s code and execution traces, then proposes task-preserving perturbations or related tasks for further refinement. Bob updates the program, and the final code policy is frozen at deployment. The study uses LIBERO refinement, perturbed simulation benchmarks, cross-task transfer, and physical trials. This is external program development rather than reinforcement learning of the language-model weights. Source: [v1, §3 and evaluation](https://arxiv.org/html/2611.37676v1).
+
+#### Predictive Code Worlds
+
+**[Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents](https://arxiv.org/abs/2611.36808)** · 2026-11-27.
+
+Ge Wang et al. The agent writes measured scene facts, action effects, and progress checks into a code world, then builds the task policy on that representation. Fault injection certifies which subgoal predictions may trigger rollback. Development uses separate seeds from held-out evaluation on LIBERO-PRO, Robosuite, and BEHAVIOR-1K. The deployment artifact is a program with no language model in the loop, so this is a code-policy development reference rather than agent-weight post-training. Source: [v1, §3 and evaluation](https://arxiv.org/html/2611.36808v1).
+
+#### PyRUA-Dex
+
+**[PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents](https://arxiv.org/abs/2611.33144)** · 2026-11-24.
+
+Feixiang Ruan et al. Parallel coding agents explore task programs, and another agent condenses successful attempts into a task library and one program. Refinement improves robustness over randomized layouts. The deployed program reads sensor observations and executes without language-model calls. Bench2Dex, DexJoCo, and real bimanual dexterous tasks provide evidence. The paper’s program distillation does not establish teacher-to-student model-weight transfer. Source: [v1, §3 and evaluation](https://arxiv.org/html/2611.33144v1).
 
 ### 2022–2024: foundations
 
@@ -187,6 +391,14 @@ Language planning, executable robot control, reusable skills, and robot-dev agen
 | 2022 | [Code as Policies](https://arxiv.org/abs/2209.07753) | **Executable control.** Generates programs composing perception and control APIs, including feedback loops. | [C: 2,733](https://openalex.org/W4383097638) · [HF: 1](https://huggingface.co/papers/2209.07753) |
 | 2022 | [Inner Monologue](https://arxiv.org/abs/2207.05608) | **Feedback planning.** Feeds scene descriptions and success feedback back into language planning. | [C: 1,983](https://openalex.org/W4285428875) |
 | 2022 | [SayCan: Do As I Can, Not As I Say](https://arxiv.org/abs/2204.01691) | **Skill planning.** Grounds language-level skill selection in learned affordances. | [C: 4,155](https://openalex.org/W4224912544) · [HF: 1](https://huggingface.co/papers/2204.01691) |
+
+## Resources
+
+### Agentic Policies: A Tutorial
+
+**[Agentic Policies: A Tutorial](https://arxiv.org/abs/2612.06301)** · 2026-12-03.
+
+Benjamin A. Christie, Simon Stepputtis, and Dylan P. Losey. The tutorial formalizes an off-the-shelf model plus a tools, prompt, and runtime harness. It develops a minimal simulated Push-T implementation and extends it to physical grounding, external memory, and safety-oriented design. The model is not trained on the robot or task. Its interactive website and examples are instructional resources, not a matched leaderboard comparison. Sources: [v1 tutorial](https://arxiv.org/pdf/2612.06301v1), [interactive website](https://agenticpolicies.org), [implementation](https://github.com/VT-Collab/agentic-tutorial/blob/main/agentic_policy.py).
 
 ## Reading the evidence
 
