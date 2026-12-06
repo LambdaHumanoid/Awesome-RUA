@@ -62,6 +62,8 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 - **[JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009)** (2026-11-11). Studies history, action duration, experience reuse, and scene geometry with a frozen model. [Project](https://zefanw.github.io/JustRUA/)
 
+- **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)** (2026-11-10). Task, action and commit gates check a frozen planner's decisions against live camera views before the arm moves; RoboRisk measures harm in simulation and on a real arm. `Also: benchmark` [Project](https://zhuqinfeng1999.github.io/LEASH/) · [Code](https://github.com/zhuqinfeng1999/LEASH)
+
 - **[Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/abs/2611.01560)** (2026-11-01). Unified tools and execution feedback enable out-of-the-box open-model robot use. [Code](https://github.com/Open-RUA/uni-robot-agent)
 
 - **[Astranomy: An Empirical Study of GPT-6 Astra as a Native Robot Policy](https://research.nvidia.com/labs/srl/projects/astranomy/)** (Report · 2026-10-14). Compares direct, agentic, and orchestrated robot policies.

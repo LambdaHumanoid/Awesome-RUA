@@ -98,6 +98,14 @@ Sources: [v0.1 release](https://github.com/fast-rua/ORA/releases/tag/v0.1.0), [v
 
 Zefan Wang et al. Controlled simulation study on RoboDojo. The final harness retains episode history, bounded motion, grip readings, predicted depth, and coordinate-solving code. Demonstration reuse and self-written skills are ablations, not components of the final configuration. The study uses a selected 111-episode evaluation set rather than the full 2,100-episode benchmark protocol; its sequential design choices are not a full factorial comparison. Source: [v1, §§2–5](https://arxiv.org/html/2611.16009v1).
 
+### LEASH
+
+**[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)** · 2026-11-10.
+
+Qinfeng Zhu et al.; first submitted **2026-11-10**, reviewed **v1**. Frozen planners act through a tool-calling robot harness; LEASH adds a task gate before planning, an action gate before each tool call, and a commit gate before irreversible operations such as releasing the gripper or pouring. A multimodal decision model (Jev by default) scores each candidate against the current camera views; a rejected action returns to the planner for replanning, and no planner weights change. RoboRisk covers five risk categories with 92 simulated tasks (MuJoCo, Franka Panda, three seeds) and 13 real-robot tasks (Dobot CR5V2 with two RealSense D455 cameras, one run each); outcomes are manually judged. Author-reported: GPT-6 Astra's harm rate falls from 11.23% to 0.00% in simulation and from 15.38% to 0.00% on the real robot, and safe-success rate rises for every reported planner and environment pair. Residual harm remains for weaker planners (GPT-6 Luna, 12.68% in simulation; Grok 4.7, 38.46% on the real robot).
+
+[Paper v1](https://arxiv.org/abs/2611.14115v1) · [Project](https://zhuqinfeng1999.github.io/LEASH/) · [Code](https://github.com/zhuqinfeng1999/LEASH)
+
 ### uni-robot-agent
 
 **[Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/abs/2611.01560)** · 2026-11-01.
