@@ -6,6 +6,12 @@
 
 ## Inference-time Agents
 
+### Tripwire / TRIP
+
+**[Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance](https://arxiv.org/html/2611.27182v1)** · v1, 2026-11-20; reviewed 2026-12-06 following the December 5 author announcement.
+
+Sunli Chen, Yun Zong, Qinhong Zhou, Xiaowen Qiu, Jiaben Chen, Zeyuan Yang, and Chuang Gan; UMass Amherst and University of Minnesota Twin Cities. A frozen agent writes stateful Python monitors that query a compact VLM and combine perception, depth, and memory to interrupt a policy call before returning control to the agent. No policy fine-tuning is required. RoboHD comprises 168 simulated scenes; physics pauses during model computation there. Real-robot execution does not pause. The authors report 25/40 real-robot successes under two disturbance conditions, versus 5/40 for the turn-based harness. Sources: v1 §§3–4; [project](https://umass-embodied-agi.github.io/TripwireAgent/). The paper predates the announcement; it is not a December paper release.
+
 ### ADLIB
 
 **[ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833)** · 2026-12-03.
@@ -204,6 +210,12 @@ Uses uni-robot-agent in LIBERO, retaining 793 successful teacher episodes and 20
 
 ## Reinforcement Learning
 
+### FlashRobo
+
+**[FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://xiyuanyang45.github.io/FlashRobo/)** · Technical report released 2026-12-04; project and implementation reviewed 2026-12-06.
+
+Equal contributors Xiyuan Yang and Lingjie Chen (UIUC), and Pinxin Liu (University of Rochester), with collaborators at UT Austin, Meta, Stanford, UC Berkeley, Northwestern, and independent researchers; affiliations are listed in the [official repository](https://github.com/xiyuanyang45/FlashRobo). LoRA-based length-aware GRPO further trains Qwen3.8-27B-PEAR; successful groups receive a relative length penalty. A rollout-trained DFlash2 drafter and an NVFP4 tensor-parallel megakernel accelerate decoding. Simulation evaluations span LIBERO, LIBERO-Pro, RoboDojo, and RoboLab-120. Reported success at a 128k-token generation budget is 74.3%, 63.6%, 69.5%, and 33.3%, respectively. **Timing:** the project explicitly describes recorded episodes re-timed at measured 2× B300 decoding speeds, not live closed-loop measurements. The approximately 14× headline multiplies separately measured factors; it should not be presented as measured real-robot task speedup. [Report PDF](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) · [Author-linked models](https://huggingface.co/collections/DCTR/flashrobo-6b1224b4b49760f678db3fc1).
+
 ### Fast-RUA
 
 **[Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021)** · 2026-12-03.
@@ -261,6 +273,12 @@ Benjamin Pikus et al. Zero-real Agent Policy first mines the base model's own su
 Max Fu et al. Includes CaP-Gym, CaP-Bench, CaP-Agent0, and CaP-RL. The framework studies API abstraction, execution feedback, multi-turn code generation, and skill synthesis. CaP-RL directly updates a coding model with GRPO on three simulated tasks. Training uses privileged state APIs; evaluation includes noisy perception APIs and real Franka cube tasks. This is an important earlier robot-code RL reference, with different observations and action abstractions from native visual-action RUAs. Source: [§2–5](https://arxiv.org/html/2603.22435v1).
 
 ## Benchmarks & Evaluation
+
+### AgentDexBench
+
+**[AgentDexBench: Benchmarking language models on fine motor kitchen manipulation](https://x.com/CollinearAI/status/2128646504579821962)** · Collinear AI institutional X article, published 2026-12-04; full article read 2026-12-06.
+
+The agent sets 30 position targets for a mobile single arm with a five-finger hand, observing stereo RGB without measured joint states or depth. Classical servos execute targets; simulation pauses between turns. Twenty-five kitchen tasks in a MuJoCo/MolmoSpaces scene score task completion only when the damage checks also pass. The authors report 14/100 passes for GPT-6.2 Astra and 8/100 for Claude Fable 5.2, with overlapping reported confidence intervals. Reference solutions were verified for 21/25 tasks; the article documents contact-model and cross-CPU replay limitations. **Evidence:** simulation report, not real hardware. The reviewed article provides no individually named contributors or verified standalone paper/code release; Collinear AI is the source organization.
 
 ### Code-as-Policy Deployment Audit
 

@@ -4,6 +4,18 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-06
+
+[Window and source notes](POSTS.md#verified-december-46-window): December 4 08:00 through December 6 08:00, Asia/Shanghai. Direct X readings compiled at December 6 **10:54:17**; counts were observed during the collection session, not at the scheduled cutoff.
+
+| First-hand post | Likes | Reposts | Views |
+| --- | ---: | ---: | ---: |
+| [AgentDexBench / Collinear AI](https://x.com/CollinearAI/status/2128646504579821962) | 369 | 16 | 136,911 |
+| [FlashRobo / Lingjie Chen](https://x.com/LingjieChen127/status/2128991236186910849) | 298 | 70 | 48,038 |
+| [TRIP / Sunli Chen](https://x.com/SunliChen8/status/2128901581940883607) | 4 | 1 | 91 |
+
+Ordered by selected-post likes, not scientific quality or maximum project-wide engagement. [Structured snapshot](data/attention-2026-12-06.json). Earlier snapshots remain unchanged.
+
 ## X snapshot — 2026-12-04
 
 The [latest verified posts](POSTS.md#latest-verified-additions--2026-12-04) cover publication times from December 2 at 08:00 to December 4 at 08:00, Asia/Shanghai. Cumulative engagement was read directly on X during **December 4, 10:00–10:12**; it is not a historical 08:00 snapshot or a measure of engagement earned in the window.

@@ -32,6 +32,8 @@ In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-
 
 Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
 
+- **[Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance](https://arxiv.org/abs/2611.27182)** (2026-11-20; X announcement 2026-12-05). Frozen agents write stateful monitors that interrupt running policies and return control for replanning. Simulation and real-robot evaluation. [Project](https://umass-embodied-agi.github.io/TripwireAgent/)
+
 - **[ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833)** (2026-12-03). A language agent selects prepared motions while a fast decision model edits them and requests replanning on a simulated and real humanoid.
 
 - **[Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents](https://arxiv.org/abs/2612.05002)** (2026-12-03). Explicit geometric instructions, motion verification, and execution feedback support open-weight planners in simulation. [Code](https://github.com/Harbara-Ai/ManipISA)
@@ -100,6 +102,8 @@ Learning from teacher trajectories, reasoning supervision, and demonstrations.
 
 Reward-driven updates to the agent from robot interaction.
 
+- **[FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://xiyuanyang45.github.io/FlashRobo/)** (Technical report · 2026-12-04). Length-aware RL, a trained draft model, and a tensor-parallel megakernel accelerate a PEAR-based policy. Evaluated in simulation; timing demonstrations use re-timed rollouts. [Code](https://github.com/xiyuanyang45/FlashRobo)
+
 - **[Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021)** (2026-12-03). Concise expert-trace SFT and simulation RL train a Qwen robot-use agent with 3D tools for local real-time deployment. `Also: distillation` [Project](https://roboterax.github.io/Fast-RUA) · [Code](https://github.com/roboterax/Fast-RUA)
 
 - **[InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://arxiv.org/abs/2612.04415)** (2026-12-01). World-state feedback trains VLM planners to align commands with frozen low-level executors across embodied simulation benchmarks.
@@ -121,6 +125,8 @@ Reward-driven updates to the agent from robot interaction.
 ## Benchmarks & Evaluation
 
 Task suites and controlled evaluation resources. JustRUA and Astranomy, listed above, also provide controlled studies.
+
+- **[AgentDexBench: Benchmarking language models on fine motor kitchen manipulation](https://x.com/CollinearAI/status/2128646504579821962)** (Institutional report · 2026-12-04). Collinear AI evaluates direct joint-target control from stereo RGB on 25 simulated kitchen tasks, with strict damage-aware success criteria.
 
 - **[What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930)** (2026-12-02). Open-weight model evaluations audit silent failures, pipeline defects, and the gap between privileged and sensor APIs.
 

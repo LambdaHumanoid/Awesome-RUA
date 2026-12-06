@@ -1,0 +1,11 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {"start_inclusive": "2026-12-04T08:00:00+08:00", "end_exclusive": "2026-12-06T08:00:00+08:00"},
+  "snapshot_compiled_at": "2026-12-06T10:54:17+08:00",
+  "observation_note": "Direct X readings during the December 6 collection session, before compilation; per-post observation seconds were not recorded. Cumulative counts, not a historical 08:00 snapshot.",
+  "posts": [
+    {"work": "AgentDexBench", "author": "Collinear AI", "url": "https://x.com/CollinearAI/status/2128646504579821962", "published_at": "2026-12-04T00:24:09Z", "likes": 369, "reposts": 16, "views": 136911, "read_scope": "full institutional article"},
+    {"work": "FlashRobo", "author": "Lingjie Chen", "url": "https://x.com/LingjieChen127/status/2128991236186910849", "published_at": "2026-12-04T23:14:00Z", "likes": 298, "reposts": 70, "views": 48038, "read_scope": "full main post; visible reply excerpts; official project methods"},
+    {"work": "TRIP", "author": "Sunli Chen", "url": "https://x.com/SunliChen8/status/2128901581940883607", "published_at": "2026-12-04T17:17:44Z", "likes": 4, "reposts": 1, "views": 91, "read_scope": "full main post and source-link reply; paper v1 methods"}
+  ]
+}

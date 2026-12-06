@@ -20,6 +20,18 @@ Coverage: direct X search for robot-use terms and Neso, followed by original-pos
 
 ## Research announcements
 
+### Verified December 4–6 window
+
+Selected posts published in **2026-12-04 08:00 ≤ time < 2026-12-06 08:00 (Asia/Shanghai)**. Read directly on X during the December 6 collection session; the snapshot was compiled at **10:54:17 Asia/Shanghai**, after the scheduled cutoff. Counts are cumulative observations during that session, not a historical 08:00 snapshot. Ordered by observed likes. All three main posts were read in full; supporting paper/project methods were checked separately. Search coverage is selective.
+
+| Published (Asia/Shanghai) | Work / original post | Institutions and people | Contribution / sources | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-04 08:24 | [AgentDexBench — Collinear AI](https://x.com/CollinearAI/status/2128646504579821962) | Collinear AI; individual contributors not identified in the article | New simulation benchmark report: stereo RGB to joint targets, 25 kitchen tasks, strict damage-aware evaluation. The linked institutional article is the primary report; standalone paper/code not verified. | 369 / 16 / 136,911 |
+| 2026-12-05 07:14 | [FlashRobo — Lingjie Chen](https://x.com/LingjieChen127/status/2128991236186910849) | UIUC, Rochester and collaborators; Xiyuan Yang, Lingjie Chen, Pinxin Liu (equal contributors) | New report: length-aware RL, rollout-trained draft decoding, and deployment kernels. Simulation; re-timed rollouts rather than live robot timing. [Project](https://xiyuanyang45.github.io/FlashRobo/) · [Code and full affiliations](https://github.com/xiyuanyang45/FlashRobo) | 298 / 70 / 48,038 |
+| 2026-12-05 01:17 | [TRIP — Sunli Chen](https://x.com/SunliChen8/status/2128901581940883607) | UMass Amherst; University of Minnesota Twin Cities; Sunli Chen, Yun Zong, Chuang Gan and collaborators | New author announcement of a November paper: agent-written monitors interrupt running policies under human disturbance. Simulation and real robot evidence. [Paper v1](https://arxiv.org/html/2611.27182v1) · [Project](https://umass-embodied-agi.github.io/TripwireAgent/) | 4 / 1 / 91 |
+
+Fast-RUA was already indexed in the December 5 paper update and is not duplicated. [Jiaxin Ge's VisGym retrospective](https://x.com/jiaxin_ge_/status/2129270501000585580) was screened as discussion of older work, not a new paper. [Structured engagement snapshot](data/attention-2026-12-06.json).
+
 | Date | Author / post | Why read it | Supporting source |
 | --- | --- | --- | --- |
 | 2026-11-14 | [Rui Yan — Physical Agent](https://x.com/RuiJerryYan/status/2121531033489133895) | Introduces a 4B agent with physical tool calls, released weights, and demonstration-based in-context adaptation. | [Project](https://physical-agent-project.github.io/) |
