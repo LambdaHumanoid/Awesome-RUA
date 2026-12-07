@@ -4,6 +4,16 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-07
+
+[Window and source notes](POSTS.md#latest-verified-additions--2026-12-07): December 5 08:00 through December 7 08:00, Asia/Shanghai. Direct X counts observed during **December 7, 08:05–08:08** are cumulative, not a historical cutoff snapshot.
+
+| First-hand post | Likes | Reposts | Views |
+| --- | ---: | ---: | ---: |
+| [Helpful, Honest, and Harmless Robots / Logan Bhamidipaty](https://x.com/loganmb_/status/2129675798286381083) | 35 | 10 | 3,634 |
+
+One qualifying new work verified; no cross-project popularity ranking is inferred. [Structured snapshot](data/attention-2026-12-07.json). Earlier snapshots remain unchanged.
+
 ## X snapshot — 2026-12-06
 
 [Window and source notes](POSTS.md#verified-december-46-window): December 4 08:00 through December 6 08:00, Asia/Shanghai. Direct X readings compiled at December 6 **10:54:17**; counts were observed during the collection session, not at the scheduled cutoff.

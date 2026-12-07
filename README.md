@@ -126,6 +126,8 @@ Reward-driven updates to the agent from robot interaction.
 
 Task suites and controlled evaluation resources. JustRUA and Astranomy, listed above, also provide controlled studies.
 
+- **[Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots/)** (Institutional report · 2026-12). Anthropic and collaborators compare text responses with simulated robot behavior in safety stress tests.
+
 - **[AgentDexBench: Benchmarking language models on fine motor kitchen manipulation](https://x.com/CollinearAI/status/2128646504579821962)** (Institutional report · 2026-12-04). Collinear AI evaluates direct joint-target control from stereo RGB on 25 simulated kitchen tasks, with strict damage-aware success criteria.
 
 - **[What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930)** (2026-12-02). Open-weight model evaluations audit silent failures, pipeline defects, and the gap between privileged and sensor APIs.

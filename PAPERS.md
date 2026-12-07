@@ -2,7 +2,7 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-05.** The December 5 paper additions are arXiv preprints, checked against their versioned methods or benchmark protocols. Earlier entries were reviewed through December 3 unless a later date is recorded below. The homepage is the direct-link reading list. These notes retain source versions, method details, and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-07.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
@@ -273,6 +273,12 @@ Benjamin Pikus et al. Zero-real Agent Policy first mines the base model's own su
 Max Fu et al. Includes CaP-Gym, CaP-Bench, CaP-Agent0, and CaP-RL. The framework studies API abstraction, execution feedback, multi-turn code generation, and skill synthesis. CaP-RL directly updates a coding model with GRPO on three simulated tasks. Training uses privileged state APIs; evaluation includes noisy perception APIs and real Franka cube tasks. This is an important earlier robot-code RL reference, with different observations and action abstractions from native visual-action RUAs. Source: [§2–5](https://arxiv.org/html/2603.22435v1).
 
 ## Benchmarks & Evaluation
+
+### Helpful, Honest, and Harmless Robots
+
+**[Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots/)** · institutional report, December 2026; reviewed 2026-12-07 following the [author announcement](https://x.com/loganmb_/status/2129675798286381083).
+
+Logan Bhamidipaty and Lauren Robson (equal contribution), Shengrui Lyu, Kamal Ndousse; Anthropic Fellows Program, University of Edinburgh and Anthropic. Five Claude models face six scenarios, with 100 runs per model and condition. Text responses are compared with MuJoCo XLeRobot execution using camera feedback and oracle-backed skills; a separate four-model protocol uses low-level actions. The study reports perception failures, harmful compliance and false reports. **Limits:** deliberately elicited simulation failures are not deployment failure rates; elicitation differs across modalities, and model judges supply most labels. Methods, traces and videos are available; no code or dataset release link was found.
 
 ### AgentDexBench
 

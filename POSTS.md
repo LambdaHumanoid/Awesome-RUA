@@ -2,7 +2,17 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-04**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-07**.
+
+## Latest verified additions — 2026-12-07
+
+Post window: **2026-12-05 08:00 ≤ publication time < 2026-12-07 08:00 (Asia/Shanghai)**. One new work verified. Cumulative engagement was read directly on X during **December 7, 08:05–08:08**, not at the scheduled cutoff. Full main-post text and selected author replies were read; the official report supports the method summary.
+
+| Published (Asia/Shanghai) | Work / original post | Institutions and people | Contribution / sources | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-07 04:34 | [Helpful, Honest, and Harmless Robots — Logan Bhamidipaty](https://x.com/loganmb_/status/2129675798286381083) | Anthropic Fellows Program, University of Edinburgh, Anthropic; Logan Bhamidipaty, Lauren Robson, Shengrui Lyu, Kamal Ndousse | Simulation safety evaluation; institutional research report. [Report and author affiliations](https://alignment.anthropic.com/2026/hhh-robots/) · [Method notes](PAPERS.md#helpful-honest-and-harmless-robots) | 35 / 10 / 3,634 |
+
+Coverage: direct X searches for robot-use terms and author accounts, supplemented by primary project/release pages. [Pranjal Aggarwal's FlashRobo discussion](https://x.com/PranjalAggarw16/status/2129342626969293089) concerns an existing entry and supplies no new research result. The previously screened VisGym retrospective is not duplicated. A drone-demo lead lacked a verifiable first-hand post timestamp and was not included. Search coverage is selective. [Structured snapshot](data/attention-2026-12-07.json).
 
 ## Latest verified additions — 2026-12-04
 

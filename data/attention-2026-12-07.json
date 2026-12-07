@@ -1,0 +1,25 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-05T08:00:00+08:00",
+    "end_exclusive": "2026-12-07T08:00:00+08:00"
+  },
+  "observation_interval": {
+    "start": "2026-12-07T08:05:00+08:00",
+    "end": "2026-12-07T08:08:00+08:00"
+  },
+  "observation_note": "Direct X readings during this interval; per-post observation seconds were not recorded. Cumulative counts, not a historical 08:00 snapshot or engagement earned within the publication window.",
+  "posts": [
+    {
+      "work": "Helpful, Honest, and Harmless Robots",
+      "author": "Logan Bhamidipaty",
+      "url": "https://x.com/loganmb_/status/2129675798286381083",
+      "published_at": "2026-12-06T20:34:12Z",
+      "likes": 35,
+      "reposts": 10,
+      "views": 3634,
+      "read_scope": "full main post and selected author replies; official report methods checked separately",
+      "primary_sources": ["https://alignment.anthropic.com/2026/hhh-robots/"]
+    }
+  ]
+}
