@@ -1,0 +1,26 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-07T08:00:00+08:00",
+    "end_exclusive": "2026-12-09T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-09T08:56:55+08:00",
+  "observation_note": "Direct X readings during the December 9 collection session before compilation; per-post observation seconds were not recorded. Cumulative counts, not a historical 08:00 snapshot.",
+  "posts": [
+    {
+      "work": "HUD rua direct-control interface",
+      "author": "rua (@rua_hud)",
+      "url": "https://x.com/rua_hud/status/2130009176701337971",
+      "published_at": "2026-12-07T18:38:56Z",
+      "likes": 16,
+      "reposts": 6,
+      "views": 656,
+      "read_scope": "full main post and selected replies; official report, code and interface guide checked separately",
+      "primary_sources": [
+        "https://rua.hud.ai/blog/direct-control",
+        "https://github.com/hud-evals/rua",
+        "https://docs.rua.hud.ai/guides/direct-control"
+      ]
+    }
+  ]
+}

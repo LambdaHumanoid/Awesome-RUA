@@ -4,6 +4,16 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-09
+
+[Window and reading scope](POSTS.md#latest-verified-additions--2026-12-09): December 7 08:00 through December 9 08:00, Asia/Shanghai. Direct X observations compiled at **December 9 08:56:55**; cumulative counts from the collection session, not cutoff-time counts.
+
+| First-hand post | Likes | Reposts | Views |
+| --- | ---: | ---: | ---: |
+| [HUD rua / @rua_hud](https://x.com/rua_hud/status/2130009176701337971) | 16 | 6 | 656 |
+
+[Structured snapshot](data/attention-2026-12-09.json). Earlier snapshots remain unchanged.
+
 ## X snapshot — 2026-12-07
 
 [Window and source notes](POSTS.md#latest-verified-additions--2026-12-07): December 5 08:00 through December 7 08:00, Asia/Shanghai. Direct X counts observed during **December 7, 08:05–08:08** are cumulative, not a historical cutoff snapshot.

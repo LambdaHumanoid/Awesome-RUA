@@ -2,7 +2,7 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-07.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-09.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
@@ -425,6 +425,12 @@ Feixiang Ruan et al. Parallel coding agents explore task programs, and another a
 | 2022 | [SayCan: Do As I Can, Not As I Say](https://arxiv.org/abs/2204.01691) | **Skill planning.** Grounds language-level skill selection in learned affordances. | [C: 4,155](https://openalex.org/W4224912544) · [HF: 1](https://huggingface.co/papers/2204.01691) |
 
 ## Resources
+
+### HUD rua direct-control interface
+
+**[Toward A Standardized Interface for Direct Robot Control](https://rua.hud.ai/blog/direct-control)** · software / project report, 2026-12-04; reviewed 2026-12-09 following the December 8 (Asia/Shanghai) X announcement.
+
+The rua team, HUD; individual contributors are not named in the report. A single `move` tool takes timed body-part keyframes; interpolation and a shared timeline coordinate path and speed. Embodiment descriptions supply action spaces and limits, while execution returns camera/state observations. This is an inference-time interface, not a new SFT/RL model. The public examples and traces support simulation use; no real-robot result is established here. Contract-level checks do not provide a general reach/collision guarantee. [Apache-2.0 code](https://github.com/hud-evals/rua) · [Interface guide](https://docs.rua.hud.ai/guides/direct-control).
 
 ### Agentic Policies: A Tutorial
 

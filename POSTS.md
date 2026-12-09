@@ -2,7 +2,17 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-07**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-09**.
+
+## Latest verified additions — 2026-12-09
+
+Window: **2026-12-07 08:00 ≤ X publication < 2026-12-09 08:00 (Asia/Shanghai)**. One verified new repository entry. Full main-post text and selected replies were read directly on X during the December 9 collection session; counts are cumulative observations, compiled at **08:56:55**, not a historical 08:00 snapshot. Per-post collection seconds were not recorded.
+
+| Published (Asia/Shanghai) | Work / original post | Institution and people | Contribution / sources | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-08 02:38:56 | [HUD rua — @rua_hud](https://x.com/rua_hud/status/2130009176701337971) | HUD, the rua team; individual authors not listed | Direct-control interface release announcement; report dated December 4. Timed body-part keyframes and execution feedback. Simulation software. [Report](https://rua.hud.ai/blog/direct-control) · [Code](https://github.com/hud-evals/rua) · [Notes](PAPERS.md#hud-rua-direct-control-interface) | 16 / 6 / 656 |
+
+Coverage: direct X robot-use searches, targeted project searches, official reports, code and arXiv screening. Fast-RUA summaries and Show-Harness retrospective discussion did not establish new results. Genie Master-Harness, R²SI and RUAcc-3D were primary-source leads without verified in-window X announcements; CarryOn's repository dates its release to October. These were not counted as new X announcements. Search is selective, and this single selected post does not establish a project-wide popularity ranking. [Structured snapshot](data/attention-2026-12-09.json).
 
 ## Latest verified additions — 2026-12-07
 

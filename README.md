@@ -190,6 +190,8 @@ Language planning, executable robot control, reusable skills, and robot-dev agen
 
 ### Implementations & harnesses
 
+- **[HUD rua — direct robot control](https://github.com/hud-evals/rua)** (Software). A shared `move` tool expresses timed body-part targets and returns execution observations, with replayable simulation traces. [Report](https://rua.hud.ai/blog/direct-control) · [Docs](https://docs.rua.hud.ai/guides/direct-control)
+
 - [ORA](https://github.com/fast-rua/ORA) — Open-model robot-use harness with tool-call and Python code modes; v0.1 simulation report linked above.
 - [PEAR](https://github.com/mit-han-lab/pear) — Robot-use RL training infrastructure and simulation/real-robot workflows.
 - [Guava](https://github.com/hdacnw/guava-release) — Manipulation harness, simulation trajectory collection, recovery branches, and SFT/GRPO tools.
