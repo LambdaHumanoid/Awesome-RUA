@@ -32,6 +32,8 @@ In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-
 
 Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
 
+- **[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193)** (2026-12-08). Frozen coding agents revise shared strategies and tools, consolidate skills, and adapt the harness to target tasks. Simulation and real-robot evidence. [Project](https://robota-ai.github.io/robota-rsi/) · Code release announced, pending.
+
 - **[Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance](https://arxiv.org/abs/2611.27182)** (2026-11-20; X announcement 2026-12-05). Frozen agents write stateful monitors that interrupt running policies and return control for replanning. Simulation and real-robot evaluation. [Project](https://umass-embodied-agi.github.io/TripwireAgent/)
 
 - **[ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833)** (2026-12-03). A language agent selects prepared motions while a fast decision model edits them and requests replanning on a simulated and real humanoid.
@@ -79,6 +81,8 @@ Frozen-agent methods, including harness design and experience stored in context 
 - **[Agent as Policy for Robotic Manipulation](https://arxiv.org/abs/2609.12541)** (2026-09-11). Frozen agents write and execute control programs with real-robot feedback. [Code](https://github.com/agent-as-policy-2026/agent-as-policy) · [AGP-Accelerate report](https://jill0001.github.io/blog/accelerating-robot-use-agents/) — batched execution, reusable measurement tools, and scene-state reuse reduce model waiting time.
 
 - **[Just a VLM Agent Can Play Robots](https://arxiv.org/abs/2609.10522)** (2026-09-09). Semantic action interfaces support frozen agents and supervised adaptation. `Also: imitation`
+
+- **[SyncWorld: Visual Calibration Enables World Models as Zero-Shot Simulators](https://arxiv.org/abs/2609.09155)** (2026-09-08; NeurIPS 2026). A calibrated world model lets frozen VLM agents preview and revise action chunks before executing them. RUA control evaluated in simulation. [Project](https://umass-embodied-agi.github.io/SyncWorld/) · [Code](https://github.com/UMass-Embodied-AGI/SyncWorld) · [Model](https://huggingface.co/yyuncong/SyncWorld)
 
 ## Distillation & Imitation
 

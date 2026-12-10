@@ -2,7 +2,18 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-09**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-10**.
+
+## Latest verified additions — 2026-12-10
+
+Window: **2026-12-08 08:00 ≤ X publication < 2026-12-10 08:00 (Asia/Shanghai)**. Full main posts were read directly on X. Cumulative counts were compiled at **December 10 07:59:51** from this collection session; per-post observation seconds were not recorded. They are not counts earned within the window. Ordered by selected-post likes.
+
+| Published (Asia/Shanghai) | Work / original post | Institutions and people | Contribution / sources | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-09 23:06 | [Robota-RSI — Jin Cao](https://x.com/xjincaox/status/2130680543582802200) | NVIDIA; Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, Han Cai and collaborators | New work: shared harness revision, skill consolidation and target-task adaptation with frozen weights. Simulation and physical YAM evidence. [Paper](https://arxiv.org/abs/2612.13193) · [Project](https://robota-ai.github.io/robota-rsi/). Complete code release pending. | 47 / 8 / 2,396 |
+| 2026-12-10 00:11 | [SyncWorld — Yuncong Yang](https://x.com/YuncongYY/status/2130696913024377025) | UMass Amherst, UC Berkeley, NYU, Harvard; Yuncong Yang, Zhengtao Han, Furkan Özyurt and collaborators | **Oral-talk follow-up to September work**, newly indexed here. World-model previews support frozen-agent action revision; RUA results are simulated. [Paper](https://arxiv.org/abs/2609.09155) · [Project](https://umass-embodied-agi.github.io/SyncWorld/) · [Code](https://github.com/UMass-Embodied-AGI/SyncWorld) | 16 / 3 / 1,073 |
+
+Coverage: direct robot-use and targeted-title X searches plus primary papers/projects. Fast-RUA and Cléo discussions concern already indexed work. FlashRUA, e²RUA, R²SI and RUAcc-3D remain leads without verified in-window original posts; the final FlashRUA search did not finish loading. This is selective coverage, not an exhaustive X survey or a project-wide popularity ranking. [Structured snapshot](data/attention-2026-12-10.json).
 
 ## Latest verified additions — 2026-12-09
 

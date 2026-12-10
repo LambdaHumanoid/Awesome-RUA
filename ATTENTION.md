@@ -4,6 +4,17 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-10
+
+[Window and reading scope](POSTS.md#latest-verified-additions--2026-12-10): December 8 08:00 through December 10 08:00, Asia/Shanghai. Direct X cumulative observations compiled at **December 10 07:59:51**, not engagement earned in that window.
+
+| First-hand post | Likes | Reposts | Views |
+| --- | ---: | ---: | ---: |
+| [Robota-RSI / Jin Cao](https://x.com/xjincaox/status/2130680543582802200) | 47 | 8 | 2,396 |
+| [SyncWorld / Yuncong Yang](https://x.com/YuncongYY/status/2130696913024377025) | 16 | 3 | 1,073 |
+
+Sorted by selected-post likes; SyncWorld is an older work's conference follow-up. [Structured snapshot](data/attention-2026-12-10.json). Prior snapshots remain unchanged.
+
 ## X snapshot — 2026-12-09
 
 [Window and reading scope](POSTS.md#latest-verified-additions--2026-12-09): December 7 08:00 through December 9 08:00, Asia/Shanghai. Direct X observations compiled at **December 9 08:56:55**; cumulative counts from the collection session, not cutoff-time counts.

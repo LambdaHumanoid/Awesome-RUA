@@ -1,0 +1,33 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-08T08:00:00+08:00",
+    "end_exclusive": "2026-12-10T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-10T07:59:51+08:00",
+  "observation_note": "Direct X readings before compilation; exact observation seconds not recorded. Cumulative counts, not window-earned engagement. Post timestamps recorded to displayed minute precision.",
+  "posts": [
+    {
+      "work": "Robota-RSI",
+      "author": "Jin Cao",
+      "url": "https://x.com/xjincaox/status/2130680543582802200",
+      "published_at": "2026-12-09T23:06+08:00",
+      "likes": 47,
+      "reposts": 8,
+      "views": 2396,
+      "announcement_type": "new work",
+      "read_scope": "full main post; primary methods checked separately"
+    },
+    {
+      "work": "SyncWorld",
+      "author": "Yuncong Yang",
+      "url": "https://x.com/YuncongYY/status/2130696913024377025",
+      "published_at": "2026-12-10T00:11+08:00",
+      "likes": 16,
+      "reposts": 3,
+      "views": 1073,
+      "announcement_type": "conference follow-up to September work",
+      "read_scope": "full main post; primary methods checked separately"
+    }
+  ]
+}

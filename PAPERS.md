@@ -2,9 +2,21 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-09.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-10.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
+
+### Robota-RSI
+
+**[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193)** · v1, 2026-12-08; reviewed 2026-12-10.
+
+NVIDIA; Yunze Liu, Jing Wang, Jin Cao and Haonan Ge (equal first authors), with Han Cai and collaborators. Model weights stay frozen: coding agents revise a shared strategy/tool library, consolidate repeated compositions into native skills, then adapt separate strategies for target tasks. The reported 9.1% to 49.4% Opus 5.5 success is on 340 RoboDojo development episodes with seen layouts; it is not held-out generalization. The paper separately evaluates transfer and real-to-sim-to-real YAM tasks. [v1 methods](https://arxiv.org/html/2612.13193v1) · [Project](https://robota-ai.github.io/robota-rsi/). The linked [repository](https://github.com/robota-ai/robota) is announced; the project marks code as coming in two weeks, not a verified complete release.
+
+### SyncWorld
+
+**[SyncWorld: Visual Calibration Enables World Models as Zero-Shot Simulators](https://arxiv.org/abs/2609.09155)** · first submitted 2026-09-08; v2, 2026-12-07; reviewed 2026-12-10 following an oral-talk announcement.
+
+Yuncong Yang, Zhengtao Han, Furkan Özyurt and collaborators; UMass Amherst, UC Berkeley, NYU and Harvard. Calibration conditions an action-driven world model on the current setup. Frozen VLM agents preview chunks, inspect predicted frames, revise and execute; previews stop before gripper contact because contact prediction is unreliable. On 15 RoboLab tasks × 10 episodes, authors report GPT-6.1 Sol 42.0% to 51.3% and Opus 5.5 18.7% to 39.3%. These are simulation control results; physical data separately evaluates prediction. [v2 methods](https://arxiv.org/html/2609.09155v2) · [Project](https://umass-embodied-agi.github.io/SyncWorld/) · [Code](https://github.com/UMass-Embodied-AGI/SyncWorld) · [Weights](https://huggingface.co/yyuncong/SyncWorld).
 
 ### Tripwire / TRIP
 
