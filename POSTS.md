@@ -2,7 +2,19 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-10**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-11**.
+
+## Latest verified additions — 2026-12-11
+
+Window: **2026-12-09 08:00 ≤ X publication < 2026-12-11 08:00 (Asia/Shanghai)**. Main-post text was read directly on X; paper summaries use primary methods. Cumulative counts were compiled at **December 11 08:00:57** from this session; exact per-post observation seconds were not recorded. One organizer report and two third-party paper shares are distinguished below. Ordered by observed likes; these are selected-post counts, not author/project totals.
+
+| Published (Asia/Shanghai) | Work / post | Institution and people | Evidence / sources | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-09 21:20 | [Hebbian RUA hackathon — Ivan Leo](https://x.com/ivanleomk/status/2130653795424374879) | Hebbian Robotics × Google DeepMind event; Ivan Leo, Brandon Ong, Kingston Kuan | **Organizer recap**, November toolkit newly indexed here. Gemini 4 + SO-101 visual tool-use demonstrations, without custom policy training. [Launch report](https://hebbianrobotics.com/blog/introducing-hebbian-rua/) · [Code](https://github.com/Hebbian-Robotics/rua) | 84 / 10 / 5,665 |
+| 2026-12-10 16:33 | [Phycoder — Arnaud Mercier](https://x.com/arnaudmercier/status/2130944020436103528) | Tsinghua, Manifold AI, Zhongguancun Academy, Xi’an Jiaotong; Xvyuan Liu, Honglin Zhang, Zhiheng Zheng et al. | **Third-party paper share**, not an author announcement. Simulation RL of native robot-use motion chunks. [Paper](https://arxiv.org/abs/2612.15470) · [Method notes](PAPERS.md#phycoder) | 2 / — / 30 |
+| 2026-12-11 03:03 | [Robot Daily Exam — Arnaud Mercier](https://x.com/arnaudmercier/status/2131102468855468460) | Alibaba Token Foundry, Tencent, UCAS; Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, Bolin Ding | **Third-party paper share**, not an author announcement. Simulated daily work and persistent workspace evaluation. [Paper](https://arxiv.org/abs/2612.15352) · [Code](https://github.com/tapeo-ai/robot-daily-exam) | 0 / 0 / 11 |
+
+No original author X announcement was verified for the two papers; their third-party counts must not be attributed to the research teams. Phycoder repost count was not verified (—). Search covered robot-use terms, exact new-paper titles and primary-source cross-checks. Already indexed Robota-RSI, SyncWorld and Fast-RUA were not duplicated without new substantive evidence. Coverage is selective. [Structured snapshot](data/attention-2026-12-11.json).
 
 ## Latest verified additions — 2026-12-10
 

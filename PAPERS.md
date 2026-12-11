@@ -2,7 +2,7 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-10.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-11.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
@@ -222,6 +222,12 @@ Uses uni-robot-agent in LIBERO, retaining 793 successful teacher episodes and 20
 
 ## Reinforcement Learning
 
+### Phycoder
+
+**[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470)** · v1, 2026-12-09; reviewed 2026-12-11.
+
+Xvyuan Liu, Honglin Zhang, Zhiheng Zheng and collaborators; Tsinghua University, Manifold AI, Zhongguancun Academy and Xi’an Jiaotong University. SPARK trains Qwen3.8-27B on all 40 LIBERO tasks from binary outcomes, without teacher demonstrations in the main run. Current views and execution receipts bound context; motion chunks, state-aligned credit assignment, balanced thought/action gradients and replay support RL. Authors report 75.0% LIBERO and 72.5% LIBERO-Plus success. The 3.1k GPU-hour claim is H100-equivalent compute normalized by BF16 throughput; appendix 81.35% uses a separate warm-started run. Evidence reviewed is simulation. [v1 methods](https://arxiv.org/html/2612.15470v1). The paper links a project and model, but release completeness was not verified.
+
 ### FlashRobo
 
 **[FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://xiyuanyang45.github.io/FlashRobo/)** · Technical report released 2026-12-04; project and implementation reviewed 2026-12-06.
@@ -285,6 +291,12 @@ Benjamin Pikus et al. Zero-real Agent Policy first mines the base model's own su
 Max Fu et al. Includes CaP-Gym, CaP-Bench, CaP-Agent0, and CaP-RL. The framework studies API abstraction, execution feedback, multi-turn code generation, and skill synthesis. CaP-RL directly updates a coding model with GRPO on three simulated tasks. Training uses privileged state APIs; evaluation includes noisy perception APIs and real Franka cube tasks. This is an important earlier robot-code RL reference, with different observations and action abstractions from native visual-action RUAs. Source: [§2–5](https://arxiv.org/html/2603.22435v1).
 
 ## Benchmarks & Evaluation
+
+### Robot Daily Exam
+
+**[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)** · v1, 2026-12-09; reviewed 2026-12-11.
+
+Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu and Bolin Ding; Alibaba Token Foundry, Tencent and UCAS. Six simulated workplaces each contain ten workdays of asynchronous requests and simulated-user feedback. Physical state persists within each day; scenes and conversation reset overnight, while notes/control code remain. A common Codex harness compares motor-only and navigation/pose interfaces. Ground-truth physical verification is separate from dialogue-based scoring. The +13.2-point memory result concerns DeepSeek V4.1 Flash in the two-scene navigation ablation, not an all-model average. [v1 methods](https://arxiv.org/html/2612.15352v1) · [MIT code and evaluation packages](https://github.com/tapeo-ai/robot-daily-exam). Evidence is simulation, not ten reset-free real-robot days.
 
 ### Helpful, Honest, and Harmless Robots
 
@@ -437,6 +449,12 @@ Feixiang Ruan et al. Parallel coding agents explore task programs, and another a
 | 2022 | [SayCan: Do As I Can, Not As I Say](https://arxiv.org/abs/2204.01691) | **Skill planning.** Grounds language-level skill selection in learned affordances. | [C: 4,155](https://openalex.org/W4224912544) · [HF: 1](https://huggingface.co/papers/2204.01691) |
 
 ## Resources
+
+### Hebbian RUA
+
+**[Introducing Hebbian RUA](https://hebbianrobotics.com/blog/introducing-hebbian-rua/)** · Brandon Ong, public-beta report 2026-11-16; reviewed 2026-12-11 following a December 9 hackathon recap.
+
+Hebbian Robotics, cofounded by Brandon Ong and Kingston Kuan. Agents observe and submit typed jobs; compilation and runtime checks precede execution against measured arm state, and fresh observations close the loop. Public MIT code includes Python/TypeScript/Rust SDKs, SO-101 hardware and MuJoCo support. [Ivan Leo’s event report](https://x.com/ivanleomk/status/2130653795424374879) describes Hebbian Robotics × Google DeepMind participants using Gemini 4 and real SO-101 arms without custom policy training. These are physical demonstrations, not controlled success-rate measurements or a new toolkit release. [Code](https://github.com/Hebbian-Robotics/rua) · [Company and founders](https://www.ycombinator.com/companies/hebbian-robotics).
 
 ### HUD rua direct-control interface
 

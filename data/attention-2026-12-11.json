@@ -1,0 +1,44 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-09T08:00:00+08:00",
+    "end_exclusive": "2026-12-11T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-11T08:00:57+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "Hebbian RUA hackathon",
+      "author": "Ivan Leo",
+      "url": "https://x.com/ivanleomk/status/2130653795424374879",
+      "published_at": "2026-12-09T21:20+08:00",
+      "likes": 84,
+      "reposts": 10,
+      "views": 5665,
+      "source_type": "organizer recap; toolkit first released November",
+      "read_scope": "full main-post text; primary technical sources checked separately"
+    },
+    {
+      "work": "Phycoder",
+      "author": "Arnaud Mercier",
+      "url": "https://x.com/arnaudmercier/status/2130944020436103528",
+      "published_at": "2026-12-10T16:33+08:00",
+      "likes": 2,
+      "reposts": null,
+      "views": 30,
+      "source_type": "third-party paper share",
+      "read_scope": "full main-post text; primary technical sources checked separately"
+    },
+    {
+      "work": "Robot Daily Exam",
+      "author": "Arnaud Mercier",
+      "url": "https://x.com/arnaudmercier/status/2131102468855468460",
+      "published_at": "2026-12-11T03:03+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 11,
+      "source_type": "third-party paper share",
+      "read_scope": "full main-post text; primary technical sources checked separately"
+    }
+  ]
+}

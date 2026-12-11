@@ -106,6 +106,8 @@ Learning from teacher trajectories, reasoning supervision, and demonstrations.
 
 Reward-driven updates to the agent from robot interaction.
 
+- **[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470)** (2026-12-09). SPARK trains Qwen3.8-27B from binary simulation rewards using bounded visual context, motion chunks and state-aligned credit assignment; no teacher demonstrations in the main run.
+
 - **[FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://xiyuanyang45.github.io/FlashRobo/)** (Technical report · 2026-12-04). Length-aware RL, a trained draft model, and a tensor-parallel megakernel accelerate a PEAR-based policy. Evaluated in simulation; timing demonstrations use re-timed rollouts. [Code](https://github.com/xiyuanyang45/FlashRobo)
 
 - **[Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021)** (2026-12-03). Concise expert-trace SFT and simulation RL train a Qwen robot-use agent with 3D tools for local real-time deployment. `Also: distillation` [Project](https://roboterax.github.io/Fast-RUA) · [Code](https://github.com/roboterax/Fast-RUA)
@@ -129,6 +131,8 @@ Reward-driven updates to the agent from robot interaction.
 ## Benchmarks & Evaluation
 
 Task suites and controlled evaluation resources. JustRUA and Astranomy, listed above, also provide controlled studies.
+
+- **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)** (2026-12-09). Six simulated workplaces test user interaction and cross-day notes/code reuse, with physical-state verification separate from dialogue feedback. [Code](https://github.com/tapeo-ai/robot-daily-exam)
 
 - **[Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots/)** (Institutional report · 2026-12). Anthropic and collaborators compare text responses with simulated robot behavior in safety stress tests.
 
@@ -193,6 +197,8 @@ Language planning, executable robot control, reusable skills, and robot-dev agen
 ## Resources
 
 ### Implementations & harnesses
+
+- **[Hebbian RUA](https://github.com/Hebbian-Robotics/rua)** (Software · public beta 2026-11-16). Typed robot jobs, runtime execution and observation feedback connect frontier agents to SO-101 arms; includes simulation support and SDKs. [Launch report](https://hebbianrobotics.com/blog/introducing-hebbian-rua/)
 
 - **[HUD rua — direct robot control](https://github.com/hud-evals/rua)** (Software). A shared `move` tool expresses timed body-part targets and returns execution observations, with replayable simulation traces. [Report](https://rua.hud.ai/blog/direct-control) · [Docs](https://docs.rua.hud.ai/guides/direct-control)
 

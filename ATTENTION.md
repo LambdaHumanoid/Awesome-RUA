@@ -4,6 +4,18 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-11
+
+[Window and reading scope](POSTS.md#latest-verified-additions--2026-12-11): December 9 08:00 through December 11 08:00, Asia/Shanghai. Direct cumulative observations compiled at **December 11 08:00:57**; not window-earned engagement.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [Hebbian RUA / Ivan Leo](https://x.com/ivanleomk/status/2130653795424374879) | Organizer recap | 84 | 10 | 5,665 |
+| [Phycoder / Arnaud Mercier](https://x.com/arnaudmercier/status/2130944020436103528) | Third-party share | 2 | — | 30 |
+| [Robot Daily Exam / Arnaud Mercier](https://x.com/arnaudmercier/status/2131102468855468460) | Third-party share | 0 | 0 | 11 |
+
+Third-party metrics are not author-announcement metrics. — means unverified. [Structured snapshot](data/attention-2026-12-11.json); previous snapshots remain unchanged.
+
 ## X snapshot — 2026-12-10
 
 [Window and reading scope](POSTS.md#latest-verified-additions--2026-12-10): December 8 08:00 through December 10 08:00, Asia/Shanghai. Direct X cumulative observations compiled at **December 10 07:59:51**, not engagement earned in that window.
