@@ -1,0 +1,55 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-10T08:00:00+08:00",
+    "end_exclusive": "2026-12-12T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-12T08:09:21+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "PyRUA-Coder 1.0",
+      "author": "DailyPapers",
+      "url": "https://x.com/HuggingPapers/status/2131241126359347218",
+      "published_at": "2026-12-11T12:14+08:00",
+      "likes": 73,
+      "reposts": 9,
+      "views": 4340,
+      "source_type": "third-party summary",
+      "read_scope": "full main-post text; primary technical sources checked separately"
+    },
+    {
+      "work": "PyRUA-Coder 1.0",
+      "author": "Ruiyang Si",
+      "url": "https://x.com/RuiyangSi/status/2131082945016525004",
+      "published_at": "2026-12-11T01:45+08:00",
+      "likes": 5,
+      "reposts": 1,
+      "views": 132,
+      "source_type": "author announcement; code coming soon",
+      "read_scope": "full main-post text; primary technical sources checked separately"
+    },
+    {
+      "work": "RoboVerify",
+      "author": "Yize Liu",
+      "url": "https://x.com/yzliu84/status/2131504311633076278",
+      "published_at": "2026-12-12T05:40+08:00",
+      "likes": 5,
+      "reposts": 2,
+      "views": 665,
+      "source_type": "author announcement; paper first submitted November",
+      "read_scope": "full main-post text; primary technical sources checked separately"
+    },
+    {
+      "work": "The Vase Test",
+      "author": "Arnaud Mercier",
+      "url": "https://x.com/arnaudmercier/status/2131280344796074117",
+      "published_at": "2026-12-11T14:50+08:00",
+      "likes": null,
+      "reposts": null,
+      "views": 25,
+      "source_type": "third-party paper share",
+      "read_scope": "full main-post text; primary technical sources checked separately"
+    }
+  ]
+}

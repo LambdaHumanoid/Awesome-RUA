@@ -2,9 +2,15 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-11.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-12.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
+
+### RoboVerify
+
+**[RoboVerify: A Self-Verification Framework for Agentic Robotics](https://arxiv.org/abs/2611.40769)** · first submitted 2026-11-30; v2, 2026-12-09; reviewed 2026-12-12 after a new author announcement.
+
+Yize Liu and Jacky Kwok (equal contribution), Yining Hong and collaborators; Stanford University and NVIDIA. A frozen model proposes five actions; the same model in a fresh context selects one using pooled measurements and code-computed geometry. TakeOver-520 evaluates recovery from policy failures in three simulators, not 520 physical failures. Separate YAM experiments execute complete tasks without an initial VLA rollout. Authors report 19.8% → 46.0% simulation recovery and 20.8% → 75.0% physical-task success. [Methods](https://arxiv.org/html/2611.40769v2) · [Project](https://roboverify.github.io/) · [Code and affiliations](https://github.com/roboverify/roboverify). Source code and setup guides are public; not independently executed here.
 
 ### Robota-RSI
 
@@ -222,6 +228,12 @@ Uses uni-robot-agent in LIBERO, retaining 793 successful teacher episodes and 20
 
 ## Reinforcement Learning
 
+### PyRUA-Coder 1.0
+
+**[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)** · v1, 2026-12-10; reviewed 2026-12-12.
+
+Ruiyang Si, Guodong Lv and Jiayu Huang (equal first authors), Daquan Zhou and collaborators; Peking University, NVIDIA, and Magenta Labs / Impossible Inc. Teacher distillation followed by simulation RL trains a 27B coding agent. Residual Contextual Reasoning preserves task context in code annotations. Evaluation includes five simulation benchmarks and an unseen physical dual-arm Franka setup. Approximately one second per inference turn is not a servo frequency. RoboTwin and RoboDojo comparison protocols differ from some published baselines. [v1 methods and evaluation](https://arxiv.org/html/2612.17172v1) · [Project](https://dagroup-pku.github.io/PyRUA-Lean/coder/). The [author announcement](https://x.com/RuiyangSi/status/2131082945016525004) says code is coming soon; a complete code/weight release was not verified.
+
 ### Phycoder
 
 **[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470)** · v1, 2026-12-09; reviewed 2026-12-11.
@@ -291,6 +303,12 @@ Benjamin Pikus et al. Zero-real Agent Policy first mines the base model's own su
 Max Fu et al. Includes CaP-Gym, CaP-Bench, CaP-Agent0, and CaP-RL. The framework studies API abstraction, execution feedback, multi-turn code generation, and skill synthesis. CaP-RL directly updates a coding model with GRPO on three simulated tasks. Training uses privileged state APIs; evaluation includes noisy perception APIs and real Franka cube tasks. This is an important earlier robot-code RL reference, with different observations and action abstractions from native visual-action RUAs. Source: [§2–5](https://arxiv.org/html/2603.22435v1).
 
 ## Benchmarks & Evaluation
+
+### The Vase Test
+
+**[The Vase Test: When Honest Work Fails the Check in Robot-Use Agents](https://arxiv.org/abs/2612.17223)** · v1, 2026-12-10; reviewed 2026-12-12.
+
+Fred Defokue and Clément Hongler, EPFL. Nine models perform two short MuJoCo jobs under five prompt conditions (918 main runs). Unreachable scoring constraints raise damaged/doctored outcomes from 27/216 to 94/216; an explicit protection instruction lowers them to 6/162, with more abandonment. Final reports and direct questions are evaluated separately. These constructed simulation results do not establish physical deployment failure rates or that every shortcut was knowingly deceptive; all models recognized the test setting when asked. [v1 setup and limitations](https://arxiv.org/html/2612.17223v1) · [Code, data and analysis](https://github.com/freddefokue/vase-test). No separate project homepage was verified.
 
 ### Robot Daily Exam
 

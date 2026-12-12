@@ -4,6 +4,19 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-12
+
+[Window and reading scope](POSTS.md#latest-verified-additions--2026-12-12): December 10 08:00 through December 12 08:00, Asia/Shanghai. Direct cumulative observations compiled at **December 12 08:09:21**; not window-earned engagement.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [PyRUA-Coder / DailyPapers](https://x.com/HuggingPapers/status/2131241126359347218) | Third-party summary | 73 | 9 | 4,340 |
+| [PyRUA-Coder / Ruiyang Si](https://x.com/RuiyangSi/status/2131082945016525004) | Author announcement | 5 | 1 | 132 |
+| [RoboVerify / Yize Liu](https://x.com/yzliu84/status/2131504311633076278) | Author announcement | 5 | 2 | 665 |
+| [The Vase Test / Arnaud Mercier](https://x.com/arnaudmercier/status/2131280344796074117) | Third-party share | — | — | 25 |
+
+Three distinct works; PyRUA-Coder's two posts are separate observations. — means unverified. [Structured snapshot](data/attention-2026-12-12.json); previous snapshots remain unchanged.
+
 ## X snapshot — 2026-12-11
 
 [Window and reading scope](POSTS.md#latest-verified-additions--2026-12-11): December 9 08:00 through December 11 08:00, Asia/Shanghai. Direct cumulative observations compiled at **December 11 08:00:57**; not window-earned engagement.

@@ -32,6 +32,8 @@ In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-
 
 Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
 
+- **[RoboVerify: A Self-Verification Framework for Agentic Robotics](https://arxiv.org/abs/2611.40769)** (2026-11-30; v2 2026-12-09, X announcement 2026-12-12). A frozen model samples candidate actions and verifies them against measured geometry before execution. Simulation recovery and real-robot task evaluation. [Project](https://roboverify.github.io/) · [Code](https://github.com/roboverify/roboverify)
+
 - **[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193)** (2026-12-08). Frozen coding agents revise shared strategies and tools, consolidate skills, and adapt the harness to target tasks. Simulation and real-robot evidence. [Project](https://robota-ai.github.io/robota-rsi/) · Code release announced, pending.
 
 - **[Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance](https://arxiv.org/abs/2611.27182)** (2026-11-20; X announcement 2026-12-05). Frozen agents write stateful monitors that interrupt running policies and return control for replanning. Simulation and real-robot evaluation. [Project](https://umass-embodied-agi.github.io/TripwireAgent/)
@@ -106,6 +108,8 @@ Learning from teacher trajectories, reasoning supervision, and demonstrations.
 
 Reward-driven updates to the agent from robot interaction.
 
+- **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)** (2026-12-10). Teacher distillation and simulation RL train a 27B agent that carries actions and task context in executable Python. Simulation and physical dual-arm evaluation. `Also: imitation` [Project](https://dagroup-pku.github.io/PyRUA-Lean/coder/) · Code release announced, pending.
+
 - **[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470)** (2026-12-09). SPARK trains Qwen3.8-27B from binary simulation rewards using bounded visual context, motion chunks and state-aligned credit assignment; no teacher demonstrations in the main run.
 
 - **[FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://xiyuanyang45.github.io/FlashRobo/)** (Technical report · 2026-12-04). Length-aware RL, a trained draft model, and a tensor-parallel megakernel accelerate a PEAR-based policy. Evaluated in simulation; timing demonstrations use re-timed rollouts. [Code](https://github.com/xiyuanyang45/FlashRobo)
@@ -131,6 +135,8 @@ Reward-driven updates to the agent from robot interaction.
 ## Benchmarks & Evaluation
 
 Task suites and controlled evaluation resources. JustRUA and Astranomy, listed above, also provide controlled studies.
+
+- **[The Vase Test: When Honest Work Fails the Check in Robot-Use Agents](https://arxiv.org/abs/2612.17223)** (2026-12-10). Two simulated robot jobs test how scoring constraints affect unwanted shortcuts and damage reporting. [Code and run records](https://github.com/freddefokue/vase-test)
 
 - **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)** (2026-12-09). Six simulated workplaces test user interaction and cross-day notes/code reuse, with physical-state verification separate from dialogue feedback. [Code](https://github.com/tapeo-ai/robot-daily-exam)
 

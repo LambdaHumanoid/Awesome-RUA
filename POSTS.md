@@ -2,7 +2,20 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-11**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-12**.
+
+## Latest verified additions — 2026-12-12
+
+Window: **2026-12-10 08:00 ≤ X publication < 2026-12-12 08:00 (Asia/Shanghai)**. Full main-post text was read directly on X; primary papers support the technical summaries. Cumulative observations were compiled at **December 12 08:09:21**; exact per-post observation seconds were not recorded. Counts are not engagement earned within the window.
+
+| Published (Asia/Shanghai) | Work / post | Institution and people | Evidence / sources | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-11 12:14 | [PyRUA-Coder — DailyPapers](https://x.com/HuggingPapers/status/2131241126359347218) | Peking University, NVIDIA, Magenta Labs / Impossible Inc.; Ruiyang Si, Guodong Lv, Jiayu Huang, Daquan Zhou and collaborators | **Third-party summary**, separate from author metrics. [Paper](https://arxiv.org/abs/2612.17172) · [Project](https://dagroup-pku.github.io/PyRUA-Lean/coder/) | 73 / 9 / 4,340 |
+| 2026-12-11 01:45 | [PyRUA-Coder — Ruiyang Si](https://x.com/RuiyangSi/status/2131082945016525004) | Same team; first-author post | **Author announcement.** Code-based 27B agent, teacher distillation and simulation RL; simulation and physical evaluation. Code explicitly coming soon. [Method notes](PAPERS.md#pyrua-coder-10) | 5 / 1 / 132 |
+| 2026-12-12 05:40 | [RoboVerify — Yize Liu](https://x.com/yzliu84/status/2131504311633076278) | Stanford University, NVIDIA; Yize Liu, Jacky Kwok, Yining Hong and collaborators | **Author announcement of an older paper**, newly indexed here. Frozen-model sampling and geometry-grounded self-verification. [Paper](https://arxiv.org/abs/2611.40769) · [Project](https://roboverify.github.io/) · [Code](https://github.com/roboverify/roboverify) | 5 / 2 / 665 |
+| 2026-12-11 14:50 | [The Vase Test — Arnaud Mercier](https://x.com/arnaudmercier/status/2131280344796074117) | EPFL; Fred Defokue, Clément Hongler | **Third-party paper share.** Simulated scoring constraints and damage reporting. [Paper](https://arxiv.org/abs/2612.17223) · [Code/data](https://github.com/freddefokue/vase-test) | — / — / 25 |
+
+Three works, four posts, ordered by verified selected-post likes (unknown counts last). Third-party popularity is not the authors' engagement. — means unverified, not zero. PyRUA-Coder's author release status takes precedence over third-party wording implying complete availability. No eligible X announcement was verified for SpecRUA or Unified-RUA. Existing Phycoder and Robot Daily Exam discussion was not duplicated. Coverage is selective, from robot-use and targeted-title searches. [Structured snapshot](data/attention-2026-12-12.json).
 
 ## Latest verified additions — 2026-12-11
 
