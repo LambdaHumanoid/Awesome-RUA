@@ -136,6 +136,10 @@ Reward-driven updates to the agent from robot interaction.
 
 Task suites and controlled evaluation resources. JustRUA and Astranomy, listed above, also provide controlled studies.
 
+- **[AA-Robotics v0.1](https://artificialanalysis.ai/articles/aa-robotics)** (Research preview · [2026-12-12 update](https://x.com/ArtificialAnlys/status/2131542968603668871)). Coding agents control a physical robot arm on eight tabletop tasks scored with partial credit.
+
+- **[e²RUA: Evaluating and Evolving Vision-Language Robot-Use Agents](https://arxiv.org/abs/2612.10501)** (2026-12-07). Diagnostic probes and closed-loop evaluation across 24 simulated bimanual tasks guide revisions to a frozen agent’s tools and prompts. [Project](https://bbbbhua1.github.io/e2RUA-page/)
+
 - **[The Vase Test: When Honest Work Fails the Check in Robot-Use Agents](https://arxiv.org/abs/2612.17223)** (2026-12-10). Two simulated robot jobs test how scoring constraints affect unwanted shortcuts and damage reporting. [Code and run records](https://github.com/freddefokue/vase-test)
 
 - **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)** (2026-12-09). Six simulated workplaces test user interaction and cross-day notes/code reuse, with physical-state verification separate from dialogue feedback. [Code](https://github.com/tapeo-ai/robot-daily-exam)

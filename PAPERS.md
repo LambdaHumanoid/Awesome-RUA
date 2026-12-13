@@ -2,7 +2,7 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-12.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-13.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
@@ -232,7 +232,7 @@ Uses uni-robot-agent in LIBERO, retaining 793 successful teacher episodes and 20
 
 **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)** · v1, 2026-12-10; reviewed 2026-12-12.
 
-Ruiyang Si, Guodong Lv and Jiayu Huang (equal first authors), Daquan Zhou and collaborators; Peking University, NVIDIA, and Magenta Labs / Impossible Inc. Teacher distillation followed by simulation RL trains a 27B coding agent. Residual Contextual Reasoning preserves task context in code annotations. Evaluation includes five simulation benchmarks and an unseen physical dual-arm Franka setup. Approximately one second per inference turn is not a servo frequency. RoboTwin and RoboDojo comparison protocols differ from some published baselines. [v1 methods and evaluation](https://arxiv.org/html/2612.17172v1) · [Project](https://dagroup-pku.github.io/PyRUA-Lean/coder/). The [author announcement](https://x.com/RuiyangSi/status/2131082945016525004) says code is coming soon; a complete code/weight release was not verified.
+Ruiyang Si, Guodong Lv and Jiayu Huang (equal first authors), Daquan Zhou and collaborators; Peking University, NVIDIA, and Magenta Labs / Impossible Inc. Teacher distillation followed by simulation RL trains a 27B coding agent. Residual Contextual Reasoning preserves task context in code annotations. Evaluation includes five simulation benchmarks and an unseen physical dual-arm Franka setup. The [December 13 team post](https://x.com/DAGroupPKU/status/2131809657383801159) highlights local inference. The paper reports 0.91 s per LIBERO turn on a **48 GB RTX 4090** with segmentation and depth sharing the GPU. On the physical Franka setup, the authors report 7/10 goal-image stacking and 8/10 clutter-search successes. RoboTwin and RoboDojo comparison protocols differ from some published baselines. [v1 methods and evaluation](https://arxiv.org/html/2612.17172v1) · [Project](https://dagroup-pku.github.io/PyRUA-Lean/coder/). The [author announcement](https://x.com/RuiyangSi/status/2131082945016525004) says code is coming soon; a complete code/weight release was not verified.
 
 ### Phycoder
 
@@ -303,6 +303,16 @@ Benjamin Pikus et al. Zero-real Agent Policy first mines the base model's own su
 Max Fu et al. Includes CaP-Gym, CaP-Bench, CaP-Agent0, and CaP-RL. The framework studies API abstraction, execution feedback, multi-turn code generation, and skill synthesis. CaP-RL directly updates a coding model with GRPO on three simulated tasks. Training uses privileged state APIs; evaluation includes noisy perception APIs and real Franka cube tasks. This is an important earlier robot-code RL reference, with different observations and action abstractions from native visual-action RUAs. Source: [§2–5](https://arxiv.org/html/2603.22435v1).
 
 ## Benchmarks & Evaluation
+
+### AA-Robotics v0.1
+
+Artificial Analysis gives coding agents a physical arm and a goal for each of eight tabletop tasks. The [research preview](https://artificialanalysis.ai/articles/aa-robotics) awards partial credit. In its [December 12 update](https://x.com/ArtificialAnlys/status/2131542968603668871), the team reports a mean score of 96/100 for GPT-6.3 Astra versus 79 for GPT-6.2 Astra. The score cannot be interpreted as a task success percentage.
+
+### e²RUA
+
+**[Evaluating and Evolving Vision-Language Robot-Use Agents](https://arxiv.org/abs/2612.10501)** · December 7, 2026. Bohua Zhang, Weimin Ouyang and Yi Zhang (equal contribution) and collaborators from Peking University, UESTC, Carnegie Mellon, Beihang and Beijing Innovation Center of Humanoid Robotics.
+
+Five models each face 391 simulated cases across 24 RoboDojo tasks, including visual, semantic and behavioral shifts and failure recovery. Diagnostic answers stay outside the controller context. A separate evaluator revises the harness around fixed model weights. [Methods and evaluation](https://arxiv.org/html/2612.10501v1) · [Project](https://bbbbhua1.github.io/e2RUA-page/). The [RoboQuiz repository](https://github.com/roboquiz/roboquiz) linked in the share builds on e²RUA for its Embodied Agency track. Full reproduction of the paper from this repository is unverified.
 
 ### The Vase Test
 
@@ -469,6 +479,8 @@ Feixiang Ruan et al. Parallel coding agents explore task programs, and another a
 ## Resources
 
 ### Hebbian RUA
+
+In [December 12 field notes](https://x.com/brandon1/status/2131642129026015297), Brandon Ong reports that GPT-6.3 Astra made calibration marks without prompting before drawing and judged completion on short tasks. These qualitative observations provide no controlled success rate. The December 20 toolkit update was announced as a future release.
 
 **[Introducing Hebbian RUA](https://hebbianrobotics.com/blog/introducing-hebbian-rua/)** · Brandon Ong, public-beta report 2026-11-16; reviewed 2026-12-11 following a December 9 hackathon recap.
 

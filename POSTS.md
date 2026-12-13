@@ -2,7 +2,20 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-12**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-13**.
+
+## Latest verified additions — 2026-12-13
+
+Window: **2026-12-11 08:00 ≤ X publication < 2026-12-13 08:00 (Asia/Shanghai)**. Full main posts were read on X. Counts are cumulative readings from the delayed collection session compiled at **11:42:16** on December 13. Individual reading times were not logged. Selected posts are sorted by observed likes.
+
+| Published | Work / post | Research team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-12 08:13 | [AA-Robotics v0.1 / Artificial Analysis](https://x.com/ArtificialAnlys/status/2131542968603668871) | Artificial Analysis | **Benchmark operator.** GPT-6.3 Astra scores 96/100 on the physical preview, up from 79 for GPT-6.2 Astra. Partial credit applies. [Protocol](https://artificialanalysis.ai/articles/aa-robotics) | 2,566 / 354 / 288,532 |
+| 2026-12-12 14:47 | [Hebbian RUA / Brandon Ong](https://x.com/brandon1/status/2131642129026015297) | Hebbian Robotics | **Founder field notes.** Ong describes spontaneous calibration marks during drawing and completion judgments on short tasks. December 20 updates are planned. [Toolkit](https://github.com/Hebbian-Robotics/rua) | 72 / 11 / 3,837 |
+| 2026-12-13 01:53 | [PyRUA-Coder 1.0 / DAGroupPKU](https://x.com/DAGroupPKU/status/2131809657383801159) | Peking University, NVIDIA, Magenta Labs / Impossible Inc. (Ruiyang Si, Guodong Lv, Jiayu Huang et al.) | **Lab follow-up.** The [paper](https://arxiv.org/html/2612.17172v1) specifies a 48 GB RTX 4090 for the reported local latency. [Project](https://dagroup-pku.github.io/PyRUA-Lean/coder/) | 6 / 2 / 226 |
+| 2026-12-13 07:56 | [e²RUA / Robotics Papers](https://x.com/OWW/status/2131901075921699022) | Peking University, UESTC, CMU, Beihang and Beijing Innovation Center of Humanoid Robotics (Bohua Zhang, Weimin Ouyang, Yi Zhang et al.) | **Third-party paper share.** December 7 [paper](https://arxiv.org/abs/2612.10501) on simulated bimanual control and harness refinement. [Project](https://bbbbhua1.github.io/e2RUA-page/) | 0 / 0 / 52 |
+
+Search covered robot-use terms and selected project names. The e²RUA counts belong to the sharing account. Coverage is selective. [Structured snapshot](data/attention-2026-12-13.json).
 
 ## Latest verified additions — 2026-12-12
 

@@ -1,0 +1,55 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-11T08:00:00+08:00",
+    "end_exclusive": "2026-12-13T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-13T11:42:16+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "AA-Robotics v0.1",
+      "author": "Artificial Analysis",
+      "url": "https://x.com/ArtificialAnlys/status/2131542968603668871",
+      "published_at": "2026-12-12T08:13+08:00",
+      "likes": 2566,
+      "reposts": 354,
+      "views": 288532,
+      "source_type": "Benchmark operator",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "Hebbian RUA",
+      "author": "Brandon Ong",
+      "url": "https://x.com/brandon1/status/2131642129026015297",
+      "published_at": "2026-12-12T14:47+08:00",
+      "likes": 72,
+      "reposts": 11,
+      "views": 3837,
+      "source_type": "Founder field notes",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "PyRUA-Coder 1.0",
+      "author": "DAGroupPKU",
+      "url": "https://x.com/DAGroupPKU/status/2131809657383801159",
+      "published_at": "2026-12-13T01:53+08:00",
+      "likes": 6,
+      "reposts": 2,
+      "views": 226,
+      "source_type": "Lab follow-up",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "e²RUA",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2131901075921699022",
+      "published_at": "2026-12-13T07:56+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 52,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    }
+  ]
+}

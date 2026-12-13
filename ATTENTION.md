@@ -4,6 +4,19 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-13
+
+[Window and reading scope](POSTS.md#latest-verified-additions--2026-12-13) · Direct cumulative X counts compiled December 13 at **11:42:16 Asia/Shanghai** after the scheduled cutoff.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [AA-Robotics v0.1 / Artificial Analysis](https://x.com/ArtificialAnlys/status/2131542968603668871) | Benchmark operator | 2,566 | 354 | 288,532 |
+| [Hebbian RUA / Brandon Ong](https://x.com/brandon1/status/2131642129026015297) | Founder field notes | 72 | 11 | 3,837 |
+| [PyRUA-Coder 1.0 / DAGroupPKU](https://x.com/DAGroupPKU/status/2131809657383801159) | Lab follow-up | 6 | 2 | 226 |
+| [e²RUA / Robotics Papers](https://x.com/OWW/status/2131901075921699022) | Third-party paper share | 0 | 0 | 52 |
+
+Zero counts were explicit in the X controls. [Structured snapshot](data/attention-2026-12-13.json).
+
 ## X snapshot — 2026-12-12
 
 [Window and reading scope](POSTS.md#latest-verified-additions--2026-12-12): December 10 08:00 through December 12 08:00, Asia/Shanghai. Direct cumulative observations compiled at **December 12 08:09:21**; not window-earned engagement.
