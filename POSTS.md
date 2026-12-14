@@ -2,7 +2,19 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-13**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-14**.
+
+## Latest verified additions — 2026-12-14
+
+Window: **2026-12-12 08:00 ≤ X publication < 2026-12-14 08:00 (Asia/Shanghai)**. Keyword searches missed known posts, so coverage relies on selected account timelines. The full [Robotics Papers post](https://x.com/OWW/status/2132233003417894962) was read directly on X. It shares an older paper and links to its abstract.
+
+| Published | Work | Research team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-14 05:55 | [Apexio / @OWW](https://x.com/OWW/status/2132233003417894962) | Tencent Robotics X, Futian Laboratory, Tencent Hy Team (Weijie Zhou, Yuyang Zhang, Zibo Zhang et al.) | Event-triggered VLM replanning with a trained controller. [Paper](https://arxiv.org/abs/2612.13810) · [Project and code](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [S checkpoint](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-hy05) | 0 / 0 / 52 |
+
+Counts belong to the third-party share. Both zeros were explicit in X controls.
+
+Cumulative X counts compiled December 14 at 08:01:13 Asia/Shanghai. [Structured snapshot](data/attention-2026-12-14.json).
 
 ## Latest verified additions — 2026-12-13
 

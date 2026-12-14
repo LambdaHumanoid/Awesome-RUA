@@ -2,7 +2,7 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-13.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-14.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
@@ -387,6 +387,12 @@ Yanzhe Chen et al. RUIKit varies action abstraction and interaction form while s
 Zhiqin Yang et al. A common interaction protocol connects agents to heterogeneous robot environments, preserving task-specific observations, action semantics, controller assistance, and budgets. Agents alternate analysis and execution; evaluator-only state stays outside their tools. The benchmark measures task outcomes and resource use across 84 tasks. Results depend on each task’s interface contract, and the live project leaderboard can differ from the paper snapshot. Source: [v1, §§3–5](https://arxiv.org/html/2610.10409v1).
 
 ## Foundations & Related Work
+
+### Hy-Embodied-Apexio-1.0
+
+Weijie Zhou, Yuyang Zhang, Zibo Zhang and collaborators at Tencent Robotics X, Futian Laboratory and the Tencent Hy Team. [December 8 preprint, v1](https://arxiv.org/html/2612.13810v1) · [Official implementation](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [S checkpoint](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-hy05).
+
+**Adjacent hierarchical control.** The team jointly pretrains a goal encoder and a continuous perception and action model on human and robot data. Progress and prediction errors can wake a higher-level VLM to revise the goal. In the physical four-round experiment (§5), event-triggered GPT-6 Astra and five-second polling each succeeded in 19 of 20 trials. The authors report approximately 74% fewer high-level input tokens per minute with event triggering. This measure covers only the planner input. RoboTwin 2.0 manipulation results are simulated.
 
 Language planning, executable robot control, reusable skills, and robot-dev agents.
 

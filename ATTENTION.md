@@ -4,6 +4,17 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-14
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-14) · One third-party share with explicit zeros in X controls.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [Apexio / Robotics Papers](https://x.com/OWW/status/2132233003417894962) | Third-party share | 0 | 0 | 52 |
+
+
+Cumulative X counts compiled December 14 at 08:01:13 Asia/Shanghai. [Structured snapshot](data/attention-2026-12-14.json).
+
 ## X snapshot — 2026-12-13
 
 [Window and reading scope](POSTS.md#latest-verified-additions--2026-12-13) · Direct cumulative X counts compiled December 13 at **11:42:16 Asia/Shanghai** after the scheduled cutoff.

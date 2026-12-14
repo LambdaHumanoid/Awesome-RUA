@@ -166,6 +166,8 @@ Task suites and controlled evaluation resources. JustRUA and Astranomy, listed a
 
 ## Foundations & Related Work
 
+- **[Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations](https://arxiv.org/abs/2612.13810)** (2026-12-08). An event trigger calls a VLM planner when a learned controller needs a new goal. Evaluated on physical robots and in simulation. [Code](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [Model](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-hy05)
+
 Language planning, executable robot control, reusable skills, and robot-dev agents.
 
 **Attention snapshot: 2026-12-03.** **C** = citations in the linked OpenAlex record; **HF** = upvotes displayed on the Hugging Face paper page; **X** = views on one linked original announcement. [Metric sources and coverage](ATTENTION.md).

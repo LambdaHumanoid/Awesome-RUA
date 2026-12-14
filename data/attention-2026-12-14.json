@@ -1,0 +1,22 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-12T08:00:00+08:00",
+    "end_exclusive": "2026-12-14T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-14T08:01:13+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "Hy-Embodied-Apexio-1.0",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2132233003417894962",
+      "published_at": "2026-12-14T05:55+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 52,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    }
+  ]
+}
