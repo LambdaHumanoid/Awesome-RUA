@@ -4,6 +4,15 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-15
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-15) · [Cumulative X readings](data/attention-2026-12-15.json) compiled at 08:06 Asia/Shanghai. X displayed the zero counts explicitly.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [RoboLive / @OWW](https://x.com/OWW/status/2132616649312240126) | Third-party paper share | 1 | 0 | 31 |
+| [SpecRUA / @OWW](https://x.com/OWW/status/2132602845446725806) | Third-party paper share | 0 | 0 | 45 |
+
 ## X snapshot — 2026-12-14
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-14) · One third-party share with explicit zeros in X controls.

@@ -2,9 +2,25 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-14.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-15.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
+
+### RoboLive
+
+[RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](https://arxiv.org/html/2612.15093v1) · preprint v1, 2026-12-09 · reviewed 2026-12-15 · [Project](https://robolive-latent2target.github.io/) · [Repository](https://github.com/robolive-latent2target/RoboLive) (implementation pending)
+
+University of Illinois Urbana-Champaign (Bingxuan Li, Yizhuo Wu, Siqi Song, Rui Yang, Tong Zhang and Huan Zhang). A frozen VLM composes motion blocks while a probe trained in simulation tracks targets from attention maps. Simulation and xArm6 demonstrations.
+
+Latent2Target learns to predict a target grid cell and pixel offset from LIBERO labels. It reads attention after prefill without decoding coordinates. The agent revises its plan at events while a 20 Hz controller follows updated targets. The authors evaluate on LIBERO-Pro without pausing simulation and show zero-shot transfer to an xArm6. The control rate describes the servo loop, not VLM inference.
+
+### SpecRUA
+
+[SpecRUA: Speculative Robot-Use Agents](https://arxiv.org/html/2612.14929v1) · preprint v1, 2026-12-09 · reviewed 2026-12-15 · [Project](https://lamda-effml.github.io/blogs/specrua/) · [Repository](https://github.com/LAMDA-effML/SpecRUA) (implementation pending)
+
+Nanjing University and UC San Diego (Yu-Yang Qian, Xinghao Xie, Yuanbo Yang, Lanxiang Hu, Shaoxiong Duan, Hao Zhang and Peng Zhao). A local model prefetches observations and drafts actions in parallel with the ORA agent. Only the main agent authorizes motion. Simulation only.
+
+The drafter runs read-only tools and prepares queries for the next observation. Proposed actions remain unexecuted until the target model decides. This changes inference scheduling without agent post-training. Relative to ORA, the authors estimate 19.0% lower end-to-end latency on LIBERO-Pro and 17.8% on RoboTwin. These estimates include modeled motion time and do not measure hardware speedups.
 
 ### RoboVerify
 

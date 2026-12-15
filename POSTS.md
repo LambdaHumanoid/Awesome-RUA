@@ -2,7 +2,18 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-14**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-15**.
+
+## Latest verified additions — 2026-12-15
+
+Window: **2026-12-13 08:00 ≤ X publication < 2026-12-15 08:00 (Asia/Shanghai)**. Direct X keyword search missed known posts. Selected timelines yielded two Robotics Papers shares of December 9 preprints. Both main posts were read in full. Counts refer to those shares, ordered by likes.
+
+| Published | Work | Research team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-15 07:20 | [RoboLive / @OWW](https://x.com/OWW/status/2132616649312240126) | University of Illinois Urbana-Champaign (Bingxuan Li, Yizhuo Wu, Siqi Song, Rui Yang, Tong Zhang and Huan Zhang) | [Research notes](PAPERS.md#robolive) — A frozen VLM composes motion blocks while a probe trained in simulation tracks targets from attention maps. Simulation and xArm6 demonstrations. | 1 / 0 / 31 |
+| 2026-12-15 06:25 | [SpecRUA / @OWW](https://x.com/OWW/status/2132602845446725806) | Nanjing University and UC San Diego (Yu-Yang Qian, Xinghao Xie, Yuanbo Yang, Lanxiang Hu, Shaoxiong Duan, Hao Zhang and Peng Zhao) | [Research notes](PAPERS.md#specrua) — A local model prefetches observations and drafts actions in parallel with the ORA agent. Only the main agent authorizes motion. Simulation only. | 0 / 0 / 45 |
+
+[Snapshot compiled at 08:06 Shanghai time](ATTENTION.md#x-snapshot--2026-12-15).
 
 ## Latest verified additions — 2026-12-14
 

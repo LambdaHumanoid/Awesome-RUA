@@ -32,6 +32,10 @@ In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-
 
 Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
 
+- **[RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](https://arxiv.org/abs/2612.15093)** (2026-12-09). A frozen VLM composes motion blocks while a probe trained in simulation tracks targets from attention maps. Simulation and xArm6 demonstrations. [Project](https://robolive-latent2target.github.io/) · [Repository](https://github.com/robolive-latent2target/RoboLive) (implementation pending)
+
+- **[SpecRUA: Speculative Robot-Use Agents](https://arxiv.org/abs/2612.14929)** (2026-12-09). A local model prefetches observations and drafts actions in parallel with the ORA agent. Only the main agent authorizes motion. Simulation only. [Project](https://lamda-effml.github.io/blogs/specrua/) · [Repository](https://github.com/LAMDA-effML/SpecRUA) (implementation pending)
+
 - **[RoboVerify: A Self-Verification Framework for Agentic Robotics](https://arxiv.org/abs/2611.40769)** (2026-11-30; v2 2026-12-09, X announcement 2026-12-12). A frozen model samples candidate actions and verifies them against measured geometry before execution. Simulation recovery and real-robot task evaluation. [Project](https://roboverify.github.io/) · [Code](https://github.com/roboverify/roboverify)
 
 - **[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193)** (2026-12-08). Frozen coding agents revise shared strategies and tools, consolidate skills, and adapt the harness to target tasks. Simulation and real-robot evidence. [Project](https://robota-ai.github.io/robota-rsi/) · Code release announced, pending.
