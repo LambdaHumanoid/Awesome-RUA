@@ -32,7 +32,13 @@ In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-
 
 Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
 
-- **[RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](https://arxiv.org/abs/2612.15093)** (2026-12-09). A frozen VLM composes motion blocks while a probe trained in simulation tracks targets from attention maps. Simulation and xArm6 demonstrations. [Project](https://robolive-latent2target.github.io/) · [Repository](https://github.com/robolive-latent2target/RoboLive) (implementation pending)
+- **[BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy](https://arxiv.org/abs/2612.16041)** (2026-12-10). A VLM calls whole-body motor experts and can revise motion tokens after previewing a rollout. Simulation and real humanoid trials.
+
+- **[Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents](https://arxiv.org/abs/2612.16165)** (2026-12-10). A VLM planner retrieves spatial memory across tasks and replans when prior observations reveal a hazard. Simulation and real mobile manipulation.
+
+- **[Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation](https://arxiv.org/abs/2612.15907)** (2026-12-09). An LLM composes reactive behavior trees for aerial transport. VLM skills use onboard images to locate payloads during real flights. [Project](https://mrunaljsarvaiya.github.io/prompt2fly/)
+
+- **[RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](https://arxiv.org/abs/2612.15093)** (2026-12-09). A frozen VLM composes motion blocks while a probe trained in simulation tracks targets from attention maps. Simulation and xArm6 demonstrations. [Project](https://robolive-latent2target.github.io/) · [Code](https://github.com/robolive-latent2target/RoboLive)
 
 - **[SpecRUA: Speculative Robot-Use Agents](https://arxiv.org/abs/2612.14929)** (2026-12-09). A local model prefetches observations and drafts actions in parallel with the ORA agent. Only the main agent authorizes motion. Simulation only. [Project](https://lamda-effml.github.io/blogs/specrua/) · [Repository](https://github.com/LAMDA-effML/SpecRUA) (implementation pending)
 

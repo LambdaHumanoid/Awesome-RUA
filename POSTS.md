@@ -2,7 +2,19 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-15**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-16**.
+
+## Latest verified additions — 2026-12-16
+
+Window: **2026-12-14 08:00 ≤ X publication < 2026-12-16 08:00 (Asia/Shanghai)**. Keyword search missed posts found on selected timelines. All three main posts were read in full on X. Robotics Papers shared existing December 9–10 preprints. Counts refer to those shares, sorted by likes and then recency.
+
+| Published | Work | Research team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-15 22:30 | [BodyHarness / @OWW](https://x.com/OWW/status/2132845667785548054) | CUHK-Shenzhen, DexForce, University of Hong Kong and Harbin Institute of Technology, Shenzhen (Zhen Yang, Peizhong Ge, Muzi Wang, Kui Jia et al.) | [Research notes](PAPERS.md#bodyharness) — A VLM calls whole-body motor experts and can revise motion tokens after previewing a rollout. Simulation and real humanoid trials. | 2 / 0 / 89 |
+| 2026-12-15 19:37 | [Prompt2Fly / @OWW](https://x.com/OWW/status/2132802308572320163) | University of Seville and UC Berkeley (Miguel Gil-Castilla, Mrunal Sarvaiya, Guillermo Heredia, Anibal Ollero and Giuseppe Loianno) | [Research notes](PAPERS.md#prompt2fly) — An LLM composes reactive behavior trees for aerial transport. VLM skills use onboard images to locate payloads during real flights. | 2 / 0 / 110 |
+| 2026-12-16 05:45 | [SafeHive / @OWW](https://x.com/OWW/status/2132955226130792718) | Harbin Institute of Technology and Beijing TLIBOT (Siyuan Li, Zhiyong Lu, Taiyan Lang, Wangmeng Zuo et al.) | [Research notes](PAPERS.md#safehive) — A VLM planner retrieves spatial memory across tasks and replans when prior observations reveal a hazard. Simulation and real mobile manipulation. | 0 / 0 / 38 |
+
+[Snapshot compiled at 08:02 Shanghai time](ATTENTION.md#x-snapshot--2026-12-16).
 
 ## Latest verified additions — 2026-12-15
 

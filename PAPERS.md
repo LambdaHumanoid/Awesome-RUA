@@ -2,17 +2,37 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-15.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-16.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
+### BodyHarness
+
+[BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy](https://arxiv.org/html/2612.16041v2) · preprint v2, 2026-12-12 · reviewed 2026-12-16.
+
+CUHK-Shenzhen, DexForce, University of Hong Kong and Harbin Institute of Technology, Shenzhen (Zhen Yang, Peizhong Ge, Muzi Wang, Kui Jia et al.). GPT-6 Astra selects skills and grounds their arguments in the current scene. The authors freeze the generative controller and train task-specific CoLA adapters with differentiable world-model rollouts. Table I reports 34 successes in 40 physical trials across four loco-manipulation tasks.
+
+### SafeHive
+
+[Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents](https://arxiv.org/html/2612.16165v1) · preprint v1, 2026-12-10 · reviewed 2026-12-16.
+
+Harbin Institute of Technology and Beijing TLIBOT (Siyuan Li, Zhiyong Lu, Taiyan Lang, Wangmeng Zuo et al.). SafeHive links objects to landmarks in a persistent graph. At inference time, the planner uses the current view and action history, then checks proposed actions against relevant subgraphs. The authors evaluate on an egocentric adaptation of IS-bench and six sequential kitchen tasks with a Unitree B2 and Z1 arm.
+
+### Prompt2Fly
+
+[Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation](https://arxiv.org/html/2612.15907v1) · preprint v1, 2026-12-09 · reviewed 2026-12-16. [Project](https://mrunaljsarvaiya.github.io/prompt2fly/)
+
+University of Seville and UC Berkeley (Miguel Gil-Castilla, Mrunal Sarvaiya, Guillermo Heredia, Anibal Ollero and Giuseppe Loianno). The pretrained LLM builds a tree from validated behaviors without task-specific fine-tuning. Validation errors prompt tree corrections before flight. During execution, visual observations guide navigation and a human operator can confirm pickup or redirect the mission. The authors test cable-suspended payloads under shared autonomy.
+
 ### RoboLive
 
-[RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](https://arxiv.org/html/2612.15093v1) · preprint v1, 2026-12-09 · reviewed 2026-12-15 · [Project](https://robolive-latent2target.github.io/) · [Repository](https://github.com/robolive-latent2target/RoboLive) (implementation pending)
+[RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](https://arxiv.org/html/2612.15093v1) · preprint v1, 2026-12-09 · reviewed 2026-12-15 · [Project](https://robolive-latent2target.github.io/) · [Code](https://github.com/robolive-latent2target/RoboLive)
 
 University of Illinois Urbana-Champaign (Bingxuan Li, Yizhuo Wu, Siqi Song, Rui Yang, Tong Zhang and Huan Zhang). A frozen VLM composes motion blocks while a probe trained in simulation tracks targets from attention maps. Simulation and xArm6 demonstrations.
 
 Latent2Target learns to predict a target grid cell and pixel offset from LIBERO labels. It reads attention after prefill without decoding coordinates. The agent revises its plan at events while a 20 Hz controller follows updated targets. The authors evaluate on LIBERO-Pro without pausing simulation and show zero-shot transfer to an xArm6. The control rate describes the servo loop, not VLM inference.
+
+**[Code release](https://github.com/robolive-latent2target/RoboLive/commit/34364b20b8e4d1ca2bec79c9718f577beddaeb8d), 2026-12-16 (Shanghai).** The repository includes probes, training and evaluation scripts. The authors report that refitting cannot exactly reproduce the released probes. Some training reads came from an unreleased runtime recorder, and LIBERO-10 seed coverage differs from the public scripts.
 
 ### SpecRUA
 

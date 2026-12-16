@@ -4,6 +4,16 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-16
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-16) · [Cumulative X readings](data/attention-2026-12-16.json) compiled at 08:02 Asia/Shanghai. X displayed the zero counts explicitly.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [BodyHarness / @OWW](https://x.com/OWW/status/2132845667785548054) | Third-party paper share | 2 | 0 | 89 |
+| [Prompt2Fly / @OWW](https://x.com/OWW/status/2132802308572320163) | Third-party paper share | 2 | 0 | 110 |
+| [SafeHive / @OWW](https://x.com/OWW/status/2132955226130792718) | Third-party paper share | 0 | 0 | 38 |
+
 ## X snapshot — 2026-12-15
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-15) · [Cumulative X readings](data/attention-2026-12-15.json) compiled at 08:06 Asia/Shanghai. X displayed the zero counts explicitly.
