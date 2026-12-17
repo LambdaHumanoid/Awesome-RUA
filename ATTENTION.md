@@ -4,6 +4,16 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-17
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-17) · [Cumulative X readings](data/attention-2026-12-17.json) compiled at 15:31 Asia/Shanghai. Posts are ranked by likes without combining overlapping audiences.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [RoboVerify / Jacky Kwok](https://x.com/jackyk02/status/2132827826294554658) | Author update | 826 | 47 | 120,610 |
+| [PyRUA-Duplex / DAGroupPKU](https://x.com/DAGroupPKU/status/2133251706314195429) | Lab announcement | 27 | 5 | 3,290 |
+| [RoboVerify / Yize Liu](https://x.com/yzliu84/status/2132901625891287283) | Author follow-up | 8 | 1 | 528 |
+
 ## X snapshot — 2026-12-16
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-16) · [Cumulative X readings](data/attention-2026-12-16.json) compiled at 08:02 Asia/Shanghai. X displayed the zero counts explicitly.

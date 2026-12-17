@@ -2,7 +2,19 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-16**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-17**.
+
+## Latest verified additions — 2026-12-17
+
+Window: **2026-12-15 08:00 ≤ X publication < 2026-12-17 08:00 (Asia/Shanghai)**. Three main posts read in full on X cover two developments. Keyword search missed known posts and the Robotics Papers timeline loaded only partially. Author and lab timelines supplied the entries below.
+
+| Published | Post | Source | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-15 21:19 | [RoboVerify / Jacky Kwok](https://x.com/jackyk02/status/2132827826294554658) | Author update | [RoboVerify](PAPERS.md#roboverify) — DeepSeek V4.1 Flash (1214) with self-verification on RoboDojo. | 826 / 47 / 120,610 |
+| 2026-12-17 01:23 | [PyRUA-Duplex / DAGroupPKU](https://x.com/DAGroupPKU/status/2133251706314195429) | Lab announcement | [PyRUA-Duplex](PAPERS.md#pyrua-duplex) — Interruptible Python execution with voice redirection on a dual-arm Franka. | 27 / 5 / 3,290 |
+| 2026-12-16 02:12 | [RoboVerify / Yize Liu](https://x.com/yzliu84/status/2132901625891287283) | Author follow-up | [RoboVerify](PAPERS.md#roboverify) — The same evaluation update also covers GPT-6.3 Astra. Transfer from computer-use training remains a hypothesis. | 8 / 1 / 528 |
+
+[Snapshot compiled at 15:31 Shanghai time](ATTENTION.md#x-snapshot--2026-12-17).
 
 ## Latest verified additions — 2026-12-16
 

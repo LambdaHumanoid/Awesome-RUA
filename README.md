@@ -32,6 +32,8 @@ In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-
 
 Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
 
+- **[PyRUA-Duplex](https://dagroup-pku.github.io/pyrua-duplex/)** (2026-12-17, project report). A streaming runtime executes complete Python statements as they arrive and interrupts motion when a spoken goal changes. Simulation benchmarks and dual-arm Franka demos. [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Duplex)
+
 - **[BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy](https://arxiv.org/abs/2612.16041)** (2026-12-10). A VLM calls whole-body motor experts and can revise motion tokens after previewing a rollout. Simulation and real humanoid trials.
 
 - **[Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents](https://arxiv.org/abs/2612.16165)** (2026-12-10). A VLM planner retrieves spatial memory across tasks and replans when prior observations reveal a hazard. Simulation and real mobile manipulation.
@@ -42,7 +44,7 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 - **[SpecRUA: Speculative Robot-Use Agents](https://arxiv.org/abs/2612.14929)** (2026-12-09). A local model prefetches observations and drafts actions in parallel with the ORA agent. Only the main agent authorizes motion. Simulation only. [Project](https://lamda-effml.github.io/blogs/specrua/) · [Repository](https://github.com/LAMDA-effML/SpecRUA) (implementation pending)
 
-- **[RoboVerify: A Self-Verification Framework for Agentic Robotics](https://arxiv.org/abs/2611.40769)** (2026-11-30; v2 2026-12-09, X announcement 2026-12-12). A frozen model samples candidate actions and verifies them against measured geometry before execution. Simulation recovery and real-robot task evaluation. [Project](https://roboverify.github.io/) · [Code](https://github.com/roboverify/roboverify)
+- **[RoboVerify: A Self-Verification Framework for Agentic Robotics](https://arxiv.org/abs/2611.40769)** (2026-11-30; v2 2026-12-09, [RoboDojo update](PAPERS.md#roboverify) 2026-12-15). A frozen model samples candidate actions and verifies them against measured geometry before execution. Simulation recovery and real-robot task evaluation. [Project](https://roboverify.github.io/) · [Code](https://github.com/roboverify/roboverify)
 
 - **[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193)** (2026-12-08). Frozen coding agents revise shared strategies and tools, consolidate skills, and adapt the harness to target tasks. Simulation and real-robot evidence. [Project](https://robota-ai.github.io/robota-rsi/) · Code release announced, pending.
 

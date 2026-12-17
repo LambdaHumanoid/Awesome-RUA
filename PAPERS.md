@@ -2,9 +2,15 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-16.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-17.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
+
+### PyRUA-Duplex
+
+[Project report and real-robot videos](https://dagroup-pku.github.io/pyrua-duplex/) · [Duplex branch](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Duplex) · reviewed 2026-12-17. Peking University DAGroup, Yintianrun Zhang and Kewei Zhang (equal contribution), Wenbo Huang, Daquan Zhou and colleagues.
+
+The runtime keeps [PyRUA-Coder 1.0](#pyrua-coder-10) weights and tools fixed. It executes complete Python statements during generation, tracks moving objects using RGB-D and SAM3, and interrupts ongoing execution when the goal changes. The authors report mean policy time of 121.9 → 83.6 seconds on ten RoboDojo simulation tasks with ten layouts each. On RT-Bench both versions solved 12/15 episodes. Four dual-arm Franka demonstrations illustrate spoken redirects. The speed measurements come from simulation.
 
 ### BodyHarness
 
@@ -47,6 +53,8 @@ The drafter runs read-only tools and prepares queries for the next observation. 
 **[RoboVerify: A Self-Verification Framework for Agentic Robotics](https://arxiv.org/abs/2611.40769)** · first submitted 2026-11-30; v2, 2026-12-09; reviewed 2026-12-12 after a new author announcement.
 
 Yize Liu and Jacky Kwok (equal contribution), Yining Hong and collaborators; Stanford University and NVIDIA. A frozen model proposes five actions; the same model in a fresh context selects one using pooled measurements and code-computed geometry. TakeOver-520 evaluates recovery from policy failures in three simulators, not 520 physical failures. Separate YAM experiments execute complete tasks without an initial VLA rollout. Authors report 19.8% → 46.0% simulation recovery and 20.8% → 75.0% physical-task success. [Methods](https://arxiv.org/html/2611.40769v2) · [Project](https://roboverify.github.io/) · [Code and affiliations](https://github.com/roboverify/roboverify). Source code and setup guides are public; not independently executed here.
+
+**December 15–16 author update.** [Jacky Kwok](https://x.com/jackyk02/status/2132827826294554658) reports 51% → 70% accuracy for DeepSeek V4.1 Flash (1214) on RoboDojo in simulation. The [implementation](https://github.com/roboverify/roboverify/tree/16a8f4e81bf02d24aaf80a0f7f9b87138fbbf22c) compares a single proposal against five proposals with same-model verification and shared geometric measurements. Its 20-episode quickstart covers one task. The post does not specify the denominator for the reported scores. [Yize Liu](https://x.com/yzliu84/status/2132901625891287283) also discusses GPT-6.3 Astra. These results postdate v2.
 
 ### Robota-RSI
 
