@@ -34,6 +34,8 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 - **[PyRUA-Duplex](https://dagroup-pku.github.io/pyrua-duplex/)** (2026-12-17, project report). A streaming runtime executes complete Python statements as they arrive and interrupts motion when a spoken goal changes. Simulation benchmarks and dual-arm Franka demos. [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Duplex)
 
+- **[ReCaP: Resumable Code as Policy with On-Demand LLM Recovery](https://arxiv.org/abs/2612.17848)** (2026-12-11). A program monitors execution and calls an LLM to repair faults before resuming the interrupted task. Simulation and xArm7 tests.
+
 - **[BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy](https://arxiv.org/abs/2612.16041)** (2026-12-10). A VLM calls whole-body motor experts and can revise motion tokens after previewing a rollout. Simulation and real humanoid trials.
 
 - **[Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents](https://arxiv.org/abs/2612.16165)** (2026-12-10). A VLM planner retrieves spatial memory across tasks and replans when prior observations reveal a hazard. Simulation and real mobile manipulation.
@@ -177,6 +179,8 @@ Task suites and controlled evaluation resources. JustRUA and Astranomy, listed a
 - **[RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409)** (2026-10-07). 84 simulation tasks span manipulation, mobile manipulation, locomotion, driving, and flight. [Project](https://robotworldai.github.io/)
 
 ## Foundations & Related Work
+
+- **[CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies](https://arxiv.org/abs/2612.16912)** (2026-12-10). Adjacent robot development. Agent-written programs guide RL teachers that train visuomotor students for real dual-arm manipulation. [Project](https://aus.bot/research/CodeScaff/) · [Code](https://github.com/123qwedsa123/CodeScaff)
 
 - **[Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations](https://arxiv.org/abs/2612.13810)** (2026-12-08). An event trigger calls a VLM planner when a learned controller needs a new goal. Evaluated on physical robots and in simulation. [Code](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [Model](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-hy05)
 

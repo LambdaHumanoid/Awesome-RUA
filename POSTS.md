@@ -2,7 +2,19 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-17**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-18**.
+
+## Latest verified additions — 2026-12-18
+
+Window: **2026-12-16 08:00 ≤ X publication < 2026-12-18 08:00 (Asia/Shanghai)**. Keyword search missed known results. Three full main posts were read on X via selected timelines. Robotics Papers shared December 10–11 preprints. The PyRUA follow-up adds academic API access details.
+
+| Published | Post | Team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-18 05:06 | [ReCaP / @OWW](https://x.com/OWW/status/2133670259026477485) | UC San Diego (Sreevatsank Kadaveru, Ushasi Ghosh, Dinesh Bharadia) | [Third-party paper share](PAPERS.md#recap). A monitor calls an LLM for local repairs and returns control to the program. | 3 / 0 / 75 |
+| 2026-12-17 01:29 | [PyRUA-Duplex / @RuiyangSi](https://x.com/RuiyangSi/status/2133253314334924889) | Peking University DAGroup (Ruiyang Si) | [Author follow-up](PAPERS.md#pyrua-duplex). PyRUA-Coder API access expands to 100,000 calls per approved account. | 1 / 0 / 141 |
+| 2026-12-17 08:11 | [CodeScaff / @OWW](https://x.com/OWW/status/2133354375552643322) | University of Sydney (Jinhe Tang, Yuhao Wei, Ruixiao Dai, Yanan Zhou, Weiming Zhi) | [Third-party paper share](PAPERS.md#codescaff). Adjacent robot development. Agent-written programs guide training of standalone policies. | 0 / 0 / 121 |
+
+[Snapshot](ATTENTION.md#x-snapshot--2026-12-18).
 
 ## Latest verified additions — 2026-12-17
 

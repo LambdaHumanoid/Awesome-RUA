@@ -2,7 +2,7 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-17.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-18.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
@@ -11,6 +11,14 @@
 [Project report and real-robot videos](https://dagroup-pku.github.io/pyrua-duplex/) · [Duplex branch](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Duplex) · reviewed 2026-12-17. Peking University DAGroup, Yintianrun Zhang and Kewei Zhang (equal contribution), Wenbo Huang, Daquan Zhou and colleagues.
 
 The runtime keeps [PyRUA-Coder 1.0](#pyrua-coder-10) weights and tools fixed. It executes complete Python statements during generation, tracks moving objects using RGB-D and SAM3, and interrupts ongoing execution when the goal changes. The authors report mean policy time of 121.9 → 83.6 seconds on ten RoboDojo simulation tasks with ten layouts each. On RT-Bench both versions solved 12/15 episodes. Four dual-arm Franka demonstrations illustrate spoken redirects. The speed measurements come from simulation.
+
+**Access update, December 17.** [Ruiyang Si](https://x.com/RuiyangSi/status/2133253314334924889) announced 100,000 free PyRUA-Coder calls per approved account. The [academic portal](https://pyrua-coder-api.pku-dagroup.com/) requires a questionnaire and review. Requests must come from the PyRUA-Coder harness.
+
+### ReCaP
+
+[ReCaP: Resumable Code as Policy with On-Demand LLM Recovery](https://arxiv.org/html/2612.17848v1) · preprint v1, 2026-12-11 · reviewed 2026-12-18. Sreevatsank Kadaveru, Ushasi Ghosh and Dinesh Bharadia at UC San Diego.
+
+A coded monitor checks execution against phase conditions. When a fault interrupts a phase, an LLM uses the recorded state to restore the conditions for resumption and hands control back to the compiled program. The authors report 62% task success under single-event disturbances in simulation. In a separate fault-free setting, the direct agent used 11.5 times as many runtime output tokens, excluding initial synthesis. Physical xArm7 tests included re-grasping a dislodged object.
 
 ### BodyHarness
 
@@ -431,6 +439,12 @@ Yanzhe Chen et al. RUIKit varies action abstraction and interaction form while s
 Zhiqin Yang et al. A common interaction protocol connects agents to heterogeneous robot environments, preserving task-specific observations, action semantics, controller assistance, and budgets. Agents alternate analysis and execution; evaluator-only state stays outside their tools. The benchmark measures task outcomes and resource use across 84 tasks. Results depend on each task’s interface contract, and the live project leaderboard can differ from the paper snapshot. Source: [v1, §§3–5](https://arxiv.org/html/2610.10409v1).
 
 ## Foundations & Related Work
+
+### CodeScaff
+
+[CodeScaff](https://arxiv.org/html/2612.16912v2) · preprint v2, 2026-12-11 · reviewed 2026-12-18. Jinhe Tang, Yuhao Wei, Ruixiao Dai, Yanan Zhou and Weiming Zhi at the University of Sydney. [Project](https://aus.bot/research/CodeScaff/) · [Code](https://github.com/123qwedsa123/CodeScaff)
+
+**Adjacent robot development.** A teacher starts from intermediate program states and imitates program actions when a critic prefers them. Across ten randomized simulation tasks, the authors report 95.9% mean success for RL teachers and 21.9% for the original programs. Teachers provide demonstrations and corrections to visuomotor students. Those students run independently on a mobile dual-arm robot across six tasks without further training.
 
 ### Hy-Embodied-Apexio-1.0
 

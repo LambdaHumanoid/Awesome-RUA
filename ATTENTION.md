@@ -4,6 +4,16 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-18
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-18) · [Cumulative X readings](data/attention-2026-12-18.json) compiled at 07:57 Asia/Shanghai. X explicitly displayed zero counts.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [ReCaP / @OWW](https://x.com/OWW/status/2133670259026477485) | Third-party paper share | 3 | 0 | 75 |
+| [PyRUA-Duplex / @RuiyangSi](https://x.com/RuiyangSi/status/2133253314334924889) | Author follow-up | 1 | 0 | 141 |
+| [CodeScaff / @OWW](https://x.com/OWW/status/2133354375552643322) | Third-party paper share | 0 | 0 | 121 |
+
 ## X snapshot — 2026-12-17
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-17) · [Cumulative X readings](data/attention-2026-12-17.json) compiled at 15:31 Asia/Shanghai. Posts are ranked by likes without combining overlapping audiences.
