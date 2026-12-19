@@ -104,6 +104,8 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 Learning from teacher trajectories, reasoning supervision, and demonstrations.
 
+- **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)** (2026-12-11). Simulation-only SFT teaches Qwen3.8-27B to ground targets, move in 3D and correct errors through a compact robot interface. Simulation and real hardware. [Project](https://lento-1.github.io/) · [Code](https://github.com/RLinf/RPent/tree/dev/rpent-lento) · [Weights](https://huggingface.co/RLinf/Lento-1.0)
+
 - **[On-Policy Distillation for Compact VLM Planners in Physical Harnesses](https://arxiv.org/abs/2612.03077)** (2026-12-02). A frozen teacher supervises compact planners on their own tool-use histories in a shared physical harness.
 
 - **[Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.30997)** (2026-11-23). Frozen specialist teachers supervise the generalist on its own rollouts.
@@ -179,6 +181,8 @@ Task suites and controlled evaluation resources. JustRUA and Astranomy, listed a
 - **[RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409)** (2026-10-07). 84 simulation tasks span manipulation, mobile manipulation, locomotion, driving, and flight. [Project](https://robotworldai.github.io/)
 
 ## Foundations & Related Work
+
+- **[Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization](https://arxiv.org/abs/2612.18632)** (2026-12-11). Adjacent robot development. GPT-Astra revises a planner’s cost function using MuJoCo rollouts. The deployed planner runs independently.
 
 - **[CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies](https://arxiv.org/abs/2612.16912)** (2026-12-10). Adjacent robot development. Agent-written programs guide RL teachers that train visuomotor students for real dual-arm manipulation. [Project](https://aus.bot/research/CodeScaff/) · [Code](https://github.com/123qwedsa123/CodeScaff)
 

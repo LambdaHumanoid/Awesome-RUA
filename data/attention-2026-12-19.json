@@ -1,0 +1,33 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-17T08:00:00+08:00",
+    "end_exclusive": "2026-12-19T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-19T08:06:32+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "Lento 1.0",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2134005808182509785",
+      "published_at": "2026-12-19T03:20+08:00",
+      "likes": 1,
+      "reposts": 0,
+      "views": 50,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "Closed-Loop Symbolic Cost Learning",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2134011570577383488",
+      "published_at": "2026-12-19T03:43+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 48,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    }
+  ]
+}

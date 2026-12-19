@@ -4,6 +4,15 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-19
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-19) · [Cumulative X readings](data/attention-2026-12-19.json) compiled at 08:06 Asia/Shanghai. X explicitly displayed zero counts.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [Lento 1.0 / @OWW](https://x.com/OWW/status/2134005808182509785) | Third-party paper share | 1 | 0 | 50 |
+| [Closed-Loop Symbolic Cost Learning / @OWW](https://x.com/OWW/status/2134011570577383488) | Third-party paper share | 0 | 0 | 48 |
+
 ## X snapshot — 2026-12-18
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-18) · [Cumulative X readings](data/attention-2026-12-18.json) compiled at 07:57 Asia/Shanghai. X explicitly displayed zero counts.

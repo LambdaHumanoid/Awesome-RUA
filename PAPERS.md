@@ -2,7 +2,7 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-18.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-19.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
@@ -232,6 +232,14 @@ Yanzhe Chen et al. A compact semantic action space is mapped to robot actions by
 
 ## Distillation & Imitation
 
+### Lento 1.0
+
+[Preprint v2](https://arxiv.org/html/2612.18627v2), 2026-12-16 · reviewed 2026-12-19 · [Project](https://lento-1.github.io/) · [Code](https://github.com/RLinf/RPent/tree/dev/rpent-lento) · [Weights](https://huggingface.co/RLinf/Lento-1.0)
+
+Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang and Jing Wei (equal contribution) and collaborators at Tsinghua University, Striding AI and Infinigence. The authors vary the available primitives and execution feedback. They report that missing operations limit which tasks the agent can express, while redundant calls make learning harder with limited data.
+
+They fine-tune Qwen3.8-27B on roughly 6,600 closed-loop simulation trajectories without RL or physical demonstrations. The agent uses structured actions and feedback for semantic grounding, relative 3D motion and correction. The authors report 0.89 seconds per steady-state turn on a physical single-arm Franka with RUAInfer, excluding network transport. This timing includes the serving optimizations.
+
 ### On-Policy Distillation for Compact VLM Planners
 
 **[On-Policy Distillation for Compact VLM Planners in Physical Harnesses](https://arxiv.org/abs/2612.03077)** · 2026-12-02.
@@ -439,6 +447,12 @@ Yanzhe Chen et al. RUIKit varies action abstraction and interaction form while s
 Zhiqin Yang et al. A common interaction protocol connects agents to heterogeneous robot environments, preserving task-specific observations, action semantics, controller assistance, and budgets. Agents alternate analysis and execution; evaluator-only state stays outside their tools. The benchmark measures task outcomes and resource use across 84 tasks. Results depend on each task’s interface contract, and the live project leaderboard can differ from the paper snapshot. Source: [v1, §§3–5](https://arxiv.org/html/2610.10409v1).
 
 ## Foundations & Related Work
+
+### Closed-Loop Symbolic Cost Learning
+
+[Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization](https://arxiv.org/html/2612.18632v1) · preprint v1, 2026-12-11 · reviewed 2026-12-19. Alinjar Dan, Iryna Hurova, Karl Kruusamäe and Arun Kumar Singh at the University of Tartu.
+
+**Adjacent robot development.** GPT-Astra writes symbolic cost functions and uses rollout feedback to revise them while the controller and cross-entropy method planner stay fixed. The authors freeze the cost before held-out evaluation. Box lifting, pushing and handover are tested in MuJoCo. The planner runs without an LLM at deployment.
 
 ### CodeScaff
 

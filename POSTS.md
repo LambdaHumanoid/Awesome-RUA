@@ -2,7 +2,18 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-18**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-19**.
+
+## Latest verified additions — 2026-12-19
+
+Window: **2026-12-17 08:00 ≤ X publication < 2026-12-19 08:00 (Asia/Shanghai)**. Both Robotics Papers posts were read in full on X. They share December 11 preprints. Keyword search missed known posts and the timeline loaded only partially. Counts rank these two shares only.
+
+| Published | Post | Team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-19 03:20 | [Lento 1.0 / @OWW](https://x.com/OWW/status/2134005808182509785) | Tsinghua University, Striding AI and Infinigence (Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei et al.) | [Research notes](PAPERS.md#lento-10). A compact action and feedback interface for a simulation-trained agent. | 1 / 0 / 50 |
+| 2026-12-19 03:43 | [Closed-Loop Symbolic Cost Learning / @OWW](https://x.com/OWW/status/2134011570577383488) | University of Tartu (Alinjar Dan, Iryna Hurova, Karl Kruusamäe and Arun Kumar Singh) | [Research notes](PAPERS.md#closed-loop-symbolic-cost-learning). Adjacent robot development. GPT-Astra refines planner costs using simulated outcomes. | 0 / 0 / 48 |
+
+[Snapshot](ATTENTION.md#x-snapshot--2026-12-19).
 
 ## Latest verified additions — 2026-12-18
 
