@@ -2,7 +2,7 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-19.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-20.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
@@ -13,6 +13,24 @@
 The runtime keeps [PyRUA-Coder 1.0](#pyrua-coder-10) weights and tools fixed. It executes complete Python statements during generation, tracks moving objects using RGB-D and SAM3, and interrupts ongoing execution when the goal changes. The authors report mean policy time of 121.9 → 83.6 seconds on ten RoboDojo simulation tasks with ten layouts each. On RT-Bench both versions solved 12/15 episodes. Four dual-arm Franka demonstrations illustrate spoken redirects. The speed measurements come from simulation.
 
 **Access update, December 17.** [Ruiyang Si](https://x.com/RuiyangSi/status/2133253314334924889) announced 100,000 free PyRUA-Coder calls per approved account. The [academic portal](https://pyrua-coder-api.pku-dagroup.com/) requires a questionnaire and review. Requests must come from the PyRUA-Coder harness.
+
+### Nav-RUA
+
+[Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks](https://arxiv.org/html/2612.20497v1) · preprint v1, 2026-12-13 · reviewed 2026-12-20 · [Code](https://github.com/leilegelei1/nav-rua)
+
+Lei Zhang (affiliation unverified). DeepSeek-V4.1-Flash routes instructions to four skills that share a persistent scene atlas. The author reports 63/100 successes on R2R-CE OpenNav-100 and 58/100 on a custom single-floor MP3D ObjectNav subset. Both evaluations clear maps between episodes, so these scores do not isolate the value of cross-task memory.
+
+### Self-Shot
+
+[Self-Shot In-Context Learning for Robot-Use Agents](https://arxiv.org/html/2612.20074v1) · preprint v1, 2026-12-12 · reviewed 2026-12-20 · [Project](https://ai-nuts.github.io/self-shot/) · [Code](https://github.com/ai-nuts/self-shot-code)
+
+Qihao Zhao, Zeyang Guan, Yangyu Huang and colleagues (Nanyang Technological University, Microsoft Research, National University of Singapore and Zhejiang University). The agent compares images before and after gripper interactions and retains the corresponding actions without weight updates or environment success labels. On 42 simulated RoboDojo tasks with GPT-6.2 Astra, mean progress rose from 40.91 to 53.82 out of 100 versus zero-shot RoboICL. Across three physical cube tasks with manual resets, successes rose from 16/60 to 23/60. The authors treat this small study as a feasibility check.
+
+### Active Perception
+
+[Understanding Active Perception in MLLM-Based Robot Policies](https://arxiv.org/html/2612.20083v1) · preprint v1, 2026-12-12 · reviewed 2026-12-20 · [Project](https://cownowan.github.io/mllm-active-perception/)
+
+Sohyun An, Tong Xie and Cho-Jui Hsieh (UCLA and Arena). Before each action the model can request up to three extra views. On 17 selected RoboLab tasks, GPT-6 Astra achieved 22.4% success with fixed views, 49.4% with requested RGB-D reconstructions and 56.5% with views rendered from full simulator state. Both additional-view conditions were evaluated in simulation.
 
 ### ReCaP
 

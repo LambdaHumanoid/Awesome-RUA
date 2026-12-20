@@ -34,6 +34,12 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 - **[PyRUA-Duplex](https://dagroup-pku.github.io/pyrua-duplex/)** (2026-12-17, project report). A streaming runtime executes complete Python statements as they arrive and interrupts motion when a spoken goal changes. Simulation benchmarks and dual-arm Franka demos. [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Duplex)
 
+- **[Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks](https://arxiv.org/abs/2612.20497)** (2026-12-13). A frozen agent calls MCP tools for mapping, recall, object search and route following in Habitat-Sim. [Code](https://github.com/leilegelei1/nav-rua)
+
+- **[Self-Shot In-Context Learning for Robot-Use Agents](https://arxiv.org/abs/2612.20074)** (2026-12-12). An agent builds its own in-context demonstration from completed steps in prior attempts, including failed episodes. Simulation and Franka Panda tests. [Project](https://ai-nuts.github.io/self-shot/) · [Code](https://github.com/ai-nuts/self-shot-code)
+
+- **[Understanding Active Perception in MLLM-Based Robot Policies](https://arxiv.org/abs/2612.20083)** (2026-12-12). A frozen model chooses whether to request another view or act. Simulation compares full-state rendering with RGB-D reconstruction. [Project](https://cownowan.github.io/mllm-active-perception/)
+
 - **[ReCaP: Resumable Code as Policy with On-Demand LLM Recovery](https://arxiv.org/abs/2612.17848)** (2026-12-11). A program monitors execution and calls an LLM to repair faults before resuming the interrupted task. Simulation and xArm7 tests.
 
 - **[BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy](https://arxiv.org/abs/2612.16041)** (2026-12-10). A VLM calls whole-body motor experts and can revise motion tokens after previewing a rollout. Simulation and real humanoid trials.

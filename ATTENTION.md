@@ -4,6 +4,16 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-20
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-20) · [Cumulative X readings](data/attention-2026-12-20.json) compiled at 08:04 Asia/Shanghai. X explicitly displayed zero likes and reposts.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [Nav-RUA / @OWW](https://x.com/OWW/status/2134437723574251656) | Third-party paper share | 0 | 0 | 18 |
+| [Self-Shot / @OWW](https://x.com/OWW/status/2134327204704051484) | Third-party paper share | 0 | 0 | 57 |
+| [Active Perception / @OWW](https://x.com/OWW/status/2134332510544777476) | Third-party paper share | 0 | 0 | 58 |
+
 ## X snapshot — 2026-12-19
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-19) · [Cumulative X readings](data/attention-2026-12-19.json) compiled at 08:06 Asia/Shanghai. X explicitly displayed zero counts.

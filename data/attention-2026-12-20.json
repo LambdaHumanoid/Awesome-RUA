@@ -1,0 +1,44 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-18T08:00:00+08:00",
+    "end_exclusive": "2026-12-20T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-20T08:04:20+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "Nav-RUA",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2134437723574251656",
+      "published_at": "2026-12-20T07:56+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 18,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "Self-Shot",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2134327204704051484",
+      "published_at": "2026-12-20T00:37+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 57,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "Active Perception",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2134332510544777476",
+      "published_at": "2026-12-20T00:58+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 58,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    }
+  ]
+}

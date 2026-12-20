@@ -2,7 +2,19 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-19**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-20**.
+
+## Latest verified additions — 2026-12-20
+
+Window: **2026-12-18 08:00 ≤ X publication < 2026-12-20 08:00 (Asia/Shanghai)**. All three main posts were read in full on the Robotics Papers timeline. They share December 12–13 preprints. Keyword search missed known posts. All three shares had zero likes, so the order reflects relevance and recency.
+
+| Published | Post | Team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-20 07:56 | [Nav-RUA / @OWW](https://x.com/OWW/status/2134437723574251656) | Lei Zhang (affiliation unverified) | [Research notes](PAPERS.md#nav-rua). A frozen agent calls MCP tools for mapping, recall, object search and route following in Habitat-Sim. | 0 / 0 / 18 |
+| 2026-12-20 00:37 | [Self-Shot / @OWW](https://x.com/OWW/status/2134327204704051484) | Qihao Zhao, Zeyang Guan, Yangyu Huang and colleagues (Nanyang Technological University, Microsoft Research, National University of Singapore and Zhejiang University) | [Research notes](PAPERS.md#self-shot). An agent builds its own in-context demonstration from completed steps in prior attempts, including failed episodes. Simulation and Franka Panda tests. | 0 / 0 / 57 |
+| 2026-12-20 00:58 | [Active Perception / @OWW](https://x.com/OWW/status/2134332510544777476) | Sohyun An, Tong Xie and Cho-Jui Hsieh (UCLA and Arena) | [Research notes](PAPERS.md#active-perception). A frozen model chooses whether to request another view or act. Simulation compares full-state rendering with RGB-D reconstruction. | 0 / 0 / 58 |
+
+[Snapshot](ATTENTION.md#x-snapshot--2026-12-20).
 
 ## Latest verified additions — 2026-12-19
 
