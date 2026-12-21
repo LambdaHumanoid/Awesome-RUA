@@ -34,6 +34,7 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 - **[PyRUA-Duplex](https://dagroup-pku.github.io/pyrua-duplex/)** (2026-12-17, project report). A streaming runtime executes complete Python statements as they arrive and interrupts motion when a spoken goal changes. Simulation benchmarks and dual-arm Franka demos. [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Duplex)
 
+- **[SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation](https://arxiv.org/abs/2612.25417)** (2026-12-15). A coding agent turns unexpected grasp outcomes into reusable skills for unfolding real T-shirts. [Project](https://whiteeurya.github.io/SkillGEM/) · [Prompts and skills](https://github.com/WhiteEurya/SkillGEM)
 - **[Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks](https://arxiv.org/abs/2612.20497)** (2026-12-13). A frozen agent calls MCP tools for mapping, recall, object search and route following in Habitat-Sim. [Code](https://github.com/leilegelei1/nav-rua)
 
 - **[Self-Shot In-Context Learning for Robot-Use Agents](https://arxiv.org/abs/2612.20074)** (2026-12-12). An agent builds its own in-context demonstration from completed steps in prior attempts, including failed episodes. Simulation and Franka Panda tests. [Project](https://ai-nuts.github.io/self-shot/) · [Code](https://github.com/ai-nuts/self-shot-code)
@@ -158,6 +159,9 @@ Reward-driven updates to the agent from robot interaction.
 
 Task suites and controlled evaluation resources. JustRUA and Astranomy, listed above, also provide controlled studies.
 
+- **[RoboQuiz 1.0: Towards General Physical Agents](https://arxiv.org/abs/2612.25717)** (2026-12-16). Three simulation tracks share 600 cases. A separate hardware track tests 69 physical cases. [Project](https://roboquiz.github.io/) · [Code](https://github.com/roboquiz/roboquiz) · [Data](https://huggingface.co/datasets/roboquiz/roboquiz)
+- **[RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](https://arxiv.org/abs/2612.25287)** (2026-12-15). Four simulation timing modes expose the cost of inference latency across 73 dynamic manipulation configurations. [Project](https://ruabench.github.io/) · [Code](https://github.com/RLinf/RUABench)
+- **[RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](https://arxiv.org/abs/2612.25122)** (2026-12-15). Thirty Isaac Sim tasks separate the benefit of practicing a target from transfer after practicing its prerequisites. [Project](https://scalelab-evolve.github.io/roborsibench.github.io)
 - **[AA-Robotics v0.1](https://artificialanalysis.ai/articles/aa-robotics)** (Research preview · [2026-12-12 update](https://x.com/ArtificialAnlys/status/2131542968603668871)). Coding agents control a physical robot arm on eight tabletop tasks scored with partial credit.
 
 - **[e²RUA: Evaluating and Evolving Vision-Language Robot-Use Agents](https://arxiv.org/abs/2612.10501)** (2026-12-07). Diagnostic probes and closed-loop evaluation across 24 simulated bimanual tasks guide revisions to a frozen agent’s tools and prompts. [Project](https://bbbbhua1.github.io/e2RUA-page/)

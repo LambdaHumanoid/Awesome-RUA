@@ -2,7 +2,7 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-20.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-21.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
@@ -13,6 +13,12 @@
 The runtime keeps [PyRUA-Coder 1.0](#pyrua-coder-10) weights and tools fixed. It executes complete Python statements during generation, tracks moving objects using RGB-D and SAM3, and interrupts ongoing execution when the goal changes. The authors report mean policy time of 121.9 → 83.6 seconds on ten RoboDojo simulation tasks with ten layouts each. On RT-Bench both versions solved 12/15 episodes. Four dual-arm Franka demonstrations illustrate spoken redirects. The speed measurements come from simulation.
 
 **Access update, December 17.** [Ruiyang Si](https://x.com/RuiyangSi/status/2133253314334924889) announced 100,000 free PyRUA-Coder calls per approved account. The [academic portal](https://pyrua-coder-api.pku-dagroup.com/) requires a questionnaire and review. Requests must come from the PyRUA-Coder harness.
+
+### SkillGEM
+
+[SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation](https://arxiv.org/html/2612.25417v1) · preprint v1, 2026-12-15 · reviewed 2026-12-21 · [Project](https://whiteeurya.github.io/SkillGEM/) · [Prompts and skills](https://github.com/WhiteEurya/SkillGEM)
+
+Jieao Shi, Yudi Lin, Chongkai Gao and colleagues (NUS, NTU Singapore and RoboScience). The agent compares intended moves with observed effects on one shirt and keeps effects that could resolve recurring failures. With the resulting Markdown skills frozen, the authors report 93.3% unfolding success across seven unseen shirts versus 52.4% for the zero-shot agent.
 
 ### Nav-RUA
 
@@ -381,6 +387,24 @@ Benjamin Pikus et al. Zero-real Agent Policy first mines the base model's own su
 Max Fu et al. Includes CaP-Gym, CaP-Bench, CaP-Agent0, and CaP-RL. The framework studies API abstraction, execution feedback, multi-turn code generation, and skill synthesis. CaP-RL directly updates a coding model with GRPO on three simulated tasks. Training uses privileged state APIs; evaluation includes noisy perception APIs and real Franka cube tasks. This is an important earlier robot-code RL reference, with different observations and action abstractions from native visual-action RUAs. Source: [§2–5](https://arxiv.org/html/2603.22435v1).
 
 ## Benchmarks & Evaluation
+
+### RoboQuiz 1.0
+
+[RoboQuiz 1.0: Towards General Physical Agents](https://arxiv.org/html/2612.25717v1) · preprint v1, 2026-12-16 · reviewed 2026-12-21 · [Project](https://roboquiz.github.io/) · [Code](https://github.com/roboquiz/roboquiz) · [Data](https://huggingface.co/datasets/roboquiz/roboquiz)
+
+Xiaobao Wei, Weimin Ouyang, Bohua Zhang and colleagues (Peking University, UESTC, Beihang and others). The agency track builds on e²RUA. Five VLMs use camera views and measured state to choose poses and gripper commands through an Astra-derived interface. The additional tracks test foresight, simulated execution and hardware deployment. The authors report different rankings for the five policy families evaluated in both settings. The hardware cases were designed separately.
+
+### RUABench
+
+[RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](https://arxiv.org/html/2612.25287v1) · preprint v1, 2026-12-15 · reviewed 2026-12-21 · [Project](https://ruabench.github.io/) · [Code](https://github.com/RLinf/RUABench)
+
+Yixian Zhang, Peihong Wang, Shengbang Liu and collaborators (Tsinghua, Striding AI, Infinigence AI, Sharpa, Tencent Robotics X and others). Isaac Sim and Isaac Lab run the same dynamics with a paused clock or three live speeds. A non-blocking interface supports visual localization, motion planning and gripper or hand control. Monitoring camera age and simulator lag helps distinguish delayed decisions from simulator stalls.
+
+### RoboRSIBench
+
+[RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](https://arxiv.org/html/2612.25122v1) · preprint v1, 2026-12-15 · reviewed 2026-12-21 · [Project](https://scalelab-evolve.github.io/roborsibench.github.io)
+
+Weiye Hu, Baijun Chen, Zhangzheng Tu and colleagues (Shanghai Jiao Tong University, Zhejiang University, NUS and others). Physics advances during reasoning. Each practiced task allows up to 6,000 control steps with progress feedback. The exam freezes accumulated experience and allows one attempt per held-out seed without verifier feedback, comparing both practice conditions with zero-shot execution.
 
 ### AA-Robotics v0.1
 

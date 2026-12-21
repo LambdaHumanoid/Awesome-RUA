@@ -4,6 +4,17 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-21
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-21) · [Cumulative X readings](data/attention-2026-12-21.json) compiled at 07:59 Asia/Shanghai.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [SkillGEM / @OWW](https://x.com/OWW/status/2134752244830441690) | Third-party paper share | 1 | 0 | 67 |
+| [RUABench / @OWW](https://x.com/OWW/status/2134740311075131790) | Third-party paper share | 1 | 0 | 39 |
+| [RoboQuiz 1.0 / @OWW](https://x.com/OWW/status/2134789478183018874) | Third-party paper share | 0 | 0 | 28 |
+| [RoboRSIBench / @OWW](https://x.com/OWW/status/2134729513074299093) | Third-party paper share | 0 | 0 | 68 |
+
 ## X snapshot — 2026-12-20
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-20) · [Cumulative X readings](data/attention-2026-12-20.json) compiled at 08:04 Asia/Shanghai. X explicitly displayed zero likes and reposts.

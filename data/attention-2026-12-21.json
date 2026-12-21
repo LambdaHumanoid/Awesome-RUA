@@ -1,0 +1,55 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-19T08:00:00+08:00",
+    "end_exclusive": "2026-12-21T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-21T07:59:07+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "SkillGEM",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2134752244830441690",
+      "published_at": "2026-12-21T04:46+08:00",
+      "likes": 1,
+      "reposts": 0,
+      "views": 67,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "RUABench",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2134740311075131790",
+      "published_at": "2026-12-21T03:58+08:00",
+      "likes": 1,
+      "reposts": 0,
+      "views": 39,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "RoboQuiz 1.0",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2134789478183018874",
+      "published_at": "2026-12-21T07:14+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 28,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "RoboRSIBench",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2134729513074299093",
+      "published_at": "2026-12-21T03:15+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 68,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    }
+  ]
+}

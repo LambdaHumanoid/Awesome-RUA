@@ -2,7 +2,20 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-20**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-21**.
+
+## Latest verified additions — 2026-12-21
+
+Window: **2026-12-19 08:00 ≤ X publication < 2026-12-21 08:00 (Asia/Shanghai)**. Robotics Papers shared four December 15–16 preprints. We read the full main posts directly on X and ranked them by likes, then relevance and recency. Keyword search missed known posts. Timeline checks were selective and ended shortly before 08:00.
+
+| Published | Post | Team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-21 04:46 | [SkillGEM / @OWW](https://x.com/OWW/status/2134752244830441690) | Jieao Shi, Yudi Lin, Chongkai Gao and colleagues (NUS, NTU Singapore and RoboScience) | [Research notes](PAPERS.md#skillgem). A coding agent turns unexpected grasp outcomes into reusable skills for unfolding real T-shirts. | 1 / 0 / 67 |
+| 2026-12-21 03:58 | [RUABench / @OWW](https://x.com/OWW/status/2134740311075131790) | Yixian Zhang, Peihong Wang, Shengbang Liu and collaborators (Tsinghua, Striding AI, Infinigence AI, Sharpa, Tencent Robotics X and others) | [Research notes](PAPERS.md#ruabench). Four simulation timing modes expose the cost of inference latency across 73 dynamic manipulation configurations. | 1 / 0 / 39 |
+| 2026-12-21 07:14 | [RoboQuiz 1.0 / @OWW](https://x.com/OWW/status/2134789478183018874) | Xiaobao Wei, Weimin Ouyang, Bohua Zhang and colleagues (Peking University, UESTC, Beihang and others) | [Research notes](PAPERS.md#roboquiz-10). Three simulation tracks share 600 cases. A separate hardware track tests 69 physical cases. | 0 / 0 / 28 |
+| 2026-12-21 03:15 | [RoboRSIBench / @OWW](https://x.com/OWW/status/2134729513074299093) | Weiye Hu, Baijun Chen, Zhangzheng Tu and colleagues (Shanghai Jiao Tong University, Zhejiang University, NUS and others) | [Research notes](PAPERS.md#roborsibench). Thirty Isaac Sim tasks separate the benefit of practicing a target from transfer after practicing its prerequisites. | 0 / 0 / 68 |
+
+[Snapshot](ATTENTION.md#x-snapshot--2026-12-21).
 
 ## Latest verified additions — 2026-12-20
 
