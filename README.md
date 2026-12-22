@@ -34,6 +34,8 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 - **[PyRUA-Duplex](https://dagroup-pku.github.io/pyrua-duplex/)** (2026-12-17, project report). A streaming runtime executes complete Python statements as they arrive and interrupts motion when a spoken goal changes. Simulation benchmarks and dual-arm Franka demos. [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Duplex)
 
+- **[Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](https://arxiv.org/abs/2612.26742)** (2026-12-16). Astra uses past observations to delegate subgoals to a frozen GroundSG VLA and intervenes when needed. [Project](https://legend717.github.io/astra-guide-vla-website/)
+
 - **[SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation](https://arxiv.org/abs/2612.25417)** (2026-12-15). A coding agent turns unexpected grasp outcomes into reusable skills for unfolding real T-shirts. [Project](https://whiteeurya.github.io/SkillGEM/) · [Prompts and skills](https://github.com/WhiteEurya/SkillGEM)
 - **[Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks](https://arxiv.org/abs/2612.20497)** (2026-12-13). A frozen agent calls MCP tools for mapping, recall, object search and route following in Habitat-Sim. [Code](https://github.com/leilegelei1/nav-rua)
 
@@ -191,6 +193,10 @@ Task suites and controlled evaluation resources. JustRUA and Astranomy, listed a
 - **[RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409)** (2026-10-07). 84 simulation tasks span manipulation, mobile manipulation, locomotion, driving, and flight. [Project](https://robotworldai.github.io/)
 
 ## Foundations & Related Work
+
+- **[Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments](https://arxiv.org/abs/2612.26796)** (2026-12-16). Adjacent code execution. GPT-4o retrieves motion primitives and generates Python for ROS 2. Hardware acknowledgments gate execution.
+
+- **[Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](https://arxiv.org/abs/2612.26639)** (2026-12-16). Adjacent robot development. Coding agents refine statecharts offline in a digital twin. The deployed robot runs compiled skills without LLM inference.
 
 - **[Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization](https://arxiv.org/abs/2612.18632)** (2026-12-11). Adjacent robot development. GPT-Astra revises a planner’s cost function using MuJoCo rollouts. The deployed planner runs independently.
 

@@ -2,7 +2,19 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-21**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-22**.
+
+## Latest verified additions — 2026-12-22
+
+Window: **2026-12-20 08:00 ≤ X publication < 2026-12-22 08:00 (Asia/Shanghai)**. We read three full main posts directly on the Robotics Papers timeline and detail pages. All share December 16 preprints. Keyword search missed known posts. Selective timeline checks yielded one runtime agent and two related systems, ordered by likes and relevance.
+
+| Published | Post | Team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-22 05:04 | [Astra-VLA Harness / @OWW](https://x.com/OWW/status/2135119341284741561) | Xingping Chen, Zihao Mo, Yimin Chen and colleagues (Sun Yat-sen University and TengenX) | [Research notes](PAPERS.md#astra-vla-harness). Astra uses past observations to delegate subgoals to a frozen GroundSG VLA and intervenes when needed. | 1 / 0 / 43 |
+| 2026-12-22 06:24 | [ELLMER ROS 2 / @OWW](https://x.com/OWW/status/2135139413604614260) | Aydin Saberi, Maryam Hosseini and Arash Mohammadi (Concordia University) | [Research notes](PAPERS.md#ellmer-ros-2). Adjacent code execution. GPT-4o retrieves motion primitives and generates Python for ROS 2. Hardware acknowledgments gate execution. | 1 / 0 / 65 |
+| 2026-12-22 03:28 | [Explicit Intelligence / @OWW](https://x.com/OWW/status/2135095100652810613) | Jianfei Guo, Yufeng Jin, Weiran Liao and colleagues (Chaser Robotics) | [Research notes](PAPERS.md#explicit-intelligence). Adjacent robot development. Coding agents refine statecharts offline in a digital twin. The deployed robot runs compiled skills without LLM inference. | 0 / 0 / 44 |
+
+[Snapshot](ATTENTION.md#x-snapshot--2026-12-22).
 
 ## Latest verified additions — 2026-12-21
 

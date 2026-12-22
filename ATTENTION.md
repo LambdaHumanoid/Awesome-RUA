@@ -4,6 +4,16 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-22
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-22) · [Cumulative X readings](data/attention-2026-12-22.json) compiled at 09:55 Asia/Shanghai.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [Astra-VLA Harness / @OWW](https://x.com/OWW/status/2135119341284741561) | Third-party paper share | 1 | 0 | 43 |
+| [ELLMER ROS 2 / @OWW](https://x.com/OWW/status/2135139413604614260) | Third-party paper share | 1 | 0 | 65 |
+| [Explicit Intelligence / @OWW](https://x.com/OWW/status/2135095100652810613) | Third-party paper share | 0 | 0 | 44 |
+
 ## X snapshot — 2026-12-21
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-21) · [Cumulative X readings](data/attention-2026-12-21.json) compiled at 07:59 Asia/Shanghai.

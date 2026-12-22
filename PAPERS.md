@@ -2,7 +2,7 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-21.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-22.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
@@ -13,6 +13,12 @@
 The runtime keeps [PyRUA-Coder 1.0](#pyrua-coder-10) weights and tools fixed. It executes complete Python statements during generation, tracks moving objects using RGB-D and SAM3, and interrupts ongoing execution when the goal changes. The authors report mean policy time of 121.9 → 83.6 seconds on ten RoboDojo simulation tasks with ten layouts each. On RT-Bench both versions solved 12/15 episodes. Four dual-arm Franka demonstrations illustrate spoken redirects. The speed measurements come from simulation.
 
 **Access update, December 17.** [Ruiyang Si](https://x.com/RuiyangSi/status/2133253314334924889) announced 100,000 free PyRUA-Coder calls per approved account. The [academic portal](https://pyrua-coder-api.pku-dagroup.com/) requires a questionnaire and review. Requests must come from the PyRUA-Coder harness.
+
+### Astra-VLA Harness
+
+[Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](https://arxiv.org/html/2612.26742v1) · v1, 2026-12-16 · reviewed 2026-12-22. [Project](https://legend717.github.io/astra-guide-vla-website/)
+
+Xingping Chen, Zihao Mo, Yimin Chen and colleagues (Sun Yat-sen University and TengenX). Astra uses past observations to delegate subgoals to a frozen GroundSG VLA and intervenes when needed. Astra sets a control-step budget and chooses state monitors that can trigger early review. It can bypass the VLA with end-effector targets and gripper commands. The harness revises experience across episodes. The authors report 777 successes in 800 simulated episodes across 16 RoboMME tasks. Automatic continuation covered 54.9% of control steps, a measure of supervision frequency rather than elapsed time.
 
 ### SkillGEM
 
@@ -489,6 +495,18 @@ Yanzhe Chen et al. RUIKit varies action abstraction and interaction form while s
 Zhiqin Yang et al. A common interaction protocol connects agents to heterogeneous robot environments, preserving task-specific observations, action semantics, controller assistance, and budgets. Agents alternate analysis and execution; evaluator-only state stays outside their tools. The benchmark measures task outcomes and resource use across 84 tasks. Results depend on each task’s interface contract, and the live project leaderboard can differ from the paper snapshot. Source: [v1, §§3–5](https://arxiv.org/html/2610.10409v1).
 
 ## Foundations & Related Work
+
+### ELLMER ROS 2
+
+[Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments](https://arxiv.org/html/2612.26796v1) · v1, 2026-12-16 · reviewed 2026-12-22.
+
+Aydin Saberi, Maryam Hosseini and Arash Mohammadi (Concordia University). Adjacent code execution. GPT-4o retrieves motion primitives and generates Python for ROS 2. Hardware acknowledgments gate execution. The runtime resolves vision targets and uses force feedback during pouring on a Kinova arm. The paper evaluates generated programs on 80 language queries. Those checks do not establish physical task success. The preliminary pouring trial count is unspecified in v1.
+
+### Explicit Intelligence
+
+[Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](https://arxiv.org/html/2612.26639v1) · v1, 2026-12-16 · reviewed 2026-12-22.
+
+Jianfei Guo, Yufeng Jin, Weiran Liao and colleagues (Chaser Robotics). Adjacent robot development. Coding agents refine statecharts offline in a digital twin. The deployed robot runs compiled skills without LLM inference. Each skill adjusts motion locally while a visual monitor triggers recovery branches. The authors demonstrate shelf picking on a physical mobile manipulator. The 19-subtask table-setting example runs in a kitchen twin.
 
 ### Closed-Loop Symbolic Cost Learning
 

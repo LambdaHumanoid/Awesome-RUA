@@ -1,0 +1,44 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-20T08:00:00+08:00",
+    "end_exclusive": "2026-12-22T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-22T09:55:21+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "Astra-VLA Harness",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2135119341284741561",
+      "published_at": "2026-12-22T05:04+08:00",
+      "likes": 1,
+      "reposts": 0,
+      "views": 43,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "ELLMER ROS 2",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2135139413604614260",
+      "published_at": "2026-12-22T06:24+08:00",
+      "likes": 1,
+      "reposts": 0,
+      "views": 65,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "Explicit Intelligence",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2135095100652810613",
+      "published_at": "2026-12-22T03:28+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 44,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    }
+  ]
+}
