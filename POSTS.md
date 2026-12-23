@@ -2,7 +2,19 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-22**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-23**.
+
+## Latest verified additions — 2026-12-23
+
+Window: **2026-12-21 08:00 ≤ X publication < 2026-12-23 08:00 (Asia/Shanghai)**. We read all three main posts directly on X. Robotics Papers shared December 16–17 preprints. Keyword search missed known posts, so this ranking by likes covers only verified shares from selective timeline checks.
+
+| Published | Post | Team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-22 19:40 | [Lessons, Not Gradients / @OWW](https://x.com/OWW/status/2135339770301600244) | Yuen Fui Lau, Nga Teng Chan, Yichen Luo and colleagues (HKUST) | [Research notes](PAPERS.md#lessons-not-gradients). A frozen VLM compares observed outcomes with intended effects and saves strategies for later attempts. | 3 / 0 / 94 |
+| 2026-12-22 08:07 | [StreamRUA / @OWW](https://x.com/OWW/status/2135165185258090630) | Lin Yao (v2). Shanghai Jiao Tong University and Zhongguancun Academy are listed for Yao in v1 | [Research notes](PAPERS.md#streamrua). The runtime streams robot commands and checks each against live 3D tracks and robot state just before execution. | 1 / 0 / 94 |
+| 2026-12-23 03:35 | [LoopNav / @OWW](https://x.com/OWW/status/2135459341285163476) | Yuanfeng Hu, Zeyi Liu, Zixuan Chen and colleagues (Central South University) | [Research notes](PAPERS.md#loopnav). A VLM uses a global map and recent decisions to choose between remembered targets and unexplored areas. | 0 / 0 / 39 |
+
+[Snapshot](ATTENTION.md#x-snapshot--2026-12-23).
 
 ## Latest verified additions — 2026-12-22
 

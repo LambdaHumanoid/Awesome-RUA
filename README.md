@@ -34,6 +34,12 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 - **[PyRUA-Duplex](https://dagroup-pku.github.io/pyrua-duplex/)** (2026-12-17, project report). A streaming runtime executes complete Python statements as they arrive and interrupts motion when a spoken goal changes. Simulation benchmarks and dual-arm Franka demos. [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Duplex)
 
+- **[Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents](https://arxiv.org/abs/2612.27860)** (2026-12-17). A frozen VLM compares observed outcomes with intended effects and saves strategies for later attempts.
+
+- **[Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation](https://arxiv.org/abs/2612.28129)** (2026-12-17). A VLM uses a global map and recent decisions to choose between remembered targets and unexplored areas. [Project](https://starhu215.github.io/LoopNav_page/) · [Code](https://github.com/StarHu215/LoopNav_code)
+
+- **[StreamRUA: Full-Duplex Streaming Robot-Use Agents](https://arxiv.org/abs/2612.26902)** (2026-12-16). The runtime streams robot commands and checks each against live 3D tracks and robot state just before execution. [Project](https://synsis.github.io/StreamRUA/) · [Code](https://github.com/synsis/StreamRUA)
+
 - **[Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](https://arxiv.org/abs/2612.26742)** (2026-12-16). Astra uses past observations to delegate subgoals to a frozen GroundSG VLA and intervenes when needed. [Project](https://legend717.github.io/astra-guide-vla-website/)
 
 - **[SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation](https://arxiv.org/abs/2612.25417)** (2026-12-15). A coding agent turns unexpected grasp outcomes into reusable skills for unfolding real T-shirts. [Project](https://whiteeurya.github.io/SkillGEM/) · [Prompts and skills](https://github.com/WhiteEurya/SkillGEM)

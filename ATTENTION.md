@@ -4,6 +4,16 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-23
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-23) · [Cumulative X readings](data/attention-2026-12-23.json) compiled at 08:01 Asia/Shanghai.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [Lessons, Not Gradients / @OWW](https://x.com/OWW/status/2135339770301600244) | Third-party paper share | 3 | 0 | 94 |
+| [StreamRUA / @OWW](https://x.com/OWW/status/2135165185258090630) | Third-party paper share | 1 | 0 | 94 |
+| [LoopNav / @OWW](https://x.com/OWW/status/2135459341285163476) | Third-party paper share | 0 | 0 | 39 |
+
 ## X snapshot — 2026-12-22
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-22) · [Cumulative X readings](data/attention-2026-12-22.json) compiled at 09:55 Asia/Shanghai.

@@ -1,0 +1,44 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-21T08:00:00+08:00",
+    "end_exclusive": "2026-12-23T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-23T08:01:14+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "Lessons, Not Gradients",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2135339770301600244",
+      "published_at": "2026-12-22T19:40+08:00",
+      "likes": 3,
+      "reposts": 0,
+      "views": 94,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "StreamRUA",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2135165185258090630",
+      "published_at": "2026-12-22T08:07+08:00",
+      "likes": 1,
+      "reposts": 0,
+      "views": 94,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "LoopNav",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2135459341285163476",
+      "published_at": "2026-12-23T03:35+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 39,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-22.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-23.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
@@ -13,6 +13,24 @@
 The runtime keeps [PyRUA-Coder 1.0](#pyrua-coder-10) weights and tools fixed. It executes complete Python statements during generation, tracks moving objects using RGB-D and SAM3, and interrupts ongoing execution when the goal changes. The authors report mean policy time of 121.9 → 83.6 seconds on ten RoboDojo simulation tasks with ten layouts each. On RT-Bench both versions solved 12/15 episodes. Four dual-arm Franka demonstrations illustrate spoken redirects. The speed measurements come from simulation.
 
 **Access update, December 17.** [Ruiyang Si](https://x.com/RuiyangSi/status/2133253314334924889) announced 100,000 free PyRUA-Coder calls per approved account. The [academic portal](https://pyrua-coder-api.pku-dagroup.com/) requires a questionnaire and review. Requests must come from the PyRUA-Coder harness.
+
+### Lessons, Not Gradients
+
+[Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents](https://arxiv.org/html/2612.27860v1) · v1, 2026-12-17 · reviewed 2026-12-23.
+
+Yuen Fui Lau, Nga Teng Chan, Yichen Luo and colleagues (HKUST). A frozen VLM compares observed outcomes with intended effects and saves strategies for later attempts. The agent can request information, act or stop. Reviewers turn evidence from trials or demonstrations into conditional lessons. On simulated RoboDojo, the authors report 57.82% category-balanced success versus 50.35% for PyRUA-Lean (Table 1). Reference methods retain their original protocols, so the difference compares systems and does not isolate memory.
+
+### LoopNav
+
+[Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation](https://arxiv.org/html/2612.28129v1) · v1, 2026-12-17 · reviewed 2026-12-23. [Project](https://starhu215.github.io/LoopNav_page/) · [Code](https://github.com/StarHu215/LoopNav_code)
+
+Yuanfeng Hu, Zeyi Liu, Zixuan Chen and colleagues (Central South University). A VLM uses a global map and recent decisions to choose between remembered targets and unexplored areas. The system checks semantic, visual and spatial consistency before integrating observations. It updates the map after navigation to reduce repeated visits. Alongside simulation, the authors report 63 successes in 75 physical trials, including 24/25 category goals, 21/25 image goals and 18/25 description goals.
+
+### StreamRUA
+
+[StreamRUA: Full-Duplex Streaming Robot-Use Agents](https://arxiv.org/html/2612.26902v2) · v2, 2026-12-21 · reviewed 2026-12-23. [Project](https://synsis.github.io/StreamRUA/) · [Code](https://github.com/synsis/StreamRUA)
+
+Lin Yao (v2). Shanghai Jiao Tong University and Zhongguancun Academy are listed for Yao in v1. The runtime streams robot commands and checks each against live 3D tracks and robot state just before execution. The [v1 author list](https://arxiv.org/html/2612.26902v1) in the X share includes eight names. The December 21 revision lists Lin Yao alone. Small shifts update the target pose locally. Larger changes or human overrides interrupt the stream and trigger replanning. Across 187 simulated episodes the runtime uses geometric control or frozen π0.5 skills without policy retraining. The repository reports 51/80 successes on LIBERO-PRO.
 
 ### Astra-VLA Harness
 
