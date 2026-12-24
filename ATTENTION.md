@@ -4,6 +4,17 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-24
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-24) · [Cumulative X readings](data/attention-2026-12-24.json) compiled at 08:04 Asia/Shanghai.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [Native-RUA / @OWW](https://x.com/OWW/status/2135804058275381349) | Third-party paper share | 2 | 0 | 61 |
+| [ARC-AGI-3D / @OWW](https://x.com/OWW/status/2135773021411406181) | Third-party paper share | 1 | 0 | 80 |
+| [HERON-WorldRUA-Preview / @OWW](https://x.com/OWW/status/2135879086677409919) | Third-party paper share | 0 | 0 | 26 |
+| [PEAR-Go / @OWW](https://x.com/OWW/status/2135873373557121164) | Third-party paper share | 0 | 0 | 33 |
+
 ## X snapshot — 2026-12-23
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-23) · [Cumulative X readings](data/attention-2026-12-23.json) compiled at 08:01 Asia/Shanghai.

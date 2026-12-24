@@ -32,6 +32,8 @@ In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-
 
 Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
 
+- **[HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/abs/2612.29099)** (2026-12-17). A frozen VLM maintains scene and grasp geometry in code and checks candidate motions before execution.
+
 - **[PyRUA-Duplex](https://dagroup-pku.github.io/pyrua-duplex/)** (2026-12-17, project report). A streaming runtime executes complete Python statements as they arrive and interrupts motion when a spoken goal changes. Simulation benchmarks and dual-arm Franka demos. [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Duplex)
 
 - **[Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents](https://arxiv.org/abs/2612.27860)** (2026-12-17). A frozen VLM compares observed outcomes with intended effects and saves strategies for later attempts.
@@ -139,6 +141,10 @@ Learning from teacher trajectories, reasoning supervision, and demonstrations.
 
 Reward-driven updates to the agent from robot interaction.
 
+- **[Native-RUA: Learning to Use Robots Beyond Action Policies](https://arxiv.org/abs/2612.28879)** (2026-12-17). Qwen3.5-9B writes Python subgoals and receives structured feedback after completion or motion anomalies. [Code](https://github.com/WZDTHU/NativeRUA) · [RoboDojo weights](https://huggingface.co/Good-Fellow/NativeRUA-9B-RoboDojo)
+
+- **[PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072)** (2026-12-17). GRPO trains Qwen3.8-27B on short manipulation subtasks and discounts successful rollouts for reasoning beyond a per-turn allowance. [Code](https://github.com/czg1225/PEAR-Go) · [Model](https://huggingface.co/Zigeng/PEAR-Go-27B-LIBERO) · [Data](https://huggingface.co/datasets/Zigeng/LIBERO-Atomic)
+
 - **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)** (2026-12-10). Teacher distillation and simulation RL train a 27B agent that carries actions and task context in executable Python. Simulation and physical dual-arm evaluation. `Also: imitation` [Project](https://dagroup-pku.github.io/PyRUA-Lean/coder/) · Code release announced, pending.
 
 - **[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470)** (2026-12-09). SPARK trains Qwen3.8-27B from binary simulation rewards using bounded visual context, motion chunks and state-aligned credit assignment; no teacher demonstrations in the main run.
@@ -166,6 +172,8 @@ Reward-driven updates to the agent from robot interaction.
 ## Benchmarks & Evaluation
 
 Task suites and controlled evaluation resources. JustRUA and Astranomy, listed above, also provide controlled studies.
+
+- **[ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://arxiv.org/abs/2612.28817)** (2026-12-17). Paired prompts test how abstract goals affect execution on 48 simulated tasks with matched initial states. [Project](https://www.cardinal-agi.com/benchmark/arc-agi-3d)
 
 - **[RoboQuiz 1.0: Towards General Physical Agents](https://arxiv.org/abs/2612.25717)** (2026-12-16). Three simulation tracks share 600 cases. A separate hardware track tests 69 physical cases. [Project](https://roboquiz.github.io/) · [Code](https://github.com/roboquiz/roboquiz) · [Data](https://huggingface.co/datasets/roboquiz/roboquiz)
 - **[RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](https://arxiv.org/abs/2612.25287)** (2026-12-15). Four simulation timing modes expose the cost of inference latency across 73 dynamic manipulation configurations. [Project](https://ruabench.github.io/) · [Code](https://github.com/RLinf/RUABench)

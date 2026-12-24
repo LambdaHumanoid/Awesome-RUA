@@ -1,0 +1,55 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-22T08:00:00+08:00",
+    "end_exclusive": "2026-12-24T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-24T08:04:53+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "Native-RUA",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2135804058275381349",
+      "published_at": "2026-12-24T02:25+08:00",
+      "likes": 2,
+      "reposts": 0,
+      "views": 61,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "ARC-AGI-3D",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2135773021411406181",
+      "published_at": "2026-12-24T00:22+08:00",
+      "likes": 1,
+      "reposts": 0,
+      "views": 80,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "HERON-WorldRUA-Preview",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2135879086677409919",
+      "published_at": "2026-12-24T07:23+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 26,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "PEAR-Go",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2135873373557121164",
+      "published_at": "2026-12-24T07:01+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 33,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    }
+  ]
+}

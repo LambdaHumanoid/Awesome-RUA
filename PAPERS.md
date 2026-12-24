@@ -2,9 +2,15 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-23.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-24.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
+
+### HERON-WorldRUA-Preview
+
+[HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/html/2612.29099v1) · v1, 2026-12-17 · reviewed 2026-12-24.
+
+Baorui Ma, Qihao Sun, Jiahui Yang and colleagues (ScalaBot). A frozen VLM maintains scene and grasp geometry in code and checks candidate motions before execution. Calibrated RGB views initialize the state. Dry runs check clearance without advancing physics, and wrist observations update the state during contact. On simulated RoboDojo the authors report 71.74% success without hints and 74.44% with up to five textual hints per task. The preprint announces a future code release.
 
 ### PyRUA-Duplex
 
@@ -336,6 +342,18 @@ Uses uni-robot-agent in LIBERO, retaining 793 successful teacher episodes and 20
 
 ## Reinforcement Learning
 
+### Native-RUA
+
+[Native-RUA: Learning to Use Robots Beyond Action Policies](https://arxiv.org/html/2612.28879v1) · v1, 2026-12-17 · reviewed 2026-12-24. [Code](https://github.com/WZDTHU/NativeRUA) · [RoboDojo weights](https://huggingface.co/Good-Fellow/NativeRUA-9B-RoboDojo)
+
+Zidong Wang, Bolun Wang, Zile Wang and colleagues (Riemann Dynamics, CUHK, SJTU, THU and NTU). Qwen3.5-9B writes Python subgoals and receives structured feedback after completion or motion anomalies. Continual pretraining and SFT precede online RL with consolidation SFT. Calibrated views turn 2D targets into 3D anchors. The authors report 51.3% success across all five RoboDojo dimensions in simulation. Separate checkpoints serve RoboDojo, RoboTwin and LIBERO. Physical dual-arm demonstrations show the runtime on hardware.
+
+### PEAR-Go
+
+[PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/html/2612.29072v1) · v1, 2026-12-17 · reviewed 2026-12-24. [Code](https://github.com/czg1225/PEAR-Go) · [Model](https://huggingface.co/Zigeng/PEAR-Go-27B-LIBERO) · [Data](https://huggingface.co/datasets/Zigeng/LIBERO-Atomic)
+
+Zigeng Chen, Zhenxiong Tan, Ruonan Yu and Xinchao Wang (NUS). GRPO trains Qwen3.8-27B on short manipulation subtasks and discounts successful rollouts for reasoning beyond a per-turn allowance. The agent reads two camera views and arm state. It can drop images and reasoning from completed subtasks. LIBERO success was 76.5% with full context versus 73.4% for PEAR. Dropping context reduced mean context per turn from 18.5k to 10.8k tokens with 76.2% success. Training used 3k B200 GPU-hours versus 33k H100 GPU-hours for PEAR, so hardware differs.
+
 ### PyRUA-Coder 1.0
 
 **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)** · v1, 2026-12-10; reviewed 2026-12-12.
@@ -411,6 +429,12 @@ Benjamin Pikus et al. Zero-real Agent Policy first mines the base model's own su
 Max Fu et al. Includes CaP-Gym, CaP-Bench, CaP-Agent0, and CaP-RL. The framework studies API abstraction, execution feedback, multi-turn code generation, and skill synthesis. CaP-RL directly updates a coding model with GRPO on three simulated tasks. Training uses privileged state APIs; evaluation includes noisy perception APIs and real Franka cube tasks. This is an important earlier robot-code RL reference, with different observations and action abstractions from native visual-action RUAs. Source: [§2–5](https://arxiv.org/html/2603.22435v1).
 
 ## Benchmarks & Evaluation
+
+### ARC-AGI-3D
+
+[ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://arxiv.org/html/2612.28817v1) · v1, 2026-12-17 · reviewed 2026-12-24. [Project](https://www.cardinal-agi.com/benchmark/arc-agi-3d)
+
+Haoyuan Chen, Shuo Liang, Hexin Wang and colleagues (InfRec, UCAS, SIAT and others). Paired prompts test how abstract goals affect execution on 48 simulated tasks with matched initial states. The high-level interface exposes navigation and pose-conditioned interaction. The best configuration solved 44 of 96 variants. The native interface exposes base, joint, gripper and sensor controls. Privileged replay solved all 48 fixed-start tasks, leaving autonomous native control open.
 
 ### RoboQuiz 1.0
 

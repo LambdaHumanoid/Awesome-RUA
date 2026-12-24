@@ -2,7 +2,20 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-23**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-24**.
+
+## Latest verified additions — 2026-12-24
+
+Window: **2026-12-22 08:00 ≤ X publication < 2026-12-24 08:00 (Asia/Shanghai)**. Robotics Papers shared four December 17 preprints. We read all four main posts directly on X. Keyword search missed known posts. This selection from timeline checks is ordered by likes and then recency.
+
+| Published | Post | Team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-24 02:25 | [Native-RUA / @OWW](https://x.com/OWW/status/2135804058275381349) | Zidong Wang, Bolun Wang, Zile Wang and colleagues (Riemann Dynamics, CUHK, SJTU, THU and NTU) | [Research notes](PAPERS.md#native-rua). Qwen3.5-9B writes Python subgoals and receives structured feedback after completion or motion anomalies. | 2 / 0 / 61 |
+| 2026-12-24 00:22 | [ARC-AGI-3D / @OWW](https://x.com/OWW/status/2135773021411406181) | Haoyuan Chen, Shuo Liang, Hexin Wang and colleagues (InfRec, UCAS, SIAT and others) | [Research notes](PAPERS.md#arc-agi-3d). Paired prompts test how abstract goals affect execution on 48 simulated tasks with matched initial states. | 1 / 0 / 80 |
+| 2026-12-24 07:23 | [HERON-WorldRUA-Preview / @OWW](https://x.com/OWW/status/2135879086677409919) | Baorui Ma, Qihao Sun, Jiahui Yang and colleagues (ScalaBot) | [Research notes](PAPERS.md#heron-worldrua-preview). A frozen VLM maintains scene and grasp geometry in code and checks candidate motions before execution. | 0 / 0 / 26 |
+| 2026-12-24 07:01 | [PEAR-Go / @OWW](https://x.com/OWW/status/2135873373557121164) | Zigeng Chen, Zhenxiong Tan, Ruonan Yu and Xinchao Wang (NUS) | [Research notes](PAPERS.md#pear-go). GRPO trains Qwen3.8-27B on short manipulation subtasks and discounts successful rollouts for reasoning beyond a per-turn allowance. | 0 / 0 / 33 |
+
+[Snapshot](ATTENTION.md#x-snapshot--2026-12-24).
 
 ## Latest verified additions — 2026-12-23
 
