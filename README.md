@@ -32,6 +32,8 @@ In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-
 
 Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
 
+- **[StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232)** (2026-12-22). The controller tracks which requests the moving arm can still complete while the model is answering and steers to keep them reachable. [Code](https://github.com/mikamikasuki/StreamingRUA)
+
 - **[HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/abs/2612.29099)** (2026-12-17). A frozen VLM maintains scene and grasp geometry in code and checks candidate motions before execution.
 
 - **[PyRUA-Duplex](https://dagroup-pku.github.io/pyrua-duplex/)** (2026-12-17, project report). A streaming runtime executes complete Python statements as they arrive and interrupts motion when a spoken goal changes. Simulation benchmarks and dual-arm Franka demos. [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Duplex)

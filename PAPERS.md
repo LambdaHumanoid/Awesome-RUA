@@ -6,6 +6,12 @@
 
 ## Inference-time Agents
 
+### StreamingRUA
+
+[StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/html/2612.37232v1) · v1, 2026-12-22 · reviewed 2026-12-23. [Code](https://github.com/mikamikasuki/StreamingRUA) · [Data](https://github.com/mikamikasuki/StreamingRUA/tree/main/data)
+
+Ruotong Wang (Rutgers University). A separation law gives the exact condition under which one motion can still serve two requests, from the motion left when the model's report arrives. At each command the controller keeps the most probable set of requests that one motion can still serve and aims for the center of their shared region. On seven simulated arms, both requests succeed in 92.5% of cases below the predicted boundary and 2.4% above it. In 112 simulated Fetch scenarios with spoken corrections to Gemini Live Duplex 1, the final request stays reachable 0.78 s longer than when following the latest command. The language models are frozen.
+
 ### HERON-WorldRUA-Preview
 
 [HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/html/2612.29099v1) · v1, 2026-12-17 · reviewed 2026-12-24.
