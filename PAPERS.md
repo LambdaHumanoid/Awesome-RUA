@@ -2,7 +2,7 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-24.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-28.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
 
@@ -11,6 +11,18 @@
 [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/html/2612.37232v1) · v1, 2026-12-22 · reviewed 2026-12-23. [Code](https://github.com/mikamikasuki/StreamingRUA) · [Data](https://github.com/mikamikasuki/StreamingRUA/tree/main/data)
 
 Ruotong Wang (Rutgers University). A separation law gives the exact condition under which one motion can still serve two requests, from the motion left when the model's report arrives. At each command the controller keeps the most probable set of requests that one motion can still serve and aims for the center of their shared region. On seven simulated arms, both requests succeed in 92.5% of cases below the predicted boundary and 2.4% above it. In 112 simulated Fetch scenarios with spoken corrections to Gemini Live Duplex 1, the final request stays reachable 0.78 s longer than when following the latest command. The language models are frozen.
+
+### RING-Nav
+
+[A Recursive Self-Improving Harness for Training-Free Generalist Navigation](https://arxiv.org/html/2612.34244v1) · v1, 2026-12-21 · reviewed 2026-12-28.
+
+Zeyu Jiang, Yufei Zhang, Changqing Zhou and Changhao Chen (HKUST Guangzhou and HKUST). A frozen VLM chooses navigation tools using spatial evidence, current progress and past tool outcomes. A graph records tool transitions in context and retrieves prior outcomes across episodes. In the simulated OmniNavBench ablation, success rises from 12.50% without the graph to 28.75% with it.
+
+### Embodied Interaction Harness
+
+[Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction](https://arxiv.org/html/2612.34237v1) · v1, 2026-12-21 · reviewed 2026-12-28.
+
+Yunfei Liu, Youqiang Gui and Yu Li (IDEA). A streaming language model coordinates speech and gestures while a slower model updates interaction context. Audio, visual cues and instructions become typed events. Tests on a physical Astribot S1 include stopping and resuming after interruptions, resolving pointing gestures and following up on skill requests.
 
 ### HERON-WorldRUA-Preview
 
@@ -292,6 +304,12 @@ Yanzhe Chen et al. A compact semantic action space is mapped to robot actions by
 
 ## Distillation & Imitation
 
+### NavInOne
+
+[NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation](https://arxiv.org/html/2612.37792v1) · v1, 2026-12-22 · reviewed 2026-12-28.
+
+Jing Zuo, Hongcan Xiao, Wanqi Yin and colleagues (BUPT, SenseTime Research, ACE Robotics and others). One multimodal model decomposes goals, predicts actions, interprets space and checks whether to stop. Supervised training updates the language model and projection while freezing the visual encoder. With the same data, budget and runtime, the shared model completes 11.40% of simulated LHPR-VLN-114 episodes versus 4.39% for four separately trained models (Table 4). The authors announce a future code and data release.
+
 ### Lento 1.0
 
 [Preprint v2](https://arxiv.org/html/2612.18627v2), 2026-12-16 · reviewed 2026-12-19 · [Project](https://lento-1.github.io/) · [Code](https://github.com/RLinf/RPent/tree/dev/rpent-lento) · [Weights](https://huggingface.co/RLinf/Lento-1.0)
@@ -436,6 +454,12 @@ Max Fu et al. Includes CaP-Gym, CaP-Bench, CaP-Agent0, and CaP-RL. The framework
 
 ## Benchmarks & Evaluation
 
+### Body-of-Thought
+
+[Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/html/2612.37604v1) · v1, 2026-12-22 · reviewed 2026-12-28. [Project](https://jaraxxus-me.github.io/BoTBench/)
+
+Bowen Li, Ziyong Ma, Yifan Lin and colleagues (CMU, University of Toronto, UC Berkeley and Fujitsu). BoTBench varies the tools and controller abstractions available to coding agents across 20 simulated humanoid task domains. The related robot-development system BoTSys uses feedback from a physical Unitree G1 to refine the simulation, revise programs and redeploy through ROS 2. The hardware loop allows repeated attempts.
+
 ### ARC-AGI-3D
 
 [ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://arxiv.org/html/2612.28817v1) · v1, 2026-12-17 · reviewed 2026-12-24. [Project](https://www.cardinal-agi.com/benchmark/arc-agi-3d)
@@ -543,6 +567,18 @@ Yanzhe Chen et al. RUIKit varies action abstraction and interaction form while s
 Zhiqin Yang et al. A common interaction protocol connects agents to heterogeneous robot environments, preserving task-specific observations, action semantics, controller assistance, and budgets. Agents alternate analysis and execution; evaluator-only state stays outside their tools. The benchmark measures task outcomes and resource use across 84 tasks. Results depend on each task’s interface contract, and the live project leaderboard can differ from the paper snapshot. Source: [v1, §§3–5](https://arxiv.org/html/2610.10409v1).
 
 ## Foundations & Related Work
+
+### Closed-Loop Drivers
+
+[Frontier Models are Strong Closed-Loop Drivers](https://arxiv.org/html/2612.37685v1) · v1, 2026-12-22 · reviewed 2026-12-28.
+
+Liangyu Zhong, Joachim Sicking, Yi Wang, Fabian Hueger and Hanno Gottschalk (TU Berlin, CARIAD and University of Stuttgart). Adjacent driving research. General VLMs choose target speeds and paths from visual observations and route instructions in CARLA. Bench2Drive and Fail2Drive test models without driving-specific fine-tuning. Swapping paths and speeds with SimLingo links the collision advantage of GPT-6.2-Sol mainly to speed selection. Prolonged waiting can still prevent route completion.
+
+### Embodied Agent Harnesses
+
+[Where Thought Meets the World: Anatomy of Embodied Agent Harnesses](https://arxiv.org/html/2612.33998v1) · v1, 2026-12-21 · reviewed 2026-12-28. [Reading list and survey guide](https://github.com/xiarunyang/awesome-Rua-Harness)
+
+Runyang Xia, Ziyi Zhang, Zihan Zhang and colleagues (Southeast University, CAS Institute of Automation and others). This survey organizes embodied runtimes around grounding actions, maintaining execution across time and reusing experience. The authors compare perception and action interfaces, recovery and memory across simulated and physical systems. The companion repository includes a paper list and evaluation notes. This entry summarizes a survey.
 
 ### ELLMER ROS 2
 

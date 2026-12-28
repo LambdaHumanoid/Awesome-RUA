@@ -1,0 +1,77 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-26T08:00:00+08:00",
+    "end_exclusive": "2026-12-28T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-28T08:04:07+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "RING-Nav",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2137077910741676515",
+      "published_at": "2026-12-27T14:47+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 82,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "NavInOne",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2137282071001169947",
+      "published_at": "2026-12-28T04:18+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 42,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "Body-of-Thought",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2137241020685332680",
+      "published_at": "2026-12-28T01:35+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 63,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "Embodied Interaction Harness",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2137071432785924162",
+      "published_at": "2026-12-27T14:21+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 79,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "Embodied Agent Harnesses",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2137004217483063614",
+      "published_at": "2026-12-27T09:54+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 93,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "Closed-Loop Drivers",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2137258457996697817",
+      "published_at": "2026-12-28T02:44+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 46,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    }
+  ]
+}

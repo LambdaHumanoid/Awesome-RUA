@@ -34,6 +34,10 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 - **[StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232)** (2026-12-22). The controller tracks which requests the moving arm can still complete while the model is answering and steers to keep them reachable. [Code](https://github.com/mikamikasuki/StreamingRUA)
 
+- **[A Recursive Self-Improving Harness for Training-Free Generalist Navigation](https://arxiv.org/abs/2612.34244)** (2026-12-21). A frozen VLM chooses navigation tools using spatial evidence, current progress and past tool outcomes.
+
+- **[Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction](https://arxiv.org/abs/2612.34237)** (2026-12-21). A streaming language model coordinates speech and gestures while a slower model updates interaction context.
+
 - **[HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks](https://arxiv.org/abs/2612.29099)** (2026-12-17). A frozen VLM maintains scene and grasp geometry in code and checks candidate motions before execution.
 
 - **[PyRUA-Duplex](https://dagroup-pku.github.io/pyrua-duplex/)** (2026-12-17, project report). A streaming runtime executes complete Python statements as they arrive and interrupts motion when a spoken goal changes. Simulation benchmarks and dual-arm Franka demos. [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Duplex)
@@ -123,6 +127,8 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 Learning from teacher trajectories, reasoning supervision, and demonstrations.
 
+- **[NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation](https://arxiv.org/abs/2612.37792)** (2026-12-22). One multimodal model decomposes goals, predicts actions, interprets space and checks whether to stop.
+
 - **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)** (2026-12-11). Simulation-only SFT teaches Qwen3.8-27B to ground targets, move in 3D and correct errors through a compact robot interface. Simulation and real hardware. [Project](https://lento-1.github.io/) · [Code](https://github.com/RLinf/RPent/tree/dev/rpent-lento) · [Weights](https://huggingface.co/RLinf/Lento-1.0)
 
 - **[On-Policy Distillation for Compact VLM Planners in Physical Harnesses](https://arxiv.org/abs/2612.03077)** (2026-12-02). A frozen teacher supervises compact planners on their own tool-use histories in a shared physical harness.
@@ -175,6 +181,8 @@ Reward-driven updates to the agent from robot interaction.
 
 Task suites and controlled evaluation resources. JustRUA and Astranomy, listed above, also provide controlled studies.
 
+- **[Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604)** (2026-12-22). BoTBench varies the tools and controller abstractions available to coding agents across 20 simulated humanoid task domains. [Project](https://jaraxxus-me.github.io/BoTBench/)
+
 - **[ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://arxiv.org/abs/2612.28817)** (2026-12-17). Paired prompts test how abstract goals affect execution on 48 simulated tasks with matched initial states. [Project](https://www.cardinal-agi.com/benchmark/arc-agi-3d)
 
 - **[RoboQuiz 1.0: Towards General Physical Agents](https://arxiv.org/abs/2612.25717)** (2026-12-16). Three simulation tracks share 600 cases. A separate hardware track tests 69 physical cases. [Project](https://roboquiz.github.io/) · [Code](https://github.com/roboquiz/roboquiz) · [Data](https://huggingface.co/datasets/roboquiz/roboquiz)
@@ -209,6 +217,10 @@ Task suites and controlled evaluation resources. JustRUA and Astranomy, listed a
 - **[RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409)** (2026-10-07). 84 simulation tasks span manipulation, mobile manipulation, locomotion, driving, and flight. [Project](https://robotworldai.github.io/)
 
 ## Foundations & Related Work
+
+- **[Frontier Models are Strong Closed-Loop Drivers](https://arxiv.org/abs/2612.37685)** (2026-12-22). Adjacent driving research. General VLMs choose target speeds and paths from visual observations and route instructions in CARLA.
+
+- **[Where Thought Meets the World: Anatomy of Embodied Agent Harnesses](https://arxiv.org/abs/2612.33998)** (2026-12-21). This survey organizes embodied runtimes around grounding actions, maintaining execution across time and reusing experience. [Reading list and survey guide](https://github.com/xiarunyang/awesome-Rua-Harness)
 
 - **[Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments](https://arxiv.org/abs/2612.26796)** (2026-12-16). Adjacent code execution. GPT-4o retrieves motion primitives and generates Python for ROS 2. Hardware acknowledgments gate execution.
 

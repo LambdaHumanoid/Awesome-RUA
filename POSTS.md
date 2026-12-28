@@ -2,7 +2,22 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-24**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-28**.
+
+## Latest verified additions — 2026-12-28
+
+Window: **2026-12-26 08:00 ≤ X publication < 2026-12-28 08:00 (Asia/Shanghai)**. Robotics Papers shared six December 21–22 preprints. We read all six main posts directly on X. Keyword search missed known posts, so coverage relies on selected timelines and direct links. All six shares had zero likes and reposts. Order reflects relevance.
+
+| Published | Post | Team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 14:47 | [RING-Nav / @OWW](https://x.com/OWW/status/2137077910741676515) | Zeyu Jiang, Yufei Zhang, Changqing Zhou and Changhao Chen (HKUST Guangzhou and HKUST) | [Research notes](PAPERS.md#ring-nav). A frozen VLM chooses navigation tools using spatial evidence, current progress and past tool outcomes. | 0 / 0 / 82 |
+| 2026-12-28 04:18 | [NavInOne / @OWW](https://x.com/OWW/status/2137282071001169947) | Jing Zuo, Hongcan Xiao, Wanqi Yin and colleagues (BUPT, SenseTime Research, ACE Robotics and others) | [Research notes](PAPERS.md#navinone). One multimodal model decomposes goals, predicts actions, interprets space and checks whether to stop. | 0 / 0 / 42 |
+| 2026-12-28 01:35 | [Body-of-Thought / @OWW](https://x.com/OWW/status/2137241020685332680) | Bowen Li, Ziyong Ma, Yifan Lin and colleagues (CMU, University of Toronto, UC Berkeley and Fujitsu) | [Research notes](PAPERS.md#body-of-thought). BoTBench varies the tools and controller abstractions available to coding agents across 20 simulated humanoid task domains. | 0 / 0 / 63 |
+| 2026-12-27 14:21 | [Embodied Interaction Harness / @OWW](https://x.com/OWW/status/2137071432785924162) | Yunfei Liu, Youqiang Gui and Yu Li (IDEA) | [Research notes](PAPERS.md#embodied-interaction-harness). A streaming language model coordinates speech and gestures while a slower model updates interaction context. | 0 / 0 / 79 |
+| 2026-12-27 09:54 | [Embodied Agent Harnesses / @OWW](https://x.com/OWW/status/2137004217483063614) | Runyang Xia, Ziyi Zhang, Zihan Zhang and colleagues (Southeast University, CAS Institute of Automation and others) | [Research notes](PAPERS.md#embodied-agent-harnesses). This survey organizes embodied runtimes around grounding actions, maintaining execution across time and reusing experience. | 0 / 0 / 93 |
+| 2026-12-28 02:44 | [Closed-Loop Drivers / @OWW](https://x.com/OWW/status/2137258457996697817) | Liangyu Zhong, Joachim Sicking, Yi Wang, Fabian Hueger and Hanno Gottschalk (TU Berlin, CARIAD and University of Stuttgart) | [Research notes](PAPERS.md#closed-loop-drivers). Adjacent driving research. General VLMs choose target speeds and paths from visual observations and route instructions in CARLA. | 0 / 0 / 46 |
+
+[Snapshot](ATTENTION.md#x-snapshot--2026-12-28).
 
 ## Latest verified additions — 2026-12-24
 

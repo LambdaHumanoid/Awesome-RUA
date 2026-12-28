@@ -4,6 +4,19 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-28
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-28) · [Cumulative X readings](data/attention-2026-12-28.json) compiled at 08:04 Asia/Shanghai.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [RING-Nav / @OWW](https://x.com/OWW/status/2137077910741676515) | Third-party paper share | 0 | 0 | 82 |
+| [NavInOne / @OWW](https://x.com/OWW/status/2137282071001169947) | Third-party paper share | 0 | 0 | 42 |
+| [Body-of-Thought / @OWW](https://x.com/OWW/status/2137241020685332680) | Third-party paper share | 0 | 0 | 63 |
+| [Embodied Interaction Harness / @OWW](https://x.com/OWW/status/2137071432785924162) | Third-party paper share | 0 | 0 | 79 |
+| [Embodied Agent Harnesses / @OWW](https://x.com/OWW/status/2137004217483063614) | Third-party paper share | 0 | 0 | 93 |
+| [Closed-Loop Drivers / @OWW](https://x.com/OWW/status/2137258457996697817) | Third-party paper share | 0 | 0 | 46 |
+
 ## X snapshot — 2026-12-24
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-24) · [Cumulative X readings](data/attention-2026-12-24.json) compiled at 08:04 Asia/Shanghai.
