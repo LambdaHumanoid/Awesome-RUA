@@ -2,9 +2,21 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-28.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-30.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
+
+### LoopRUA
+
+[LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/html/2612.40549v1) · v1, 2026-12-24 · reviewed 2026-12-30.
+
+Jiaming Wang (Dexmate and National University of Singapore). A coding agent revises a program that coordinates two simulated mobile manipulators dressing a seated manikin. Claude Opus 5.5 runs simulator episodes through Claude Code and uses logs, images and scores to revise code, memory and tools under human supervision. Model weights stay fixed. The author reports 50 points on every hidden Phase 1 layout.
+
+### STARS*
+
+[STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/html/2612.40330v1) · v1, 2026-12-24 · reviewed 2026-12-30. [Project](https://stars-disassembly.github.io/) · [Code](https://github.com/STARS-Disassembly/STARS)
+
+Chang Liu, Sibo Tian, Jiuzhou Lei, Xiao Liang and Minghui Zheng (Texas A&M University). Astra uses RGB and robot state to align a real gripper before a scripted skill removes a motherboard component. GPT-6.2 Astra keeps its weights fixed and revises notes and routines on one board using pose errors. Each component type has one human demonstration. With the library frozen, 64.6% of approaches on five unseen boards reached the required starting pose. This metric covers alignment only.
 
 ### StreamingRUA
 
@@ -453,6 +465,18 @@ Benjamin Pikus et al. Zero-real Agent Policy first mines the base model's own su
 Max Fu et al. Includes CaP-Gym, CaP-Bench, CaP-Agent0, and CaP-RL. The framework studies API abstraction, execution feedback, multi-turn code generation, and skill synthesis. CaP-RL directly updates a coding model with GRPO on three simulated tasks. Training uses privileged state APIs; evaluation includes noisy perception APIs and real Franka cube tasks. This is an important earlier robot-code RL reference, with different observations and action abstractions from native visual-action RUAs. Source: [§2–5](https://arxiv.org/html/2603.22435v1).
 
 ## Benchmarks & Evaluation
+
+### WEDex
+
+[WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?](https://arxiv.org/html/2612.40532v1) · v1, 2026-12-24 · reviewed 2026-12-30. [Project](https://worldengine.ai/wedex/) · [Harness](https://github.com/worldEngineDev/WEDex-Harness)
+
+Boqian Li, Changhao Song et al. (WorldEngine AI). Seven models use three camera views and state text to call localization, arm and hand tools on a real bimanual robot. The main evaluation covers 4,305 trials across 33 tasks at high reasoning effort. With the full harness, GPT-6.3 Astra solved 22 tasks at least once and five in all ten attempts.
+
+### SkydivetoLab
+
+[SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://arxiv.org/html/2612.40507v1) · v1, 2026-12-24 · reviewed 2026-12-30. [Project](https://haochengwang23.github.io/SkydivetoLab/) · [Code and data](https://github.com/SII-ESILab/SkydivetoLab)
+
+Haocheng Wang, Sha Zhang et al. (Shanghai Innovation Institute, CUHK and Fudan University). This simulator traces screen actions to lab robot motions and measurements, separating missed clicks from execution errors. Ten screen agents ran 200 trials across four robot and four software tasks. In 18 paired tube transfers, activating the named button raised successes from 10 to 17 compared with clicking the predicted location.
 
 ### Body-of-Thought
 

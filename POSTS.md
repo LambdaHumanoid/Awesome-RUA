@@ -2,7 +2,21 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-28**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-30**.
+
+## Latest verified additions — 2026-12-30
+
+Window: **2026-12-28 08:00 ≤ X publication < 2026-12-30 08:00 (Asia/Shanghai)**. We read the HUD thread and four full Robotics Papers posts sharing December 24 preprints directly on X. Keyword search missed known posts. Coverage relies on selected timelines. Ties follow relevance and recency.
+
+| Published | Post | Team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-29 01:28 | [HUD self-portrait / @rua_hud](https://x.com/rua_hud/status/2137601618262523979) | HUD rua | [Research notes](PAPERS.md#hud-rua-direct-control-interface). The simulated painter controls gaze, palm position and 21 hand joints. [Feedback](https://x.com/rua_hud/status/2137601631126786401) includes two views, arm state, contact and brush color. [Assisted runs](https://x.com/rua_hud/status/2137601634569994589) fix the brush and allow tip control with supplied coordinates. These are qualitative examples. [Team](https://rua.hud.ai/) · [Shared harness](https://github.com/hud-evals/rua) | 159 / 18 / ≈10k |
+| 2026-12-29 21:10 | [STARS* / @OWW](https://x.com/OWW/status/2137898967694201127) | Chang Liu, Sibo Tian, Jiuzhou Lei, Xiao Liang and Minghui Zheng (Texas A&M University) | [Research notes](PAPERS.md#stars). Astra uses RGB and robot state to align a real gripper before a scripted skill removes a motherboard component. | 2 / 0 / 83 |
+| 2026-12-30 04:44 | [LoopRUA / @OWW](https://x.com/OWW/status/2138013270564803005) | Jiaming Wang (Dexmate and National University of Singapore) | [Research notes](PAPERS.md#looprua). A coding agent revises a program that coordinates two simulated mobile manipulators dressing a seated manikin. | 0 / 0 / 58 |
+| 2026-12-30 03:49 | [WEDex / @OWW](https://x.com/OWW/status/2137999466602889269) | Boqian Li, Changhao Song et al. (WorldEngine AI) | [Research notes](PAPERS.md#wedex). Seven models use three camera views and state text to call localization, arm and hand tools on a real bimanual robot. | 0 / 0 / 29 |
+| 2026-12-30 00:29 | [SkydivetoLab / @OWW](https://x.com/OWW/status/2137949140134879601) | Haocheng Wang, Sha Zhang et al. (Shanghai Innovation Institute, CUHK and Fudan University) | [Research notes](PAPERS.md#skydivetolab). This simulator traces screen actions to lab robot motions and measurements, separating missed clicks from execution errors. | 0 / 0 / 58 |
+
+[Snapshot](ATTENTION.md#x-snapshot--2026-12-30).
 
 ## Latest verified additions — 2026-12-28
 

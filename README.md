@@ -32,6 +32,10 @@ In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-
 
 Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
 
+- **[LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549)** (2026-12-24). A coding agent revises a program that coordinates two simulated mobile manipulators dressing a seated manikin.
+
+- **[STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/abs/2612.40330)** (2026-12-24). Astra uses RGB and robot state to align a real gripper before a scripted skill removes a motherboard component. [Project](https://stars-disassembly.github.io/) · [Code](https://github.com/STARS-Disassembly/STARS)
+
 - **[StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232)** (2026-12-22). The controller tracks which requests the moving arm can still complete while the model is answering and steers to keep them reachable. [Code](https://github.com/mikamikasuki/StreamingRUA)
 
 - **[A Recursive Self-Improving Harness for Training-Free Generalist Navigation](https://arxiv.org/abs/2612.34244)** (2026-12-21). A frozen VLM chooses navigation tools using spatial evidence, current progress and past tool outcomes.
@@ -181,6 +185,10 @@ Reward-driven updates to the agent from robot interaction.
 
 Task suites and controlled evaluation resources. JustRUA and Astranomy, listed above, also provide controlled studies.
 
+- **[WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?](https://arxiv.org/abs/2612.40532)** (2026-12-24). Seven models use three camera views and state text to call localization, arm and hand tools on a real bimanual robot. [Project](https://worldengine.ai/wedex/) · [Harness](https://github.com/worldEngineDev/WEDex-Harness)
+
+- **[SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://arxiv.org/abs/2612.40507)** (2026-12-24). This simulator traces screen actions to lab robot motions and measurements, separating missed clicks from execution errors. [Project](https://haochengwang23.github.io/SkydivetoLab/) · [Code and data](https://github.com/SII-ESILab/SkydivetoLab)
+
 - **[Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604)** (2026-12-22). BoTBench varies the tools and controller abstractions available to coding agents across 20 simulated humanoid task domains. [Project](https://jaraxxus-me.github.io/BoTBench/)
 
 - **[ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://arxiv.org/abs/2612.28817)** (2026-12-17). Paired prompts test how abstract goals affect execution on 48 simulated tasks with matched initial states. [Project](https://www.cardinal-agi.com/benchmark/arc-agi-3d)
@@ -321,6 +329,6 @@ See [POSTS.md](POSTS.md) for author announcements and substantive discussion on 
 
 Open a [resource suggestion](https://github.com/LambdaHumanoid/Awesome-RUA/issues/new/choose) or a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and entry formats.
 
-Latest additions reviewed **2026-12-05**. Earlier entries retain their source-specific review dates in the research notes. Dates refer to first arXiv submission when available. Project reports are labeled explicitly. Results and resource availability belong to their original protocols and source versions; see [research notes](PAPERS.md) for details.
+Latest additions reviewed **2026-12-30**. Earlier entries retain their source-specific review dates in the research notes. Dates refer to first arXiv submission when available. Project reports are labeled explicitly. Results and resource availability belong to their original protocols and source versions; see [research notes](PAPERS.md) for details.
 
 Maintained by [LambdaHumanoid](https://github.com/LambdaHumanoid). List layout inspired by [awesome-humanoid-robot-learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning) and [Awesome-UMI](https://github.com/LambdaHumanoid/Awesome-UMI). Linked work belongs to its respective authors.

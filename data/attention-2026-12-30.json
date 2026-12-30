@@ -1,0 +1,67 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-28T08:00:00+08:00",
+    "end_exclusive": "2026-12-30T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2026-12-30T08:01:06+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "HUD self-portrait",
+      "author": "rua",
+      "url": "https://x.com/rua_hud/status/2137601618262523979",
+      "published_at": "2026-12-29T01:28+08:00",
+      "likes": 159,
+      "reposts": 18,
+      "views": null,
+      "source_type": "Team demonstration",
+      "read_scope": "main post and six team follow-ups",
+      "views_display": "1万"
+    },
+    {
+      "work": "STARS*",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2137898967694201127",
+      "published_at": "2026-12-29T21:10+08:00",
+      "likes": 2,
+      "reposts": 0,
+      "views": 83,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "LoopRUA",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2138013270564803005",
+      "published_at": "2026-12-30T04:44+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 58,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "WEDex",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2137999466602889269",
+      "published_at": "2026-12-30T03:49+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 29,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "SkydivetoLab",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2137949140134879601",
+      "published_at": "2026-12-30T00:29+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 58,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    }
+  ]
+}

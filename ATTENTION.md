@@ -4,6 +4,18 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-30
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-30) · [Cumulative X readings](data/attention-2026-12-30.json) compiled at 08:01 Asia/Shanghai. X rounded the HUD view count to 1万. The exact count is unknown.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [HUD self-portrait / @rua_hud](https://x.com/rua_hud/status/2137601618262523979) | Team demonstration | 159 | 18 | ≈10k |
+| [STARS* / @OWW](https://x.com/OWW/status/2137898967694201127) | Third-party paper share | 2 | 0 | 83 |
+| [LoopRUA / @OWW](https://x.com/OWW/status/2138013270564803005) | Third-party paper share | 0 | 0 | 58 |
+| [WEDex / @OWW](https://x.com/OWW/status/2137999466602889269) | Third-party paper share | 0 | 0 | 29 |
+| [SkydivetoLab / @OWW](https://x.com/OWW/status/2137949140134879601) | Third-party paper share | 0 | 0 | 58 |
+
 ## X snapshot — 2026-12-28
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-28) · [Cumulative X readings](data/attention-2026-12-28.json) compiled at 08:04 Asia/Shanghai.
