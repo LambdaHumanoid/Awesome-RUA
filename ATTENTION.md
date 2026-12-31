@@ -4,6 +4,21 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2026-12-31
+
+[Window and coverage](POSTS.md#latest-verified-additions--2026-12-31) · [Cumulative X readings](data/attention-2026-12-31.json) compiled at 08:00 Asia/Shanghai.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [SPARTA / @xiuyu_l](https://x.com/xiuyu_l/status/2138412880374665321) | Author announcement | 84 | 25 | 22514 |
+| [Galbot-RUA / @GalbotRobotics](https://x.com/GalbotRobotics/status/2138207882449654007) | Team announcement | 18 | 2 | 1796 |
+| [RUA-Forget / @OWW](https://x.com/OWW/status/2138285055482986718) | Third-party paper share | 4 | 0 | 88 |
+| [RoboAReaL / @andau_l43816](https://x.com/andau_l43816/status/2138226398661882220) | Developer announcement | 1 | 0 | 41 |
+| [RUA-R1 / @OWW](https://x.com/OWW/status/2138337970377633798) | Third-party paper share | 0 | 0 | 55 |
+| [Uni-MemRSI / @OWW](https://x.com/OWW/status/2138408532437287255) | Third-party paper share | 0 | 0 | 40 |
+| [ProDigi / @OWW](https://x.com/OWW/status/2138331976511758419) | Third-party paper share | 0 | 0 | 68 |
+| [GroundedRUA / @OWW](https://x.com/OWW/status/2138325430323052575) | Third-party paper share | 0 | 0 | 45 |
+
 ## X snapshot — 2026-12-30
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-30) · [Cumulative X readings](data/attention-2026-12-30.json) compiled at 08:01 Asia/Shanghai. X rounded the HUD view count to 1万. The exact count is unknown.

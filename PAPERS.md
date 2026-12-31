@@ -2,9 +2,33 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-30.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2026-12-31.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
+
+### Uni-MemRSI
+
+[Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents](https://arxiv.org/html/2612.41662v1) · v1, 2026-12-25 · reviewed 2026-12-31. [Project](https://upstream001.github.io/Uni-MemRSI-page/)
+
+Zefan Feng, Yaoyu Yang et al. (Unix AI, HIT, Zhejiang University and Southeast University). A frozen Astra planner retains successful Python workflows separately from failure diagnoses and recomputes tool parameters for each scene. Multiview geometry binds arguments to current observations. On RoboDojo simulation, the base system reached 93.15% success averaged equally over four capabilities. Memory is reused across episodes of the same task.
+
+### ProDigi
+
+[ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/html/2612.41434v1) · v1, 2026-12-24 · reviewed 2026-12-31.
+
+Sooyoung Kim, Nicolas Dickenmann, Sai Haneesh Allu et al. (Proception AI). ProDigi writes and tests control code before planning one second of motion at a time for 57 joints from images and joint feedback. The default agent uses GPT-6.3 Astra with three cameras and a movable waist. The authors report 110 of 120 simulated RoboLab-Dex tasks before scoring corrections and 12 of 15 zero-shot hardware trials across five tasks on Proception 1.
+
+### GroundedRUA
+
+[GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents](https://arxiv.org/html/2612.41331v1) · v1, 2026-12-24 · reviewed 2026-12-31.
+
+Yuanshuai Li, Yuping Yan et al. (Westlake University). A frozen GPT-6.2-Sol uses local reachability and deviation checks to diagnose stalled motions and preserve earlier progress. The checks use onboard observations and robot state without privileged simulator state or additional policy training. The authors report 70.7% success across 300 BEHAVIOR-1K simulation episodes covering 100 tasks.
+
+### RUA-Forget
+
+[When Should Robot-Use Agents Forget?](https://arxiv.org/html/2612.41181v1) · v1, 2026-12-24 · reviewed 2026-12-31.
+
+Yi Zhang, Linseng Zhang, Xiqiao Xiong et al. (HIT Shenzhen and USTC). Anchor Preemption stops motion and clears stale dialogue when visual evidence indicates a lost grasp. The LIBERO simulation audit contrasts matched intact and slipped grasps. Unconditional resets can hurt intact grasps. On scheduled slips the authors report 12.1% success at baseline and 64.3% with preemption, without retraining the policy.
 
 ### LoopRUA
 
@@ -378,6 +402,12 @@ Uses uni-robot-agent in LIBERO, retaining 793 successful teacher episodes and 20
 
 ## Reinforcement Learning
 
+### RUA-R1
+
+[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/html/2612.41437v2) · v2, 2026-12-28 · reviewed 2026-12-31. [Project](https://rua-r1.github.io/) · [Code](https://github.com/RLinf/RLinf/tree/reproduce/rua-r1) · [Model](https://huggingface.co/RLinf/RUA-R1)
+
+Zhexuan Xu, Yuchen Yan et al. (Tsinghua University, Striding AI and Infinigence-AI). RUA-R1 trains Qwen3.8-27B with online RL across seven simulators without demonstrations. DAGPO handles asynchronous rollouts. The agent uses RGB-D perception tools and multi-step action chunks. The authors report a 57.3 average across nine simulation benchmarks and 41 successes in 50 zero-shot physical trials across four platforms, versus 40 for GPT-6 Astra.
+
 ### Native-RUA
 
 [Native-RUA: Learning to Use Robots Beyond Action Policies](https://arxiv.org/html/2612.28879v1) · v1, 2026-12-17 · reviewed 2026-12-24. [Code](https://github.com/WZDTHU/NativeRUA) · [RoboDojo weights](https://huggingface.co/Good-Fellow/NativeRUA-9B-RoboDojo)
@@ -723,6 +753,12 @@ Feixiang Ruan et al. Parallel coding agents explore task programs, and another a
 | 2022 | [SayCan: Do As I Can, Not As I Say](https://arxiv.org/abs/2204.01691) | **Skill planning.** Grounds language-level skill selection in learned affordances. | [C: 4,155](https://openalex.org/W4224912544) · [HF: 1](https://huggingface.co/papers/2204.01691) |
 
 ## Resources
+
+### RoboAReaL
+
+[RoboAReaL](https://github.com/shutongliu-dev/RoboAReaL) · software reviewed 2026-12-31.
+
+Shutong Liu (personal project). RoboAReaL lets agents branch simulated rollouts at tool boundaries by saving simulator, controller and agent state. The shared prefix is masked from the loss. In two LIBERO bowl-transfer runs with Qwen3.5-4B and 36 LoRA updates, held-out successes changed from 32 to 42 and 41 to 42 out of 68. Large-scale training remains unverified.
 
 ### Hebbian RUA
 

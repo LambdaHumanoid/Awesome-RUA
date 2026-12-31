@@ -2,7 +2,24 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-30**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-31**.
+
+## Latest verified additions — 2026-12-31
+
+Window: **2026-12-29 08:00 ≤ X publication < 2026-12-31 08:00 (Asia/Shanghai)**. We read all eight main posts directly on X, plus two SPARTA follow-ups. Robotics Papers shared five December 24–25 preprints. Search and selected timelines provide partial coverage. Ties follow relevance and recency.
+
+| Published | Post | Team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2026-12-31 07:12 | [SPARTA / @xiuyu_l](https://x.com/xiuyu_l/status/2138412880374665321) | Xiuyu Li (affiliation unverified) | Li reports code control, simulation RL from Qwen4-35B-A3B without demonstrations or distillation, and zero-shot hardware transfer. The linked report was unavailable for review. API access and weights were announced as future releases. | 84 / 25 / 22514 |
+| 2026-12-30 17:37 | [Galbot-RUA / @GalbotRobotics](https://x.com/GalbotRobotics/status/2138207882449654007) | Galbot | The [RoboDojo Agent leaderboard](https://robodojo-benchmark.com/leaderboard#agent) added this GPT-6.3 Astra entry on Dec 27. It ranked first at review with 96.73 score and 95.65% success across four equally weighted simulation dimensions excluding Open. Galbot reports three RGB feeds and proprioception. | 18 / 2 / 1796 |
+| 2026-12-30 22:44 | [RUA-Forget / @OWW](https://x.com/OWW/status/2138285055482986718) | Yi Zhang, Linseng Zhang, Xiqiao Xiong et al. (HIT Shenzhen and USTC) | [Research notes](PAPERS.md#rua-forget). Anchor Preemption stops motion and clears stale dialogue when visual evidence indicates a lost grasp. | 4 / 0 / 88 |
+| 2026-12-30 18:51 | [RoboAReaL / @andau_l43816](https://x.com/andau_l43816/status/2138226398661882220) | Shutong Liu (personal project) | [Research notes](PAPERS.md#roboareal). RoboAReaL lets agents branch simulated rollouts at tool boundaries by saving simulator, controller and agent state. | 1 / 0 / 41 |
+| 2026-12-31 02:14 | [RUA-R1 / @OWW](https://x.com/OWW/status/2138337970377633798) | Zhexuan Xu, Yuchen Yan et al. (Tsinghua University, Striding AI and Infinigence-AI) | [Research notes](PAPERS.md#rua-r1). RUA-R1 trains Qwen3.8-27B with online RL across seven simulators without demonstrations. | 0 / 0 / 55 |
+| 2026-12-31 06:54 | [Uni-MemRSI / @OWW](https://x.com/OWW/status/2138408532437287255) | Zefan Feng, Yaoyu Yang et al. (Unix AI, HIT, Zhejiang University and Southeast University) | [Research notes](PAPERS.md#uni-memrsi). A frozen Astra planner retains successful Python workflows separately from failure diagnoses and recomputes tool parameters for each scene. | 0 / 0 / 40 |
+| 2026-12-31 01:50 | [ProDigi / @OWW](https://x.com/OWW/status/2138331976511758419) | Sooyoung Kim, Nicolas Dickenmann, Sai Haneesh Allu et al. (Proception AI) | [Research notes](PAPERS.md#prodigi). ProDigi writes and tests control code before planning one second of motion at a time for 57 joints from images and joint feedback. | 0 / 0 / 68 |
+| 2026-12-31 01:24 | [GroundedRUA / @OWW](https://x.com/OWW/status/2138325430323052575) | Yuanshuai Li, Yuping Yan et al. (Westlake University) | [Research notes](PAPERS.md#groundedrua). A frozen GPT-6.2-Sol uses local reachability and deviation checks to diagnose stalled motions and preserve earlier progress. | 0 / 0 / 45 |
+
+[Snapshot](ATTENTION.md#x-snapshot--2026-12-31).
 
 ## Latest verified additions — 2026-12-30
 

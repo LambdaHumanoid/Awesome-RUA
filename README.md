@@ -32,6 +32,14 @@ In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-
 
 Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
 
+- **[Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents](https://arxiv.org/abs/2612.41662)** (2026-12-25). A frozen Astra planner retains successful Python workflows separately from failure diagnoses and recomputes tool parameters for each scene. [Project](https://upstream001.github.io/Uni-MemRSI-page/)
+
+- **[ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/abs/2612.41434)** (2026-12-24). ProDigi writes and tests control code before planning one second of motion at a time for 57 joints from images and joint feedback.
+
+- **[GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents](https://arxiv.org/abs/2612.41331)** (2026-12-24). A frozen GPT-6.2-Sol uses local reachability and deviation checks to diagnose stalled motions and preserve earlier progress.
+
+- **[When Should Robot-Use Agents Forget?](https://arxiv.org/abs/2612.41181)** (2026-12-24). Anchor Preemption stops motion and clears stale dialogue when visual evidence indicates a lost grasp.
+
 - **[LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549)** (2026-12-24). A coding agent revises a program that coordinates two simulated mobile manipulators dressing a seated manikin.
 
 - **[STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/abs/2612.40330)** (2026-12-24). Astra uses RGB and robot state to align a real gripper before a scripted skill removes a motherboard component. [Project](https://stars-disassembly.github.io/) · [Code](https://github.com/STARS-Disassembly/STARS)
@@ -152,6 +160,8 @@ Learning from teacher trajectories, reasoning supervision, and demonstrations.
 ## Reinforcement Learning
 
 Reward-driven updates to the agent from robot interaction.
+
+- **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437)** (2026-12-24). RUA-R1 trains Qwen3.8-27B with online RL across seven simulators without demonstrations. [Project](https://rua-r1.github.io/) · [Code](https://github.com/RLinf/RLinf/tree/reproduce/rua-r1) · [Model](https://huggingface.co/RLinf/RUA-R1)
 
 - **[Native-RUA: Learning to Use Robots Beyond Action Policies](https://arxiv.org/abs/2612.28879)** (2026-12-17). Qwen3.5-9B writes Python subgoals and receives structured feedback after completion or motion anomalies. [Code](https://github.com/WZDTHU/NativeRUA) · [RoboDojo weights](https://huggingface.co/Good-Fellow/NativeRUA-9B-RoboDojo)
 
@@ -282,6 +292,8 @@ Language planning, executable robot control, reusable skills, and robot-dev agen
 
 ### Implementations & harnesses
 
+- **[RoboAReaL](https://github.com/shutongliu-dev/RoboAReaL)** (Software). RoboAReaL lets agents branch simulated rollouts at tool boundaries by saving simulator, controller and agent state.
+
 - **[Hebbian RUA](https://github.com/Hebbian-Robotics/rua)** (Software · public beta 2026-11-16). Typed robot jobs, runtime execution and observation feedback connect frontier agents to SO-101 arms; includes simulation support and SDKs. [Launch report](https://hebbianrobotics.com/blog/introducing-hebbian-rua/)
 
 - **[HUD rua — direct robot control](https://github.com/hud-evals/rua)** (Software). A shared `move` tool expresses timed body-part targets and returns execution observations, with replayable simulation traces. [Report](https://rua.hud.ai/blog/direct-control) · [Docs](https://docs.rua.hud.ai/guides/direct-control)
@@ -329,6 +341,6 @@ See [POSTS.md](POSTS.md) for author announcements and substantive discussion on 
 
 Open a [resource suggestion](https://github.com/LambdaHumanoid/Awesome-RUA/issues/new/choose) or a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and entry formats.
 
-Latest additions reviewed **2026-12-30**. Earlier entries retain their source-specific review dates in the research notes. Dates refer to first arXiv submission when available. Project reports are labeled explicitly. Results and resource availability belong to their original protocols and source versions; see [research notes](PAPERS.md) for details.
+Latest additions reviewed **2026-12-31**. Earlier entries retain their source-specific review dates in the research notes. Dates refer to first arXiv submission when available. Project reports are labeled explicitly. Results and resource availability belong to their original protocols and source versions; see [research notes](PAPERS.md) for details.
 
 Maintained by [LambdaHumanoid](https://github.com/LambdaHumanoid). List layout inspired by [awesome-humanoid-robot-learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning) and [Awesome-UMI](https://github.com/LambdaHumanoid/Awesome-UMI). Linked work belongs to its respective authors.
