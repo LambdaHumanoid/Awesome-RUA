@@ -4,6 +4,21 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2027-01-01
+
+[Window and coverage](POSTS.md#latest-verified-additions--2027-01-01) · [Cumulative X readings](data/attention-2027-01-01.json) compiled at 12:26 Asia/Shanghai, after the publication cutoff.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [The Robot Explosion / @PantheonInc](https://x.com/PantheonInc/status/2138696691096203375) | Team report | 1715 | 276 | 188185 |
+| [Robota-PD / @itarutomy](https://x.com/itarutomy/status/2138434964421042364) | Third-party discussion | 117 | 8 | 4823 |
+| [RUHL / @xingwuzhang1](https://x.com/xingwuzhang1/status/2138481905595236649) | Author announcement | 40 | 6 | 2778 |
+| [SKIM / @ChaoYuTHU](https://x.com/ChaoYuTHU/status/2138541884196684010) | Author announcement | 14 | 1 | 875 |
+| [PodeRUA / @xiaoanlab](https://x.com/xiaoanlab/status/2138083899683344542) | Third-party discussion | 10 | 0 | 441 |
+| [LazyRUA / @OWW](https://x.com/OWW/status/2138752505991340368) | Third-party paper share | 1 | 0 | 90 |
+| [Instant-RUA / @itarutomy](https://x.com/itarutomy/status/2138772202753331649) | Third-party discussion | 0 | 0 | 166 |
+| [Dive2Sky / @OWW](https://x.com/OWW/status/2138762819969404988) | Third-party paper share | 0 | 0 | 43 |
+
 ## X snapshot — 2026-12-31
 
 [Window and coverage](POSTS.md#latest-verified-additions--2026-12-31) · [Cumulative X readings](data/attention-2026-12-31.json) compiled at 08:00 Asia/Shanghai.

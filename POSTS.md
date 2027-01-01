@@ -2,7 +2,24 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2026-12-31**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2027-01-01**.
+
+## Latest verified additions — 2027-01-01
+
+Window: **2026-12-30 08:00 ≤ X publication < 2027-01-01 08:00 (Asia/Shanghai)**. Direct X search and selected timelines provide partial coverage. Six posts discuss December 23–29 preprints. We read excerpts for SKIM and X translations for both Tomita posts, checking methods against the papers. The snapshot records reading scope per post.
+
+| Published | Post | Team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2027-01-01 02:00 | [The Robot Explosion / @PantheonInc](https://x.com/PantheonInc/status/2138696691096203375) | Jannik Schilling and XK Lu (Pantheon) | [Report](https://pantheon.inc/the-robot-explosion) comparing coding agents and robot policies on real hardware. The 92.5% figure measures binary completion on RoboDojo-RC Tier 1. Multi-hour autonomy in 2027 is a forecast. | 1715 / 276 / 188185 |
+| 2026-12-31 08:40 | [Robota-PD / @itarutomy](https://x.com/itarutomy/status/2138434964421042364) | Peiran Wu, Yunze Liu et al. (NVIDIA) | [Research notes](PAPERS.md#robota-pd). A frozen teacher with extra reasoning or simulator information guides online RL for a robot-use student. | 117 / 8 / 4823 |
+| 2026-12-31 11:46 | [RUHL / @xingwuzhang1](https://x.com/xingwuzhang1/status/2138481905595236649) | Xingwu Zhang (affiliation unverified) | Adjacent robot development. An offline coding agent writes and tests a Python vision and control stack for dual-arm RoboDojo simulation. No neural model runs during execution. [Repository](https://github.com/xwzhang221/RUHL) | 40 / 6 / 2778 |
+| 2026-12-31 15:44 | [SKIM / @ChaoYuTHU](https://x.com/ChaoYuTHU/status/2138541884196684010) | Jiaji Rao, Shengbang Liu, Chao Yu et al. (Tsinghua University, AGIBOT and collaborators) | [Research notes](PAPERS.md#skim). SKIM selects images, plans, feedback and memories separately for a frozen manipulation agent. | 14 / 1 / 875 |
+| 2026-12-30 09:25 | [PodeRUA / @xiaoanlab](https://x.com/xiaoanlab/status/2138083899683344542) | Chongyu Fan, Gaowen Liu, Ramana Rao Kompella and Sijia Liu (Michigan State University, Cisco and IBM Research) | [Research notes](PAPERS.md#poderua). A 2B model writes Python that combines visual pointing with 3D offsets and motion tools. | 10 / 0 / 441 |
+| 2027-01-01 05:41 | [LazyRUA / @OWW](https://x.com/OWW/status/2138752505991340368) | Waikit Xiu, Zhiwei Chen et al. (HKUST Guangzhou, HKU and collaborators) | [Research notes](PAPERS.md#lazyrua). A controller trained on paired execution outcomes updates a frozen planner’s representation between calls. | 1 / 0 / 90 |
+| 2027-01-01 07:00 | [Instant-RUA / @itarutomy](https://x.com/itarutomy/status/2138772202753331649) | Kangjie Chen, Xiangyu Li et al. (XPENG, UCAS, Tsinghua, CUHK and Peking University) | [Research notes](PAPERS.md#instant-rua). Instant-RUA reuses skills and programs and returns to planning when local repair fails. | 0 / 0 / 166 |
+| 2027-01-01 06:22 | [Dive2Sky / @OWW](https://x.com/OWW/status/2138762819969404988) | Rui Jin, Haoran Zhao et al. (Nanyang Technological University) | [Research notes](PAPERS.md#dive2sky). An agent requests a skill at an image pixel while an aerial controller tracks the target, checks rotor clearance and verifies the outcome. | 0 / 0 / 43 |
+
+[Snapshot](ATTENTION.md#x-snapshot--2027-01-01).
 
 ## Latest verified additions — 2026-12-31
 

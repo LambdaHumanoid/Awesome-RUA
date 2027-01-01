@@ -32,6 +32,10 @@ In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-
 
 Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
 
+- **[Instant-RUA: Less Reasoning through Skill and Program Reuse](https://arxiv.org/abs/2612.46283)** (2026-12-29). Instant-RUA reuses skills and programs and returns to planning when local repair fails. [Project](https://chenkangjie1123.github.io/Instant-RUA/) · [Code](https://github.com/chenkangjie1123/Instant-RUA)
+
+- **[Dive2Sky: Onboard Closure for Agent-Operated Aerial Manipulation](https://arxiv.org/abs/2612.42826)** (2026-12-26). An agent requests a skill at an image pixel while an aerial controller tracks the target, checks rotor clearance and verifies the outcome.
+
 - **[Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents](https://arxiv.org/abs/2612.41662)** (2026-12-25). A frozen Astra planner retains successful Python workflows separately from failure diagnoses and recomputes tool parameters for each scene. [Project](https://upstream001.github.io/Uni-MemRSI-page/)
 
 - **[ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/abs/2612.41434)** (2026-12-24). ProDigi writes and tests control code before planning one second of motion at a time for 57 joints from images and joint feedback.
@@ -43,6 +47,8 @@ Frozen-agent methods, including harness design and experience stored in context 
 - **[LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549)** (2026-12-24). A coding agent revises a program that coordinates two simulated mobile manipulators dressing a seated manikin.
 
 - **[STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/abs/2612.40330)** (2026-12-24). Astra uses RGB and robot state to align a real gripper before a scripted skill removes a motherboard component. [Project](https://stars-disassembly.github.io/) · [Code](https://github.com/STARS-Disassembly/STARS)
+
+- **[Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](https://arxiv.org/abs/2612.39037)** (2026-12-23). SKIM selects images, plans, feedback and memories separately for a frozen manipulation agent. [Code](https://github.com/RLinf/RPent/tree/dev/rpent-skim)
 
 - **[StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232)** (2026-12-22). The controller tracks which requests the moving arm can still complete while the model is answering and steers to keep them reachable. [Code](https://github.com/mikamikasuki/StreamingRUA)
 
@@ -139,6 +145,10 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 Learning from teacher trajectories, reasoning supervision, and demonstrations.
 
+- **[PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377)** (2026-12-28). A 2B model writes Python that combines visual pointing with 3D offsets and motion tools. [Project](https://chongyu-fan.netlify.app/posts/poderua/)
+
+- **[LazyRUA: Why Plan Again When You Can Act?](https://arxiv.org/abs/2612.42814)** (2026-12-26). A controller trained on paired execution outcomes updates a frozen planner’s representation between calls.
+
 - **[NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation](https://arxiv.org/abs/2612.37792)** (2026-12-22). One multimodal model decomposes goals, predicts actions, interprets space and checks whether to stop.
 
 - **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)** (2026-12-11). Simulation-only SFT teaches Qwen3.8-27B to ground targets, move in 3D and correct errors through a compact robot interface. Simulation and real hardware. [Project](https://lento-1.github.io/) · [Code](https://github.com/RLinf/RPent/tree/dev/rpent-lento) · [Weights](https://huggingface.co/RLinf/Lento-1.0)
@@ -160,6 +170,8 @@ Learning from teacher trajectories, reasoning supervision, and demonstrations.
 ## Reinforcement Learning
 
 Reward-driven updates to the agent from robot interaction.
+
+- **[Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](https://arxiv.org/abs/2612.46308)** (2026-12-29). A frozen teacher with extra reasoning or simulator information guides online RL for a robot-use student. [Project](https://robota-ai.github.io/robota-pd/)
 
 - **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437)** (2026-12-24). RUA-R1 trains Qwen3.8-27B with online RL across seven simulators without demonstrations. [Project](https://rua-r1.github.io/) · [Code](https://github.com/RLinf/RLinf/tree/reproduce/rua-r1) · [Model](https://huggingface.co/RLinf/RUA-R1)
 
@@ -341,6 +353,6 @@ See [POSTS.md](POSTS.md) for author announcements and substantive discussion on 
 
 Open a [resource suggestion](https://github.com/LambdaHumanoid/Awesome-RUA/issues/new/choose) or a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and entry formats.
 
-Latest additions reviewed **2026-12-31**. Earlier entries retain their source-specific review dates in the research notes. Dates refer to first arXiv submission when available. Project reports are labeled explicitly. Results and resource availability belong to their original protocols and source versions; see [research notes](PAPERS.md) for details.
+Latest additions reviewed **2027-01-01**. Earlier entries retain their source-specific review dates in the research notes. Dates refer to first arXiv submission when available. Project reports are labeled explicitly. Results and resource availability belong to their original protocols and source versions; see [research notes](PAPERS.md) for details.
 
 Maintained by [LambdaHumanoid](https://github.com/LambdaHumanoid). List layout inspired by [awesome-humanoid-robot-learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning) and [Awesome-UMI](https://github.com/LambdaHumanoid/Awesome-UMI). Linked work belongs to its respective authors.

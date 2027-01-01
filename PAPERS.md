@@ -2,9 +2,21 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2026-12-31.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2027-01-01.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
+
+### Instant-RUA
+
+[Instant-RUA: Less Reasoning through Skill and Program Reuse](https://arxiv.org/html/2612.46283v1) · v1, 2026-12-29 · reviewed 2027-01-01. [Project](https://chenkangjie1123.github.io/Instant-RUA/) · [Code](https://github.com/chenkangjie1123/Instant-RUA)
+
+Kangjie Chen, Xiangyu Li et al. (XPENG, UCAS, Tsinghua, CUHK and Peking University). Instant-RUA reuses skills and programs and returns to planning when local repair fails. With a fixed library across six simulation suites, success rose from 82.6% to 95.9% versus Fast-RUA*. The pooled 8.44× speedup covers shared successes only.
+
+### Dive2Sky
+
+[Dive2Sky: Onboard Closure for Agent-Operated Aerial Manipulation](https://arxiv.org/html/2612.42826v1) · v1, 2026-12-26 · reviewed 2027-01-01.
+
+Rui Jin, Haoran Zhao et al. (Nanyang Technological University). An agent requests a skill at an image pixel while an aerial controller tracks the target, checks rotor clearance and verifies the outcome. The vehicle maintains flight control between asynchronous decisions in the simulated setup. The authors report 39 of 40 AM-Bench episodes completed across four tasks with a 15-minute limit.
 
 ### Uni-MemRSI
 
@@ -41,6 +53,12 @@ Jiaming Wang (Dexmate and National University of Singapore). A coding agent revi
 [STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/html/2612.40330v1) · v1, 2026-12-24 · reviewed 2026-12-30. [Project](https://stars-disassembly.github.io/) · [Code](https://github.com/STARS-Disassembly/STARS)
 
 Chang Liu, Sibo Tian, Jiuzhou Lei, Xiao Liang and Minghui Zheng (Texas A&M University). Astra uses RGB and robot state to align a real gripper before a scripted skill removes a motherboard component. GPT-6.2 Astra keeps its weights fixed and revises notes and routines on one board using pose errors. Each component type has one human demonstration. With the library frozen, 64.6% of approaches on five unseen boards reached the required starting pose. This metric covers alignment only.
+
+### SKIM
+
+[Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](https://arxiv.org/html/2612.39037v2) · v2, 2026-12-30 · reviewed 2027-01-01. [Code](https://github.com/RLinf/RPent/tree/dev/rpent-skim)
+
+Jiaji Rao, Shengbang Liu, Chao Yu et al. (Tsinghua University, AGIBOT and collaborators). SKIM selects images, plans, feedback and memories separately for a frozen manipulation agent. The core selector needs no training. An optional RL policy adjusts thresholds. Across three real platforms the authors report average success rising from 58.3% to 71.7% with 73% fewer input tokens than full history.
 
 ### StreamingRUA
 
@@ -340,6 +358,18 @@ Yanzhe Chen et al. A compact semantic action space is mapped to robot actions by
 
 ## Distillation & Imitation
 
+### PodeRUA
+
+[PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/html/2612.45377v1) · v1, 2026-12-28 · reviewed 2027-01-01. [Project](https://chongyu-fan.netlify.app/posts/poderua/)
+
+Chongyu Fan, Gaowen Liu, Ramana Rao Kompella and Sijia Liu (Michigan State University, Cisco and IBM Research). A 2B model writes Python that combines visual pointing with 3D offsets and motion tools. Task-specific code converts offline simulation rollouts into multi-turn supervised examples. The authors report 90.2% on 82 LIBERO tasks and 84.4% across three physical Franka tasks.
+
+### LazyRUA
+
+[LazyRUA: Why Plan Again When You Can Act?](https://arxiv.org/html/2612.42814v1) · v1, 2026-12-26 · reviewed 2027-01-01.
+
+Waikit Xiu, Zhiwei Chen et al. (HKUST Guangzhou, HKU and collaborators). A controller trained on paired execution outcomes updates a frozen planner’s representation between calls. It checks local programs against fresh observations before requesting another plan. Across 400 paired LIBERO episodes it retained 355 of 359 baseline successes and cut planner calls by 26.3%.
+
 ### NavInOne
 
 [NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation](https://arxiv.org/html/2612.37792v1) · v1, 2026-12-22 · reviewed 2026-12-28.
@@ -401,6 +431,12 @@ Junxiao Xu, Rui Yan, and Ye Zhao. Qwen3.5-4B is trained on roughly 1,000 demonst
 Uses uni-robot-agent in LIBERO, retaining 793 successful teacher episodes and 20,236 decisions for three-epoch full fine-tuning. On 40 unseen initial layouts, the report gives 0/40 for the base model, 9/40 for the student, and 31/40 for the teacher. The student solves no Spatial or Long scenes in that test. Separate visual probes find improvement in pointing but not grasp-state recognition. Multimodal-understanding SFT and RL are proposed next steps, not completed results. **Evidence:** simulation project report, not a verified formal paper or real-robot result. Source: [report and replayable runs](https://www.ishannagpal.com/robot).
 
 ## Reinforcement Learning
+
+### Robota-PD
+
+[Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](https://arxiv.org/html/2612.46308v1) · v1, 2026-12-29 · reviewed 2027-01-01. [Project](https://robota-ai.github.io/robota-pd/)
+
+Peiran Wu, Yunze Liu et al. (NVIDIA). A frozen teacher with extra reasoning or simulator information guides online RL for a robot-use student. Under low reasoning effort, the Fast variant raises LIBERO success from 13.3% to 46.3% and zero-shot RoboDojo success from 17.7% to 29.3%. Both are simulation results.
 
 ### RUA-R1
 

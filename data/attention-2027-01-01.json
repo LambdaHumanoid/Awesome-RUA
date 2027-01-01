@@ -1,0 +1,99 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-30T08:00:00+08:00",
+    "end_exclusive": "2027-01-01T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2027-01-01T12:26:46+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "The Robot Explosion",
+      "author": "Pantheon",
+      "url": "https://x.com/PantheonInc/status/2138696691096203375",
+      "published_at": "2027-01-01T02:00+08:00",
+      "likes": 1715,
+      "reposts": 276,
+      "views": 188185,
+      "source_type": "Team report",
+      "read_scope": "full main post and thread excerpts"
+    },
+    {
+      "work": "Robota-PD",
+      "author": "Itaru Tomita",
+      "url": "https://x.com/itarutomy/status/2138434964421042364",
+      "published_at": "2026-12-31T08:40+08:00",
+      "likes": 117,
+      "reposts": 8,
+      "views": 4823,
+      "source_type": "Third-party discussion",
+      "read_scope": "excerpts of X English translation"
+    },
+    {
+      "work": "RUHL",
+      "author": "Xingwu Zhang",
+      "url": "https://x.com/xingwuzhang1/status/2138481905595236649",
+      "published_at": "2026-12-31T11:46+08:00",
+      "likes": 40,
+      "reposts": 6,
+      "views": 2778,
+      "source_type": "Author announcement",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "SKIM",
+      "author": "Chao Yu",
+      "url": "https://x.com/ChaoYuTHU/status/2138541884196684010",
+      "published_at": "2026-12-31T15:44+08:00",
+      "likes": 14,
+      "reposts": 1,
+      "views": 875,
+      "source_type": "Author announcement",
+      "read_scope": "main-post excerpts"
+    },
+    {
+      "work": "PodeRUA",
+      "author": "XiaoAnLab",
+      "url": "https://x.com/xiaoanlab/status/2138083899683344542",
+      "published_at": "2026-12-30T09:25+08:00",
+      "likes": 10,
+      "reposts": 0,
+      "views": 441,
+      "source_type": "Third-party discussion",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "LazyRUA",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2138752505991340368",
+      "published_at": "2027-01-01T05:41+08:00",
+      "likes": 1,
+      "reposts": 0,
+      "views": 90,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "Instant-RUA",
+      "author": "Itaru Tomita",
+      "url": "https://x.com/itarutomy/status/2138772202753331649",
+      "published_at": "2027-01-01T07:00+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 166,
+      "source_type": "Third-party discussion",
+      "read_scope": "excerpts of X English translation"
+    },
+    {
+      "work": "Dive2Sky",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2138762819969404988",
+      "published_at": "2027-01-01T06:22+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 43,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    }
+  ]
+}
