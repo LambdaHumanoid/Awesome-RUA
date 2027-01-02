@@ -32,7 +32,13 @@ In [Phillip Isola's framing](https://web.mit.edu/phillipi/www/writing/robot-use-
 
 Frozen-agent methods, including harness design and experience stored in context or external skills. Show-Harness also studies supervised adaptation.
 
+- **[Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935)** (2026-12-30). ReflexWAM handles routine manipulation while a slower VLM branch handles recovery and precision.
+
 - **[Instant-RUA: Less Reasoning through Skill and Program Reuse](https://arxiv.org/abs/2612.46283)** (2026-12-29). Instant-RUA reuses skills and programs and returns to planning when local repair fails. [Project](https://chenkangjie1123.github.io/Instant-RUA/) · [Code](https://github.com/chenkangjie1123/Instant-RUA)
+
+- **[SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control](https://arxiv.org/abs/2612.43622)** (2026-12-27). A coding agent uses physical trials and instrument feedback to revise precision manipulation and force-control skills. [Project](https://sage-physicalai.github.io/sage-phyrua/)
+
+- **[RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves](https://arxiv.org/abs/2612.43061)** (2026-12-26). An agent builds a simulator from initial images and rehearses perturbations to write checks and repairs for a fresh execution agent. [Project](https://rua-rsi.github.io/) · [Code](https://github.com/RUA-RSI/RUA-RSI)
 
 - **[Dive2Sky: Onboard Closure for Agent-Operated Aerial Manipulation](https://arxiv.org/abs/2612.42826)** (2026-12-26). An agent requests a skill at an image pixel while an aerial controller tracks the target, checks rotor clearance and verifies the outcome.
 
@@ -47,6 +53,8 @@ Frozen-agent methods, including harness design and experience stored in context 
 - **[LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549)** (2026-12-24). A coding agent revises a program that coordinates two simulated mobile manipulators dressing a seated manikin.
 
 - **[STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/abs/2612.40330)** (2026-12-24). Astra uses RGB and robot state to align a real gripper before a scripted skill removes a motherboard component. [Project](https://stars-disassembly.github.io/) · [Code](https://github.com/STARS-Disassembly/STARS)
+
+- **[WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306)** (2026-12-23). An off-the-shelf coding agent builds a world model online, moves the camera to resolve uncertainty and rehearses motions before execution. [Project](https://wuro-ai.github.io/WorldRUA/) · [Code](https://github.com/WURO-AI/WorldRUA)
 
 - **[Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](https://arxiv.org/abs/2612.39037)** (2026-12-23). SKIM selects images, plans, feedback and memories separately for a frozen manipulation agent. [Code](https://github.com/RLinf/RPent/tree/dev/rpent-skim)
 
@@ -145,6 +153,8 @@ Frozen-agent methods, including harness design and experience stored in context 
 
 Learning from teacher trajectories, reasoning supervision, and demonstrations.
 
+- **[RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula](https://arxiv.org/abs/2612.50057)** (2026-12-31). RoboLesson uses simulation failures to select both practice scenes and decisions needing corrective supervision.
+
 - **[PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377)** (2026-12-28). A 2B model writes Python that combines visual pointing with 3D offsets and motion tools. [Project](https://chongyu-fan.netlify.app/posts/poderua/)
 
 - **[LazyRUA: Why Plan Again When You Can Act?](https://arxiv.org/abs/2612.42814)** (2026-12-26). A controller trained on paired execution outcomes updates a frozen planner’s representation between calls.
@@ -206,6 +216,8 @@ Reward-driven updates to the agent from robot interaction.
 ## Benchmarks & Evaluation
 
 Task suites and controlled evaluation resources. JustRUA and Astranomy, listed above, also provide controlled studies.
+
+- **[N-Bodied First Exam](https://umd-huang-lab.github.io/n-bodied-first-exam-page/)** (Project announcement, 2027-01-02 Asia/Shanghai). The benchmark varies how many agents control a fixed team of simulated robots and how they communicate.
 
 - **[WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?](https://arxiv.org/abs/2612.40532)** (2026-12-24). Seven models use three camera views and state text to call localization, arm and hand tools on a real bimanual robot. [Project](https://worldengine.ai/wedex/) · [Harness](https://github.com/worldEngineDev/WEDex-Harness)
 
@@ -353,6 +365,6 @@ See [POSTS.md](POSTS.md) for author announcements and substantive discussion on 
 
 Open a [resource suggestion](https://github.com/LambdaHumanoid/Awesome-RUA/issues/new/choose) or a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and entry formats.
 
-Latest additions reviewed **2027-01-01**. Earlier entries retain their source-specific review dates in the research notes. Dates refer to first arXiv submission when available. Project reports are labeled explicitly. Results and resource availability belong to their original protocols and source versions; see [research notes](PAPERS.md) for details.
+Latest additions reviewed **2027-01-02**. Earlier entries retain their source-specific review dates in the research notes. Dates refer to first arXiv submission when available. Project reports are labeled explicitly. Results and resource availability belong to their original protocols and source versions; see [research notes](PAPERS.md) for details.
 
 Maintained by [LambdaHumanoid](https://github.com/LambdaHumanoid). List layout inspired by [awesome-humanoid-robot-learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning) and [Awesome-UMI](https://github.com/LambdaHumanoid/Awesome-UMI). Linked work belongs to its respective authors.

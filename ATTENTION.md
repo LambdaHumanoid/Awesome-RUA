@@ -4,6 +4,19 @@
 
 Citation and community-attention sources, with dated snapshots.
 
+## X snapshot — 2027-01-02
+
+[Window and coverage](POSTS.md#latest-verified-additions--2027-01-02) · [Cumulative X readings](data/attention-2027-01-02.json) compiled at 08:02 Asia/Shanghai.
+
+| Selected post | Source type | Likes | Reposts | Views |
+| --- | --- | ---: | ---: | ---: |
+| [N-Bodied First Exam / @furongh](https://x.com/furongh/status/2139044947256824043) | Author announcement | 55 | 18 | 7679 |
+| [Reflex-RUA / @HuggingPapers](https://x.com/HuggingPapers/status/2138970875861053587) | Third-party paper share | 45 | 6 | 2817 |
+| [SAGE-PhyRUA / @WeiXiao6666666](https://x.com/WeiXiao6666666/status/2139052458274099539) | Author announcement | 13 | 0 | 576 |
+| [RUA-RSI / @OWW](https://x.com/OWW/status/2138850749702435177) | Third-party paper share | 0 | 0 | 94 |
+| [WorldRUA / @arnaudmercier](https://x.com/arnaudmercier/status/2139086032754663804) | Third-party paper share | 0 | 0 | 32 |
+| [RoboLesson / @arnaudmercier](https://x.com/arnaudmercier/status/2139053023737393534) | Third-party paper share | 0 | 0 | 40 |
+
 ## X snapshot — 2027-01-01
 
 [Window and coverage](POSTS.md#latest-verified-additions--2027-01-01) · [Cumulative X readings](data/attention-2027-01-01.json) compiled at 12:26 Asia/Shanghai, after the publication cutoff.

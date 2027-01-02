@@ -2,15 +2,33 @@
 
 [Home](README.md) · [X posts](POSTS.md) · [Contribute](CONTRIBUTING.md)
 
-**Latest additions reviewed: 2027-01-01.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
+**Latest additions reviewed: 2027-01-02.** Entries retain their individual review dates and source versions where recorded. The homepage is the direct-link reading list. These notes retain method details and evaluation scope. Project reports are explicitly labeled. Numerical results are author-reported.
 
 ## Inference-time Agents
+
+### Reflex-RUA
+
+[Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/html/2612.47935v1) · v1, 2026-12-30 · reviewed 2027-01-02.
+
+Weifeng Lin, Xuecheng Wu et al. (CUHK, SJTU, Peking University and ACE Inc.). ReflexWAM handles routine manipulation while a slower VLM branch handles recovery and precision. The fast policy trains on 1.56 million subtasks. Lightweight models phrase instructions and monitor execution. Across five RoboDojo simulation dimensions, Turbo reached 80.1% success with 86.9% lower API cost than RoboProbe and 31.9% lower cost than HexaShell.
 
 ### Instant-RUA
 
 [Instant-RUA: Less Reasoning through Skill and Program Reuse](https://arxiv.org/html/2612.46283v1) · v1, 2026-12-29 · reviewed 2027-01-01. [Project](https://chenkangjie1123.github.io/Instant-RUA/) · [Code](https://github.com/chenkangjie1123/Instant-RUA)
 
 Kangjie Chen, Xiangyu Li et al. (XPENG, UCAS, Tsinghua, CUHK and Peking University). Instant-RUA reuses skills and programs and returns to planning when local repair fails. With a fixed library across six simulation suites, success rose from 82.6% to 95.9% versus Fast-RUA*. The pooled 8.44× speedup covers shared successes only.
+
+### SAGE-PhyRUA
+
+[SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control](https://arxiv.org/html/2612.43622v1) · v1, 2026-12-27 · reviewed 2027-01-02. [Project](https://sage-physicalai.github.io/sage-phyrua/)
+
+Wei Xiao, Qi Zhang, Jianan Li et al. (Shanghai AI Laboratory, Fudan University, SJTU and LighteningAGI). A coding agent uses physical trials and instrument feedback to revise precision manipulation and force-control skills. The robot performed device placement, screw assembly and single-mode fiber coupling. Mean optical power after gripper release rose from 1.224 mW in the first successful round to 3.467 mW in the best round. The project lists code as forthcoming.
+
+### RUA-RSI
+
+[RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves](https://arxiv.org/html/2612.43061v1) · v1, 2026-12-26 · reviewed 2027-01-02. [Project](https://rua-rsi.github.io/) · [Code](https://github.com/RUA-RSI/RUA-RSI)
+
+Yunbei Zhang, Janet Wang et al. (Tulane, UNC, University of Michigan and UC San Diego). An agent builds a simulator from initial images and rehearses perturbations to write checks and repairs for a fresh execution agent. On LIBERO, Claude Opus 5.5 improved from 67.8% in live control to 79.7% with rehearsal. A small physical Franka test yielded 10/10 successes versus 5/10 for live control.
 
 ### Dive2Sky
 
@@ -53,6 +71,12 @@ Jiaming Wang (Dexmate and National University of Singapore). A coding agent revi
 [STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](https://arxiv.org/html/2612.40330v1) · v1, 2026-12-24 · reviewed 2026-12-30. [Project](https://stars-disassembly.github.io/) · [Code](https://github.com/STARS-Disassembly/STARS)
 
 Chang Liu, Sibo Tian, Jiuzhou Lei, Xiao Liang and Minghui Zheng (Texas A&M University). Astra uses RGB and robot state to align a real gripper before a scripted skill removes a motherboard component. GPT-6.2 Astra keeps its weights fixed and revises notes and routines on one board using pose errors. Each component type has one human demonstration. With the library frozen, 64.6% of approaches on five unseen boards reached the required starting pose. This metric covers alignment only.
+
+### WorldRUA
+
+[WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/html/2612.38306v2) · v2, 2026-12-28 · reviewed 2027-01-02. [Project](https://wuro-ai.github.io/WorldRUA/) · [Code](https://github.com/WURO-AI/WorldRUA)
+
+Guangyang Wu, Zhibin Qin, Wenting Luan et al. (SJTU, NUS, NUDT and Shanghai Innovation Institute). An off-the-shelf coding agent builds a world model online, moves the camera to resolve uncertainty and rehearses motions before execution. The authors report 90.6% success on RoboTwin 2.0 versus 85.0% for the strongest comparison using the same agent model. The paper also evaluates hardware.
 
 ### SKIM
 
@@ -358,6 +382,12 @@ Yanzhe Chen et al. A compact semantic action space is mapped to robot actions by
 
 ## Distillation & Imitation
 
+### RoboLesson
+
+[RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula](https://arxiv.org/html/2612.50057v1) · v1, 2026-12-31 · reviewed 2027-01-02.
+
+Rongkang Chen, Yuchen Kang et al. (XPENG Robotics and Peking University). RoboLesson uses simulation failures to select both practice scenes and decisions needing corrective supervision. Three rounds of adaptive supervised fine-tuning raised Qwen3.6-35B task success from 16.79% to 64.12% on the authors’ simulation suite.
+
 ### PodeRUA
 
 [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/html/2612.45377v1) · v1, 2026-12-28 · reviewed 2027-01-01. [Project](https://chongyu-fan.netlify.app/posts/poderua/)
@@ -531,6 +561,12 @@ Benjamin Pikus et al. Zero-real Agent Policy first mines the base model's own su
 Max Fu et al. Includes CaP-Gym, CaP-Bench, CaP-Agent0, and CaP-RL. The framework studies API abstraction, execution feedback, multi-turn code generation, and skill synthesis. CaP-RL directly updates a coding model with GRPO on three simulated tasks. Training uses privileged state APIs; evaluation includes noisy perception APIs and real Franka cube tasks. This is an important earlier robot-code RL reference, with different observations and action abstractions from native visual-action RUAs. Source: [§2–5](https://arxiv.org/html/2603.22435v1).
 
 ## Benchmarks & Evaluation
+
+### N-Bodied First Exam
+
+[N-Bodied First Exam](https://umd-huang-lab.github.io/n-bodied-first-exam-page/) · benchmark project reviewed 2027-01-02.
+
+Byeonghyun Pak, Chenrui Fan, Xirui Li, Furong Huang et al. (University of Maryland and collaborators). The benchmark varies how many agents control a fixed team of simulated robots and how they communicate. The project contrasts centralized control, direct messaging, a shared board and independent agents. The paper, GitHub and Hugging Face buttons were disabled at review.
 
 ### WEDex
 

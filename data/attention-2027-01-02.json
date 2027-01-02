@@ -1,0 +1,77 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publication_window": {
+    "start_inclusive": "2026-12-31T08:00:00+08:00",
+    "end_exclusive": "2027-01-02T08:00:00+08:00"
+  },
+  "snapshot_compiled_at": "2027-01-02T08:02:38+08:00",
+  "observation_note": "Direct X cumulative readings during this session before compilation; per-post observation seconds not recorded. Publication timestamps use displayed minute precision. null means unverified, not zero.",
+  "posts": [
+    {
+      "work": "N-Bodied First Exam",
+      "author": "Furong Huang",
+      "url": "https://x.com/furongh/status/2139044947256824043",
+      "published_at": "2027-01-02T01:03+08:00",
+      "likes": 55,
+      "reposts": 18,
+      "views": 7679,
+      "source_type": "Author announcement",
+      "read_scope": "full main-post text and thread excerpts"
+    },
+    {
+      "work": "Reflex-RUA",
+      "author": "DailyPapers",
+      "url": "https://x.com/HuggingPapers/status/2138970875861053587",
+      "published_at": "2027-01-01T20:09+08:00",
+      "likes": 45,
+      "reposts": 6,
+      "views": 2817,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "SAGE-PhyRUA",
+      "author": "Wei Xiao",
+      "url": "https://x.com/WeiXiao6666666/status/2139052458274099539",
+      "published_at": "2027-01-02T01:33+08:00",
+      "likes": 13,
+      "reposts": 0,
+      "views": 576,
+      "source_type": "Author announcement",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "RUA-RSI",
+      "author": "Robotics Papers",
+      "url": "https://x.com/OWW/status/2138850749702435177",
+      "published_at": "2027-01-01T12:12+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 94,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "WorldRUA",
+      "author": "Arnaud Mercier",
+      "url": "https://x.com/arnaudmercier/status/2139086032754663804",
+      "published_at": "2027-01-02T03:47+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 32,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    },
+    {
+      "work": "RoboLesson",
+      "author": "Arnaud Mercier",
+      "url": "https://x.com/arnaudmercier/status/2139053023737393534",
+      "published_at": "2027-01-02T01:35+08:00",
+      "likes": 0,
+      "reposts": 0,
+      "views": 40,
+      "source_type": "Third-party paper share",
+      "read_scope": "full main-post text"
+    }
+  ]
+}

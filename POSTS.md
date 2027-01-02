@@ -2,7 +2,22 @@
 
 [← Home](README.md) · [Papers](PAPERS.md) · [Contribute](CONTRIBUTING.md)
 
-Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2027-01-01**.
+Selected first-hand announcements and substantive discussions. Dates below use **Asia/Shanghai**; a post may appear one day earlier in another timezone. Summaries are paraphrases. Posts document what their authors announced or argued; papers and project reports support technical conclusions. The latest additions were read directly on X on **2027-01-02**.
+
+## Latest verified additions — 2027-01-02
+
+Window: **2026-12-31 08:00 ≤ X publication < 2027-01-02 08:00 (Asia/Shanghai)**. We read six main posts directly on X and excerpts from the N-Bodied thread. Two author announcements and four third-party shares surfaced in selected searches. Five papers first appeared on arXiv in December. Coverage is partial.
+
+| Published | Post | Team | Evidence | Likes / reposts / views |
+| --- | --- | --- | --- | --- |
+| 2027-01-02 01:03 | [N-Bodied First Exam / @furongh](https://x.com/furongh/status/2139044947256824043) | Byeonghyun Pak, Chenrui Fan, Xirui Li, Furong Huang et al. (University of Maryland and collaborators) | [Research notes](PAPERS.md#n-bodied-first-exam). The benchmark varies how many agents control a fixed team of simulated robots and how they communicate. | 55 / 18 / 7679 |
+| 2027-01-01 20:09 | [Reflex-RUA / @HuggingPapers](https://x.com/HuggingPapers/status/2138970875861053587) | Weifeng Lin, Xuecheng Wu et al. (CUHK, SJTU, Peking University and ACE Inc.) | [Research notes](PAPERS.md#reflex-rua). ReflexWAM handles routine manipulation while a slower VLM branch handles recovery and precision. | 45 / 6 / 2817 |
+| 2027-01-02 01:33 | [SAGE-PhyRUA / @WeiXiao6666666](https://x.com/WeiXiao6666666/status/2139052458274099539) | Wei Xiao, Qi Zhang, Jianan Li et al. (Shanghai AI Laboratory, Fudan University, SJTU and LighteningAGI) | [Research notes](PAPERS.md#sage-phyrua). A coding agent uses physical trials and instrument feedback to revise precision manipulation and force-control skills. | 13 / 0 / 576 |
+| 2027-01-01 12:12 | [RUA-RSI / @OWW](https://x.com/OWW/status/2138850749702435177) | Yunbei Zhang, Janet Wang et al. (Tulane, UNC, University of Michigan and UC San Diego) | [Research notes](PAPERS.md#rua-rsi). An agent builds a simulator from initial images and rehearses perturbations to write checks and repairs for a fresh execution agent. | 0 / 0 / 94 |
+| 2027-01-02 03:47 | [WorldRUA / @arnaudmercier](https://x.com/arnaudmercier/status/2139086032754663804) | Guangyang Wu, Zhibin Qin, Wenting Luan et al. (SJTU, NUS, NUDT and Shanghai Innovation Institute) | [Research notes](PAPERS.md#worldrua). An off-the-shelf coding agent builds a world model online, moves the camera to resolve uncertainty and rehearses motions before execution. | 0 / 0 / 32 |
+| 2027-01-02 01:35 | [RoboLesson / @arnaudmercier](https://x.com/arnaudmercier/status/2139053023737393534) | Rongkang Chen, Yuchen Kang et al. (XPENG Robotics and Peking University) | [Research notes](PAPERS.md#robolesson). RoboLesson uses simulation failures to select both practice scenes and decisions needing corrective supervision. | 0 / 0 / 40 |
+
+[Snapshot](ATTENTION.md#x-snapshot--2027-01-02).
 
 ## Latest verified additions — 2027-01-01
 
